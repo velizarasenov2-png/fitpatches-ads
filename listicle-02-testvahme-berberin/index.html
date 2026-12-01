@@ -91,6 +91,14 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 .pc-box ul{list-style:none}
 .pc-box li{display:flex;align-items:center;gap:9px;font-family:Roboto,Arial,sans-serif;font-weight:500;font-size:14px;line-height:1.5;color:#111;margin-bottom:14px}
 .pc-box li svg{width:14px;height:14px;flex:0 0 14px}
+.warn{background:#fff7ed;border:1px solid #fed7aa;border-left:4px solid #f97316;border-radius:10px;padding:20px 20px 16px;margin-bottom:32px}
+.warn h5{display:flex;align-items:center;gap:10px;font-family:Inter,Arial,sans-serif;font-weight:700;font-size:17px;color:#c2410c;margin-bottom:12px}
+.warn h5 svg{width:24px;height:24px;flex:none}
+.warn p{font-family:Roboto,Arial,sans-serif;font-size:14.5px;line-height:1.55;color:#1f2937;margin-bottom:10px}
+.warn ul{list-style:none;background:#fff;border:1px solid #fde3c8;border-radius:8px;padding:4px 12px;margin:4px 0 12px}
+.warn li{display:flex;justify-content:space-between;gap:10px;font-family:Roboto,Arial,sans-serif;font-weight:500;font-size:14.5px;line-height:1.4;color:#111;padding:8px 0;border-bottom:1px solid #fdebd6}
+.warn li:last-child{border-bottom:0}
+.warn li b{color:#c2410c;font-weight:700}
 .fin{border:1px solid var(--line);border-radius:4px;padding:24px 24px 22px;margin-bottom:32px}
 .fin b{display:block;font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:16px;color:#1f2937;margin-bottom:8px}
 .fin p{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:15px;line-height:1.6;color:#000;margin-bottom:20px}
@@ -162,6 +170,7 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <symbol id="up" viewBox="0 0 24 24"><path d="M7 10v11H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1H7zm0 0l4-7.5a2.2 2.2 0 0 1 2.9 1l.1.4-.8 4.6h5.8a2.4 2.4 0 0 1 2.4 2.8l-1.4 7.6A2.4 2.4 0 0 1 17.6 21H7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
 <symbol id="down" viewBox="0 0 24 24"><g transform="rotate(180 12 12)"><path d="M7 10v11H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1H7zm0 0l4-7.5a2.2 2.2 0 0 1 2.9 1l.1.4-.8 4.6h5.8a2.4 2.4 0 0 1 2.4 2.8l-1.4 7.6A2.4 2.4 0 0 1 17.6 21H7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g></symbol>
 <symbol id="ex" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="#dc2626" stroke-width="1.8"/><path d="M12 7v6.5" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="16.8" r="1.2" fill="#dc2626"/></symbol>
+<symbol id="wr" viewBox="0 0 24 24"><path d="M12 3.2L2.6 20h18.8z" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="#c2410c" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.3" r="1.1" fill="#c2410c"/></symbol>
 <symbol id="lg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#1aa34a"/><path d="M9 16.5l4.8 4.8L23.5 11" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -207,7 +216,7 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <div class="ci"><div class="ico"><svg aria-hidden="true"><use href="#ex"/></svg></div><div><h3>Усвояване и колко стига до кръвта</h3><p>Формата на берберина решава колко от него тялото ти наистина усвоява. Предимство дадохме на форми, които заобикалят стомаха (лепенка: 142% по-добро усвояване според изследване в българска лаборатория), пред капсулите, от които в изследване с животни до кръвта стигат 0,36%. Ако не се усвои, не работи. А ако не стигне до кръвта, не може да натисне копчето „гори“.</p></div></div>
 <div class="ci"><div class="ico"><svg aria-hidden="true"><use href="#ex"/></svg></div><div><h3>Начин на прием, който заобикаля стомаха</h3><p>Това беше най-голямото ни откритие. Лепенката подава берберина през кожата, а не през стомаха. За жена над 40, която е пила капсули и е усетила само подуване, разликата е огромна. Затова, ако си пила берберин и не ти е подействал, лепенката е логичната следваща стъпка.</p></div></div>
 <div class="ci"><div class="ico"><svg aria-hidden="true"><use href="#ex"/></svg></div><div><h3>Апетит, корем и талия</h3><p>Търсехме реални резултати: Има ли изследвания при хора за тегло и талия? Успокоява ли се апетитът? Посягаш ли по-рядко към сладко? Става ли навик, или стои забравен в шкафа? Предимство дадохме на продукти със съставки с доказани резултати в мета-анализи (берберин, канела, нар), а не само с рекламни обещания.</p></div></div>
-<div class="ci"><div class="ico"><svg aria-hidden="true"><use href="#ex"/></svg></div><div><h3>Стомах и неприятни ефекти</h3><p>Берберинът в капсули често натоварва стомаха: в клинично проучване 34,5% от хората са имали временни стомашно-чревни оплаквания. Предимство дадохме на форми, които не минават през стомаха. Без подуване след всяка капсула.</p></div></div>
+<div class="ci"><div class="ico"><svg aria-hidden="true"><use href="#ex"/></svg></div><div><h3>Стомах и неприятни ефекти</h3><p>Берберинът в капсули често натоварва стомаха: в клинично проучване 34,5% от хората са имали стомашно-чревни оплаквания (газове, диария, запек, болки в корема). Предимство дадохме на форми, които не минават през стомаха. Без подуване след всяка капсула.</p></div></div>
 </section>
 
 <h2 class="mid">Какво да гледаш, когато избираш берберин (по-важно е, отколкото си мислиш)</h2>
@@ -265,7 +274,7 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <h4>Навик, който не се забравя.</h4>
 <p>По данни на FitPatches при хапчетата 4 от <span class="nw">5 души</span> спират още първия месец, а при лепенките само 1 от 5 не ги слага редовно. Слагаш я сутрин, носиш я до 8 часа и не мислиш за нея. Няма какво да забравиш на обяд или вечер.</p>
 <h4>Щади стомаха – без подуване от капсули.</h4>
-<p>Ако си пила берберин в капсули, знаеш какво може да направи със стомаха: в проучване 34,5% от хората са имали временни стомашно-чревни оплаквания. Лепенката влиза в кръвта през кожата, а не през храносмилането. Без капсули на гладно и без горчив вкус.</p>
+<p>Ако си пила берберин в капсули, знаеш какво може да направи със стомаха: в проучване 34,5% от хората са имали газове, диария, запек или болки в корема. Лепенката влиза в кръвта през кожата, а не през храносмилането. Без капсули на гладно и без горчив вкус.</p>
 <h4>Наистина стига до кръвта.</h4>
 <p>За това повечето марки с берберин мълчат. Червата и черният дроб са като митница: спират по-голямата част от погълнатия берберин, преди да стигне до кръвта. Лепенката минава покрай митницата: през кожата, направо в кръвта.</p>
 <h4>Натиска копчето „гори“.</h4>
@@ -332,6 +341,16 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <h4>Само берберин</h4>
 <p>Няма канела, нар или други съставки със собствени изследвания за талия и тегло.</p>
 </div>
+<div class="warn"><h5><svg aria-hidden="true"><use href="#wr"/></svg>Възможни странични ефекти</h5>
+<p>Берберинът, погълнат през устата, често дразни стомаха. В клинично проучване с капсули берберин (по 500 мг 3 пъти на ден, 13 седмици) 34,5% от хората са имали стомашно-чревни оплаквания:</p>
+<ul>
+<li><span>газове и подуване</span><b>19%</b></li>
+<li><span>диария</span><b>10,3%</b></li>
+<li><span>запек</span><b>6,9%</b></li>
+<li><span>болки в корема</span><b>3,4%</b></li>
+</ul>
+<p>При всеки четвърти човек в проучването дозата е била намалена.</p>
+</div>
 <div class="pc-box pro"><h5><svg aria-hidden="true"><use href="#up"/></svg>Плюсове</h5><ul>
 <li><svg aria-hidden="true"><use href="#ok"/></svg><span>Една капсула на ден</span></li>
 <li><svg aria-hidden="true"><use href="#ok"/></svg><span>400 мг в капсула</span></li>
@@ -343,6 +362,7 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Минава през стомаха, червата и черния дроб</span></li>
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Само берберин, без канела или нар</span></li>
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Капсула за преглъщане, с храна</span></li>
+<li><svg aria-hidden="true"><use href="#no"/></svg><span>Може да причини газове, диария или запек</span></li>
 </ul></div>
 <div class="fin it"><b>Изводът:</b><p>„Солиден вариант, ако непременно искаш капсула, но пътят през стомаха и липсата на други съставки го правят по-слаб избор от лепенката.“</p></div>
 <a class="cta g" href="https://primepharmacy.bg/berberin-400-mg-x-60-kapsuli-vitaler-s" target="_blank" rel="nofollow noopener">ПРОВЕРИ ЦЕНАТА</a>
@@ -364,6 +384,17 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <h4>Само берберин и пиперин</h4>
 <p>Няма канела, нар или други съставки със собствени изследвания за талия и тегло. А капсулите са от желатин и не са подходящи за веганки.</p>
 </div>
+<div class="warn"><h5><svg aria-hidden="true"><use href="#wr"/></svg>Възможни странични ефекти</h5>
+<p>Берберинът, погълнат през устата, често дразни стомаха. В клинично проучване с капсули берберин (по 500 мг 3 пъти на ден, 13 седмици) 34,5% от хората са имали стомашно-чревни оплаквания:</p>
+<ul>
+<li><span>газове и подуване</span><b>19%</b></li>
+<li><span>диария</span><b>10,3%</b></li>
+<li><span>запек</span><b>6,9%</b></li>
+<li><span>болки в корема</span><b>3,4%</b></li>
+</ul>
+<p>При всеки четвърти човек в проучването дозата е била намалена.</p>
+<p><strong>Тук има и още нещо.</strong> Пият се 2 капсули наведнъж, тоест <span class="nw">1000 мг</span> берберин в един прием, двойно повече от еднократната доза в проучването. А пиперинът потиска ензими в червата и черния дроб, които разграждат много лекарства, и може да промени нивата им в кръвта. Ако пиеш лекарства, питай лекар, преди да го пиеш.</p>
+</div>
 <div class="pc-box pro"><h5><svg aria-hidden="true"><use href="#up"/></svg>Плюсове</h5><ul>
 <li><svg aria-hidden="true"><use href="#ok"/></svg><span>Веднъж на ден (2 капсули вечер)</span></li>
 <li><svg aria-hidden="true"><use href="#ok"/></svg><span>500 мг в капсула</span></li>
@@ -376,6 +407,7 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>2 капсули за преглъщане</span></li>
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Без канела или нар</span></li>
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Желатинови капсули, не са веган</span></li>
+<li><svg aria-hidden="true"><use href="#no"/></svg><span>Може да причини газове, диария или запек; пиперинът може да повлияе на лекарства</span></li>
 </ul></div>
 <div class="fin it"><b>Изводът:</b><p>„Добра доза на добра цена, но пиперинът не променя това, че капсулата минава през стомаха.“</p></div>
 <a class="cta g" href="https://www.forlife.bg/produkt/berberin" target="_blank" rel="nofollow noopener">ПРОВЕРИ ЦЕНАТА</a>
@@ -397,6 +429,16 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <h4>Пак през стомаха</h4>
 <p>И тази капсула минава през стомаха, червата и черния дроб, където се губи по-голямата част от берберина.</p>
 </div>
+<div class="warn"><h5><svg aria-hidden="true"><use href="#wr"/></svg>Възможни странични ефекти</h5>
+<p>Берберинът, погълнат през устата, често дразни стомаха. В клинично проучване с капсули берберин (по 500 мг 3 пъти на ден, 13 седмици) 34,5% от хората са имали стомашно-чревни оплаквания:</p>
+<ul>
+<li><span>газове и подуване</span><b>19%</b></li>
+<li><span>диария</span><b>10,3%</b></li>
+<li><span>запек</span><b>6,9%</b></li>
+<li><span>болки в корема</span><b>3,4%</b></li>
+</ul>
+<p>При всеки четвърти човек в проучването дозата е била намалена.</p>
+</div>
 <div class="pc-box pro"><h5><svg aria-hidden="true"><use href="#up"/></svg>Плюсове</h5><ul>
 <li><svg aria-hidden="true"><use href="#ok"/></svg><span>Продава се в почти всяка аптека</span></li>
 <li><svg aria-hidden="true"><use href="#ok"/></svg><span>98% берберин хидрохлорид</span></li>
@@ -408,6 +450,7 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>2 пъти на ден</span></li>
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Минава през стомаха, червата и черния дроб</span></li>
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Без канела или нар</span></li>
+<li><svg aria-hidden="true"><use href="#no"/></svg><span>Може да причини газове, диария или запек</span></li>
 </ul></div>
 <div class="fin it"><b>Изводът:</b><p>„По-добре от чайовете и праха, но голямото число на кутията е за 2 капсули, а пътят през стомаха остава.“</p></div>
 <a class="cta g" href="https://remedium.bg/berberin-kaps-60br-aura-herbals-084597/p" target="_blank" rel="nofollow noopener">ПРОВЕРИ ЦЕНАТА</a>
@@ -430,6 +473,17 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <h4>Пак през стомаха</h4>
 <p>И тази капсула минава през стомаха, червата и черния дроб, където се губи по-голямата част от берберина.</p>
 </div>
+<div class="warn"><h5><svg aria-hidden="true"><use href="#wr"/></svg>Възможни странични ефекти</h5>
+<p>Берберинът, погълнат през устата, често дразни стомаха. В клинично проучване с капсули берберин (по 500 мг 3 пъти на ден, 13 седмици) 34,5% от хората са имали стомашно-чревни оплаквания:</p>
+<ul>
+<li><span>газове и подуване</span><b>19%</b></li>
+<li><span>диария</span><b>10,3%</b></li>
+<li><span>запек</span><b>6,9%</b></li>
+<li><span>болки в корема</span><b>3,4%</b></li>
+</ul>
+<p>При всеки четвърти човек в проучването дозата е била намалена.</p>
+<p><strong>Тук една капсула е точно <span class="nw">500 мг</span>,</strong> същата доза, при която в проучването се появяват оплакванията.</p>
+</div>
 <div class="pc-box pro"><h5><svg aria-hidden="true"><use href="#up"/></svg>Плюсове</h5><ul>
 <li><svg aria-hidden="true"><use href="#ok"/></svg><span>500 мг в капсула</span></li>
 <li><svg aria-hidden="true"><use href="#ok"/></svg><span>Продава се в Sopharmacy</span></li>
@@ -442,6 +496,7 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>1–2 пъти на ден с храна</span></li>
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Минава през стомаха, червата и черния дроб</span></li>
 <li><svg aria-hidden="true"><use href="#no"/></svg><span>Без канела или нар</span></li>
+<li><svg aria-hidden="true"><use href="#no"/></svg><span>Може да причини газове, диария или запек</span></li>
 </ul></div>
 <div class="fin it"><b>Изводът:</b><p>„Високата доза звучи добре, но малката кутия и пътят през стомаха я правят по-слаб избор.“</p></div>
 <a class="cta g" href="https://sopharmacy.bg/bg/product/000000000030019666" target="_blank" rel="nofollow noopener">ПРОВЕРИ ЦЕНАТА</a>
@@ -495,7 +550,8 @@ h2.mid{font-family:Roboto,Arial,sans-serif;font-weight:700;font-size:30px;line-h
 <li>Lovejoy JC et al., 2008, International Journal of Obesity (коремни мазнини и разход на енергия при жени в менопаузален преход). https://pubmed.ncbi.nlm.nih.gov/18332882/</li>
 <li>Lee YS et al., 2006, Diabetes (берберин и AMPK). https://pubmed.ncbi.nlm.nih.gov/16873688/</li>
 <li>Liu YT et al., 2010, Drug Metabolism and Disposition (0,36% бионаличност при плъхове). https://pubmed.ncbi.nlm.nih.gov/20634337/</li>
-<li>Yin J et al., 2008, Metabolism (34,5% временни стомашно-чревни оплаквания). https://pubmed.ncbi.nlm.nih.gov/18442638/</li>
+<li>Yin J et al., 2008, Metabolism (34,5% стомашно-чревни оплаквания: газове 19%, диария 10,3%, запек 6,9%, болки в корема 3,4%). https://pubmed.ncbi.nlm.nih.gov/18442638/</li>
+<li>Bhardwaj RK et al., 2002, Journal of Pharmacology and Experimental Therapeutics (пиперинът потиска P-гликопротеин и CYP3A4). https://pubmed.ncbi.nlm.nih.gov/12130727/</li>
 <li>Asbaghi O et al., 2020, Clinical Nutrition ESPEN (берберин, 12 проучвания). https://pubmed.ncbi.nlm.nih.gov/32690176/</li>
 <li>Xiong P et al., 2020, Complementary Therapies in Clinical Practice (талията и продължителността на употреба). https://pubmed.ncbi.nlm.nih.gov/32379652/</li>
 <li>Mousavi SM et al., 2019, Clinical Nutrition (канела, 12 проучвания). https://pubmed.ncbi.nlm.nih.gov/30799194/</li>
