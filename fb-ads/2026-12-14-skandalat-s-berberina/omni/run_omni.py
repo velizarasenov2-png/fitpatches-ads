@@ -41,7 +41,12 @@ def main():
         inp = {"prompt": c["prompt"], "duration": c["duration"], "aspect_ratio": "9:16", "resolution": res}
         if ref:
             inp["image_urls"] = [ref]
-        r = call(API + "/createTask", {"model": "google/gemini-omni-flash-1-2", "input": inp})
+        for attempt in range(4):
+            r = call(API + "/createTask", {"model": "google/gemini-omni-flash-1-2", "input": inp})
+            if r.get("code") != 429:
+                break
+            time.sleep(10 * (attempt + 1))
+        time.sleep(2)
         if r.get("code") != 200:
             print(c["id"], "NOT STARTED:", r.get("code"), r.get("msg")); continue
         tid = r["data"]["taskId"]; pending[c["id"]] = tid; tasks[c["id"]] = tid
