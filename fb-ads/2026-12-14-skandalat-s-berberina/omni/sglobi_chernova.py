@@ -75,7 +75,7 @@ parts = [
     clip("c01_kuka"),
     card(1), clip("c02_stapka1a"), clip("c03_stapka1b"),
     card(2), clip("c04_stapka2"), bcard("КОРЕНЪТ", "b_korenat"),
-    card(3), clip("c05_stapka3"),
+    card(3), clip("c05_stapka3", 0, 11),
     card(4), clip("c06_stapka4"), bcard("ДВА ПЪТИ", "b_dva_pati"),
     card(5), clip("c07_stapka5a"), clip("c08_stapka5b", 0, 9), clip("c08b_simptomi"),
     clip("c09_stapka5c"), clip("c10_stapka5d"), clip("c11_stapka5e"), clip("c12_stapka5f"),
