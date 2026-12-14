@@ -1,190 +1,164 @@
-# FitPatches · „Скандалът с берберина, обяснен като за 5-годишни“ · видео 9:16, ~2:50
+# FitPatches · „Скандалът с берберина, обяснен като за 5-годишни“ · видео 9:16, ~2:55
 
-Направено по видеото на House of Ayurveda за медните бутилки („The Copper Pipe Scandal Explained Like You're Five“, 2:52). Написано по 11-те точки от `copy-playbook/sop-kopi/SKILL.md`.
+Направено ред по ред по видеото на House of Ayurveda за медните бутилки („The Copper Pipe Scandal Explained Like You're Five“, 2:52). Всяко изречение и всеки кадър от оригинала има свой ред тук: какъв похват е и какво е нашето. Написано по `copy-playbook/sop-kopi/SKILL.md`.
 
 **Статус:** скрипт и сцени. Нищо не е генерирано, докато потребителят не одобри.
 
 ---
 
-## Как 11-те точки са покрити
+## КАРТА РЕД ПО РЕД (оригинал → похват → наше)
 
-| Точка | Къде |
-|---|---|
-| 1. Кука със залог | „Скандалът с берберина, обяснен като за 5-годишни.“ Обещание + „скандал“. |
-| 2. Един въпрос наведнъж | Всяка стъпка отваря един въпрос и следващата го затваря („колко стига до кръвта?“ → „под 1%“). |
-| 3. Мост: факт + авторитет | „Хиляди години в Китай и Индия…“ + „В Китай и днес го продават в аптеките като лекарство.“ |
-| 4. Полза + вярване + образ до 20-ата сек | „Помага на тялото да свали захарта“ + „природният Оземпик“ + „Оземпик, който расте на храст“. |
-| 5. Ползи → враг → двойна вреда | Стъпка 1 (ползи), стъпка 2 (фабриките за добавки), стъпка 3 („не стига до теб“ + „корем като балон“). |
-| 6. Възражение в момента | „Още капсули? Още подуване.“ / „Инжекции? Над 200 евро на месец.“ / „Лепенка?“ → „от десетилетия лекарите дават лекарства през кожата“. |
-| 7. Прости думи → термин | „под 1%“ → бионаличност; „през кожата“ → трансдермален път. |
-| 8. Желанието като живот | Дефицитът се усеща като сънливост след обяд, глад в девет и твърд корем. Обратното е животът: бодра следобед, минава покрай хладилника, дънките, семейната снимка отпред. |
-| 9. Трупане на авторитет | Китай и Индия → аптеките в Китай → лекарите и лепенките → десетки клинични проучвания → сравнение с метформин → киселият трън у нас. |
-| 10. Зрителят сам стига до извода | „Обърни шишенцето. Ако пише целулоза и магнезиев стеарат – вече знаеш.“ |
-| 11. Логична спешност + по-скъпо сравнение | „Всеки ден с капсулите е още един ден платен за подуване.“ / инжекциите над 200 евро на месец срещу 2+1 с наложен платеж. |
+| # | Оригинал (време, реплика) | Похват | Наш глас | Кадър (оригинал → наш) | Промпт |
+|---|---|---|---|---|---|
+| 1 | 0:00 The Copper Pipe Scandal Explained Like You're Five | Обещание + „скандал“ + „като за 5-годишни“ | Скандалът с берберина, обяснен като за 5-годишни. | Мъж в шлифер с пръст на устните + семейство на чешмата → мъж в шлифер с пръст на устните, зад него майка дава на дъщеря шишенце с жълти капсули на кухненската маса | a mysterious man in a trench coat and fedora holds a finger to his lips in the foreground shadow; behind him at a sunny kitchen table a mother hands her young daughter a bottle of yellow capsules |
+| 2 | 0:03 Step 1. Copper Pipes | Карта, заглавието е самият предмет | Стъпка 1. Жълтият корен. | Карта „Стъпка 1“ (монтаж) | – |
+| 3 | 0:05 For most of the last century, every American home ran its water through copper | Факт, с който никой не спори + мащаб + време | Над 2000 години лечителите в Китай и Индия дават на хората един горчив жълт корен. | Карта, по която се строи мрежа → старинна карта на Азия, ръка слага светещи маркери по Китай и Индия | an antique map of Asia on a wooden table, a gloved hand placing glowing golden markers across China and India |
+| 4 | 0:09 and hospitals gave patients copper water to drink | Институционален авторитет | В Китай и днес го продават в аптеките като лекарство. | Болнично отделение, сестра подава медна кана → китайска аптека, фармацевтка подава кутия | a traditional Chinese pharmacy with wooden drawers, a pharmacist hands a small medicine box to an elderly customer, yellow roots drying overhead |
+| 5 | 0:12 Copper kills the bacteria in still water | Полза 1 + диаграма с табела и кръгче | Берберинът в него помага на тялото да се справи със захарта след ядене. | Разрез на тръба с бактерии, табела STILL WATER → разрез на кръвоносен съд с кристалчета захар, жълти частици ги подреждат; табела ЗАХАР + кръгче (монтаж) | a cutaway of a blood vessel with small white sugar crystals, golden particles calmly sorting and clearing them, a zoom circle inset |
+| 6 | 0:14 and leaves behind the one mineral your body uses to put down inflammation | Полза 2, закачена за вярване; светеща пътека до коляното, червената дума | А когато захарта не скача, гладът вечер утихва и мазнините в корема се отключват. | Човек пие, светла пътека до коляното → човече след вечеря, светла пътека до корема, катинарът на корема се отваря; „МАЗНИНИТЕ“ в червено | a figure sitting after dinner, a soft golden glowing path running down to the belly where a small padlock clicks open |
+| 7 | 0:18 It was medicine built into the walls. | Образ-метафора, който се помни | Природен Оземпик, който расте на храст. | Медна тръба в стената, семейство пие → храст с червени плодчета, корените светят като злато, семейство до него | a barberry bush with small red berries in a sunny garden, its roots glowing like gold in a soil cross-section, a family standing beside it |
+| 8 | 0:20 Step 2. | Карта | Стъпка 2. | Карта (монтаж) | – |
+| 9 | 0:21 Then, after the war, the chemical companies that had scaled up plastic needed a new market for it | Времева котва + общ враг + мотив; мъж в костюм планира пред карта | После, през 2023-та, го откриха социалните мрежи. Фабриките за добавки видяха пари… | Фабрика за тръби, мъж в костюм пред карта → телефон със сърчица; мъж в костюм пред табло с растящи продажби | a man in a dark suit pointing at a wall chart of soaring sales with a stick, a smartphone with floating hearts on the desk |
+| 10 | 0:25 so they flooded homes with cheap plastic pipe | „Наводниха“ + „евтина“ | …и го натъпкаха в най-евтиното, което имат – капсула. | Каси с тръби се разтоварват в домовете → конвейер с хиляди капсули, мъж с лопата пълни капсули | a grey factory hall, conveyor belts carrying thousands of yellow capsules, a man in a suit shoveling yellow powder into empty capsules |
+| 11 | 0:28 and the shelves with plastic bottles | Втори поток: рафтовете | Напълниха аптеките с „1200 мг Максимална сила“, а сайтовете – с „природния Оземпик“. | Ръка реди пластмасови бутилки → ръкавица реди шишенца по безкраен аптечен рафт | a white-gloved hand lining up identical supplement bottles on an endless pharmacy shelf |
+| 12 | 0:31 The copper quietly disappeared. + черна карта COPPER | Доброто тихо изчезва | Коренът тихо изчезна. Останаха капсулите. | Черна карта „КОРЕНЪТ“ (монтаж) | – |
+| 13 | 0:32 Step 3. | Карта | Стъпка 3. | Карта (монтаж) | – |
+| 14 | 0:34 So two harms hit you at once. | Двойна вреда, обявена | Така две вреди те удрят наведнъж. | Човек в сива кухня вдига чаша → човече в сива кухня с чаша вода и капсула | a figure in a grey kitchen holding up a glass of water and a yellow capsule, gloomy |
+| 15 | 0:35 You lost the copper your water used to give you every day | Вреда 1: губиш ползата всеки ден | Плащаш за берберин, а от капсулата до кръвта стига под един процент. На това му казват бионаличност. | Човек пие, коляното светва → везна: 1 жълто зрънце срещу купчина; табела БИОНАЛИЧНОСТ (монтаж) | an old balance scale, one pan holds a single tiny yellow grain, the other is piled high with yellow grains |
+| 16 | 0:38 and the plastic that replaced it sheds microplastics into it | Вреда 2: заместителят вреди; диаграма + табела | А останалите 99 стоят в червата ти. Подуване. Газове. Запек. | Разрез на тръба с микропластмаса → разрез на червата: капсулата се разтваря, частиците остават, червата се подуват; табела ПОДУВАНЕ (монтаж) | a stylized cutaway of the intestine, a dissolving capsule, yellow particles stuck inside, the intestine swollen |
+| 17 | 0:41 the kind now found in human blood and gut tissue | Научно доказателство за вредата; тяло + кръгче | В проучванията това са най-честите оплаквания от берберина на хапчета. | Тяло с кръв и черва, кръгче → тяло с подут стомах, кръгче с увеличение на червата | a full-body figure with a visible bloated stomach, a zoom circle showing swollen intestines, worried face |
+| 18 | 0:46 You are left short of the mineral your body defends itself with, taking in a new burden every single day. | Обобщение на двете вреди + „всеки ден“; везна мед срещу пластмаса | Оставаш без берберина, който ти трябва, и всеки ден гълташ ново подуване. | Везна мед/пластмаса, човек пие от бутилка → везна корен/капсули; човече гълта капсула, около него празни шишенца | a balance scale with a golden root on one side and a heap of capsules on the other; a figure swallowing a capsule surrounded by empty bottles |
+| 19 | 0:50 Step 4 | Карта | Стъпка 4. | Карта (монтаж) | – |
+| 20 | 0:51 And the same system that pulled the copper out now sells you the pills for the inflammation the plastic causes. | Същата система печели два пъти | А същата аптека, която ти продаде капсулите, сега ти продава и хапчетата за подуването. | Ръка на гише + огледален шкаф с болка → ръка на гише слага второ шишенце; човече пред огледален шкаф държи корема | a hand at a pharmacy counter placing a second pill bottle next to the first; a figure at a bathroom mirror cabinet holding a bloated belly |
+| 21 | 0:56 You became the customer twice. + черна карта BECAME | Удар с една дума | Плащаш два пъти. | Черна карта „ДВА ПЪТИ“ (монтаж) | – |
+| 22 | 0:58 Step 5 | Карта | Стъпка 5. | Карта (монтаж) | – |
+| 23 | 0:59 So how do you undo it? Here is what matters. | Обрат; разделен кадър старо/ново | Как се оправя? Ето кое е важно. | Мед/пластмаса в една кухня → вляво стара кухня с корени на сушене, вдясно днешна кухня с шишенца капсули | a split image: on the left a warm old kitchen with yellow roots drying, on the right a cold modern kitchen with supplement bottles |
+| 24 | 1:01 Inflammation is driven by free radicals | Механизъм на ниво клетка, табела | Мазнините в корема стоят зад ключалка. Ключалката е инсулинът. След всяко ядене захарта скача, инсулинът се вдига и заключва. | Клетка, нападната от радикали, табела FREE RADICALS → мастна клетка зад врата с катинар; табела ИНСУЛИН (монтаж) | a round yellow fat cell behind a heavy door with a large padlock, sugar crystals bouncing around it, dark background |
+| 25 | 1:04 and copper is the antioxidant that neutralizes them | Героят на ниво клетка, жълтата дума | А берберинът помага на тялото да отключи. | Медни частици обезвреждат радикалите → жълти светещи частици отключват катинара | glowing golden particles gathering around a padlock and turning it open |
+| 26 | 1:08 Once copper left your water, you ran deficient, | Уред-стрелка на гърдите на празно | Когато до кръвта не стига берберин, оставаш на празно. | Уред „COPPER E–F“ на гърдите → същият уред на гърдите със стрелка на празно (надпис в монтажа) | a figure with a round fuel gauge on the chest, the needle pointing to empty, sad face |
+| 27 | 1:10 the free radicals went unchecked, | Хаос в клетката | Захарта скача без спирачка и ключалката стои заключена. | Клетка в огън → захарни кристали се блъскат около мастната клетка, катинарът се затяга | sugar crystals bursting chaotically around a fat cell, the padlock tightening, red glow |
+| 28 | 1:12 and the inflammation settled in as the heavy joints, the uneasy gut, the fog. | Симптомите: тяло със светещи точки, човек на дивана | И това се усеща всеки ден. Сънливост след обяд. Вълчи глад в девет вечерта. Твърд корем, който не слиза с никаква диета. | Тяло с червени стави; човек на дивана с корем → тяло с червено светещи глава, стомах и корем; заспива на бюрото в 14:00; хладилник в 21:00; мери корема с метър | a full-body figure with red glowing spots on the head, stomach and belly; a figure dozing at a desk, clock at two; a figure at an open fridge, clock at nine; a figure measuring a round belly with a tape measure |
+| 29 | 1:16 Now, you cannot re-plumb your house. That costs a fortune, | Възражение: голямото решение е недостъпно; водопроводчик с безкрайна сметка | Инжекциите? Над 200 евро на месец и гадене всеки ден. | Водопроводчик подава безкрайна сметка → фармацевт подава безкрайна сметка на човече с инжекционна писалка | a pharmacist handing a very long paper bill that unrolls onto the floor to a worried figure holding an injection pen |
+| 30 | 1:20 but the fix is older and simpler than plumbing. | „По-старо и по-просто“; простият предмет на масата | Но решението е по-старо и по-просто от инжекциите. | Медна кана на дървена маса → малък розов плик на дървена маса на светло | a small plain pink envelope on a wooden table in bright soft morning light |
+| 31 | 1:22 When water rests in a pure copper vessel overnight, the copper releases into it, | Как действа | Когато берберинът мине през кожата, заобикаля стомаха, червата и черния дроб. | Каната нощем, медта се отделя → разрез на кожата, частици минават към капиляр, стомахът остава настрана | a cutaway of skin layers, golden particles passing down into a capillary, a faded stomach off to the side being bypassed |
+| 32 | 1:26 what scientists call the oligodynamic effect | Термин + табела; авторитет | Учените го наричат трансдермален път. Лекарите го ползват от десетилетия – за лепенки против болка, никотинови и хормонални лепенки. | Табела OLIGODYNAMIC EFFECT → табела ТРАНСДЕРМАЛЕН ПЪТ (монтаж) + три лепенки до стетоскоп | three different plain medical skin patches on a white table next to a stethoscope |
+| 33 | 1:30 And in the morning, you drink those free radical fighting ions back in. | Ритуалът сутрин, жълтата дума | Една лепенка сутрин и берберинът влиза в кръвта бавно, през целия ден, чак до вечерта. | Човек пие от медна чаша → ръка лепи розова лепенка на рамото сутрин; часовник от сутрин до вечер | a hand applying a small round pink patch to the upper arm in morning window light; a wall clock with the sun moving from morning to evening |
+| 34 | 1:34 The inflammation calms down at the source, where it starts, | Действа при източника; спокойно тяло | Захарта спира да скача и ключалката се отпуска там, откъдето всичко започва. | Спокойно тяло, кръгче → спокойно тяло, кръгче с отворен катинар | a calm full-body figure in soft light, a zoom circle showing an open padlock beside a fat cell |
+| 35 | 1:37 instead of a pill masking it for a few hours. | Контраст с хапчето; ръка бута шишенцето | Вместо капсула, която отива в тоалетната. | Ръка бута шишенце и пясъчен часовник → ръка бута шишенце капсули от плота | a hand sliding a bottle of capsules off a kitchen counter |
+| 36 | 1:40 The joints loosen, the gut settles, the fog lifts, and your energy comes back. | Огледален живот; ключовата дума в жълто | Следобед вече не ти се спи. Вечерта минаваш покрай хладилника. Дънките пак се закопчават. И енергията се връща. | Стълби, градина с куче, „ENERGY“ → бодра на бюрото в 14:00; минава покрай хладилника; закопчава дънки; в градината с куче; „ЕНЕРГИЯТА“ в жълто | a bright alert figure at a desk, clock at two; a smiling figure walking past a closed fridge; a figure buttoning jeans at a mirror; a happy figure gardening with a dog |
+| 37 | 1:44 That is why nothing you tried ever lasted. | Изхвърля провалите | Затова досега нищо не помагаше за дълго. | Изсипва шишенца в кашон в килера → същото | a figure dumping a pile of supplement bottles into a cardboard box in a closet |
+| 38 | 1:46 It was aimed at the symptom, while this reaches the cause. | Растение: симптом/причина | Всичко спираше в стомаха. Това стига до кръвта. | Пръскалка по листата / корени → пръскалка по листата (табелка СТОМАХ), корените светят (табелка КРЪВ) – табелки в монтажа | a plant with a soil cross-section, a spray bottle misting the leaves above while the roots glow below |
+| 39 | 1:50 Step 6 | Карта | Стъпка 6. | Карта (монтаж) | – |
+| 40 | 1:52 And that ritual never disappeared. | Непрекъснатост | А коренът никога не е изчезвал. | Медно гърне на прозореца на изгрев → глинено гърне с жълти корени на прозореца на изгрев | a clay pot with yellow roots on a windowsill at sunrise |
+| 41 | 1:54 In India, resting water in a copper vessel overnight is 5,000 years old, and families still do it every single morning. | Конкретно число + жива практика | В Китай го ползват над 2000 години и днес го има в аптеките. | Индийско село, жена с медна кана → китайско село, жена суши корени на кръгли сита | a Chinese village courtyard, an elderly woman drying yellow roots on round bamboo trays |
+| 42 | 2:00 The vessels are still hammered by hand, a craft recognized by UNESCO. | Институционално признание | Учените са го изследвали в десетки клинични проучвания, а в едно от тях го сравняват с метформин. | Ковач и ЮНЕСКО → учен с епруветка; везна корен срещу бяло хапче в равновесие | a scientist holding a test tube of yellow liquid; a balance scale perfectly level with a yellow root on one pan and a white pill on the other |
+| 43 | 2:05 One brand is finally bringing it back to the rest of us. House of Ayurveda. | Марката връща традицията | А у нас киселият трън си расте по планините. Една марка най-после го върна там, където трябва да стига – в кръвта. На малка розова лепенка. FitPatches. | Бутилката, логото → Родопите с кисел трън; розовият плик (истинска снимка); лого | a Rhodope mountain slope at sunset with barberry bushes; then real product photo |
+| 44 | 2:08 Step 7. One warning. | Карта | Стъпка 7. Едно предупреждение. | Карта (монтаж) | – |
+| 45 | 2:11 Most copper bottles, especially on Amazon, are steel painted to look like copper. | Фалшификатите в очевидния канал; червен Х | Повечето берберин в аптеките и онлайн е в капсули. | Кашони Amazon с червен Х → кашони и рафт с шишенца, червен Х (монтаж) | stacks of cardboard boxes and supplement bottles |
+| 46 | 2:16 Real copper is never cheap, and that is exactly how you catch the fakes. If it is $15, it is not copper. | Зрителят сам стига до извода чрез цена | Ако е шишенце за 15 евро, до кръвта ти стигат 15 цента. | Бутилка $15 → шишенце с етикет 15 €, кръгче с монета 15 цента (цифрите в монтажа) | a supplement bottle with a blank price tag, a zoom circle showing a few small coins |
+| 47 | 2:20 Real copper will not hold a magnet | Тест вкъщи | Обърни шишенцето. Ако пише целулоза и магнезиев стеарат – вече знаеш. | Магнит фалшиво/истинско → ръка обръща шишенце, лупа над етикета (думите в монтажа) | a hand turning a supplement bottle around, a magnifying glass over the blank back label |
+| 48 | 2:25 and House of Ayurveda is the only brand with an SGS certificate you can check yourself. | Доказателство, което само ние имаме | [Само ако има сертификат или тест, който може да се провери.] | – | – |
+| 49 | 2:29 They have never sold on Amazon. | Канал | FitPatches ги няма в аптеките. | Магазинче → аптечна витрина с празно място | a pharmacy display shelf with one empty spot |
+| 50 | 2:31 Each bottle is hammered by hand in small batches, and with copper prices climbing, every run costs more than the last | Логична спешност | Всеки ден с капсулите е още един ден, платен за подуване. И още една вечер пред хладилника. | Партиди, етикет „cost“ → календар с капсула на всеки ден, хладилник в 21:00 | a wall calendar with a capsule drawn on every day, a fridge and a clock at nine beside it |
+| 51 | 2:37 but you buy it once. The pills and the supplements bill you every month for the rest of your life. | Цена срещу месечни плащания | Инжекциите те таксуват над 200 евро всеки месец. Сега FitPatches е 2+1 подарък и плащаш чак когато куриерът го донесе. | Бутилка „ONCE“ срещу хапчета „EVERY MONTH“ → инжекция с дълга сметка срещу розов плик; куриер на вратата | a balance scale, an injection pen with a long bill on one side and a small pink envelope on the other; a courier at a front door handing a parcel to a smiling woman |
+| 52 | 2:45 This is one of those bills, paid a single time with a 30-day money-back guarantee. | Гаранция | [Гаранция – само ако има.] Ако пиеш лекарства за захар, първо питай лекаря. | „30 DAYS“ → само ако има; надпис за лекарствата (монтаж) | – |
+| 53 | 2:50 Put back the one thing they took out of your home. | Финал, който връща към историята | Върни си берберина, който капсулата ти взе. Не го гълтай. Залепи го. | Ръка слага бутилката до чешмата → сутрин до прозореца ръка лепи розова лепенка, шишенцето с капсули е бутнато настрани | morning by a window, a hand applies a small pink patch to the upper arm, a pill bottle pushed aside on the counter |
 
 ---
 
-## ГЛАС (целият текст, ~2:50)
+## ГЛАС (целият текст)
 
 Скандалът с берберина, обяснен като за 5-годишни.
 
 Стъпка 1. Жълтият корен.
-Хиляди години в Китай и Индия лечителите дават на хората един горчив жълт корен.
+Над 2000 години лечителите в Китай и Индия дават на хората един горчив жълт корен.
 В Китай и днес го продават в аптеките като лекарство.
-Помага на тялото да свали захарта след ядене.
-Затова му викат „природния Оземпик“. Оземпик, който расте на храст.
-У нас също расте. Казва се кисел трън.
+Берберинът в него помага на тялото да се справи със захарта след ядене.
+А когато захарта не скача, гладът вечер утихва и мазнините в корема се отключват.
+Природен Оземпик, който расте на храст.
 
-Стъпка 2. После берберинът стана мода в социалните мрежи.
+Стъпка 2. После, през 2023-та, го откриха социалните мрежи.
 Фабриките за добавки видяха пари и го натъпкаха в най-евтиното, което имат – капсула.
-Аптеките и сайтовете се напълниха с „1200 мг Максимална сила“.
-И никой не попита колко от него стига до кръвта.
+Напълниха аптеките с „1200 мг Максимална сила“, а сайтовете – с „природния Оземпик“.
+Коренът тихо изчезна. Останаха капсулите.
 
-Стъпка 3. Така те удрят две вреди наведнъж.
-Червата изпомпват берберина обратно навън, а черният дроб унищожава каквото мине.
-До кръвта стига под един процент. На това му казват бионаличност.
-Останалите 99 стоят в червата ти. Подуване. Газове. Тичане до тоалетната.
-Плащаш за берберин, който не стига до теб, и получаваш корем като балон.
+Стъпка 3. Така две вреди те удрят наведнъж.
+Плащаш за берберин, а от капсулата до кръвта стига под един процент. На това му казват бионаличност.
+А останалите 99 стоят в червата ти. Подуване. Газове. Запек.
+В проучванията това са най-честите оплаквания от берберина на хапчета.
+Оставаш без берберина, който ти трябва, и всеки ден гълташ ново подуване.
 
-Стъпка 4. А същата аптека, която ти продаде капсулите, сега ти продава хапчетата за подуването.
+Стъпка 4. А същата аптека, която ти продаде капсулите, сега ти продава и хапчетата за подуването.
 Плащаш два пъти.
 
 Стъпка 5. Как се оправя? Ето кое е важно.
-След всяко ядене захарта ти скача. Тялото пуска инсулин, а инсулинът е ключалката на мазнините. Докато е висок, мазнините стоят заключени.
-Берберинът помага на тялото да се справи със захарта. Но от капсулата до кръвта не стига почти нищо.
-Захарта продължава да скача, ключалката остава заключена и това се усеща всеки ден. Сънливост след обяд. Вълчи глад в девет вечерта. Твърд корем, който не слиза с никаква диета.
-Още капсули? Още подуване.
-Инжекции? Над 200 евро на месец и гадене всеки ден.
-Но решението е по-старо и по-просто. Кожата.
-От десетилетия лекарите дават лекарства през кожата. Лепенки против болка. Никотинови лепенки. Хормонални лепенки. Наричат го трансдермален път.
-Една лепенка сутрин и берберинът минава през кожата. Без стомах, без черва, без черен дроб. Освобождава се бавно, чак до вечерта.
-Следобед вече не ти се спи. Вечерта минаваш покрай хладилника. Дънките пак се закопчават. И на семейната снимка заставаш отпред.
-Затова досега нищо не помагаше за дълго. Всичко минаваше през стомаха, а стомахът го изхвърляше.
-Това минава покрай него.
+Мазнините в корема стоят зад ключалка. Ключалката е инсулинът.
+След всяко ядене захарта скача, инсулинът се вдига и заключва.
+А берберинът помага на тялото да отключи.
+Когато до кръвта не стига берберин, оставаш на празно.
+Захарта скача без спирачка и ключалката стои заключена.
+И това се усеща всеки ден. Сънливост след обяд. Вълчи глад в девет вечерта. Твърд корем, който не слиза с никаква диета.
+Инжекциите? Над 200 евро на месец и гадене всеки ден.
+Но решението е по-старо и по-просто от инжекциите.
+Когато берберинът мине през кожата, заобикаля стомаха, червата и черния дроб.
+Учените го наричат трансдермален път. Лекарите го ползват от десетилетия – за лепенки против болка, никотинови и хормонални лепенки.
+Една лепенка сутрин и берберинът влиза в кръвта бавно, през целия ден, чак до вечерта.
+Захарта спира да скача и ключалката се отпуска там, откъдето всичко започва.
+Вместо капсула, която отива в тоалетната.
+Следобед вече не ти се спи. Вечерта минаваш покрай хладилника. Дънките пак се закопчават. И енергията се връща.
+Затова досега нищо не помагаше за дълго.
+Всичко спираше в стомаха. Това стига до кръвта.
 
 Стъпка 6. А коренът никога не е изчезвал.
-В Китай и Индия го ползват и днес.
+В Китай го ползват над 2000 години и днес го има в аптеките.
 Учените са го изследвали в десетки клинични проучвания, а в едно от тях го сравняват с метформин.
 А у нас киселият трън си расте по планините.
-Една марка най-после го направи на малка розова лепенка.
+Една марка най-после го върна там, където трябва да стига – в кръвта. На малка розова лепенка.
 FitPatches.
 
 Стъпка 7. Едно предупреждение.
-Повечето берберин в аптеките е в капсули. Обърни шишенцето. Ако пише целулоза и магнезиев стеарат – вече знаеш.
-[А ако на лепенката не пише колко милиграма берберин има – не знаеш какво слагаш на кожата си. – само ако на плика на FitPatches пише.]
+Повечето берберин в аптеките и онлайн е в капсули.
+Ако е шишенце за 15 евро, до кръвта ти стигат 15 цента.
+Обърни шишенцето. Ако пише целулоза и магнезиев стеарат – вече знаеш.
+[Сертификат или тест, който можеш да провериш сам – само ако има.]
 FitPatches ги няма в аптеките.
 Всеки ден с капсулите е още един ден, платен за подуване. И още една вечер пред хладилника.
-Инжекциите са над 200 евро на месец. Сега FitPatches е 2+1 подарък и плащаш чак когато куриерът го донесе.
+Инжекциите те таксуват над 200 евро всеки месец. Сега FitPatches е 2+1 подарък и плащаш чак когато куриерът го донесе.
 [Гаранция – само ако има.]
 Ако пиеш лекарства за захар, първо питай лекаря.
-Не го гълтай. Залепи го.
+Върни си берберина, който капсулата ти взе. Не го гълтай. Залепи го.
 
 ---
 
-## СЦЕНИ
+## Монтаж (не се генерира)
 
-**Стил за всички кадри (промпт, добавя се пред всеки):**
-`Vertical 9:16 storybook illustration in ink and soft watercolor, simple faceless white round-headed mannequin characters with tiny dot eyes and a small line mouth, hand-drawn paper texture, cinematic lighting, no text, no letters, no numbers, no logos.`
-
-**Палитри:**
-- **[ТОПЛО]** `warm sepia and amber palette, nostalgic` – миналото и традицията.
-- **[ТЪМНО]** `desaturated blue-grey palette, gloomy` – проблемът.
-- **[СВЕТЛО]** `bright cream and soft peach palette, hopeful morning light` – решението.
-
-**Монтаж (не се генерира):**
-- карти „Стъпка 1…7“: ръкописен текст в рамка на хартиен фон;
-- черни карти с една дума: „КАПСУЛА“, „ДВА ПЪТИ“;
-- надписи дума по дума: бели, удебелени, с черен контур, 2–3 думи наведнъж. Жълти: БЕРБЕРИН, ПОД 1%, ИНСУЛИН, ТРАНСДЕРМАЛЕН. Червени: ПОДУВАНЕ, 200 €;
-- табели-свитъци с термин и кръгче с увеличение: БИОНАЛИЧНОСТ, ИНСУЛИН, ТРАНСДЕРМАЛЕН ПЪТ.
-
-Текстът на табелите се слага в монтажа, не в генерираната картинка, за да не излезе с грешни букви. Всеки кадър е 2–4 сек с бавно приближаване.
-
-| # | Време | Глас (откъс) | Кадър | Промпт |
-|---|---|---|---|---|
-| 1 | 0:00 | Скандалът с берберина… | [ТОПЛО] Мъж в шлифер и шапка с пръст на устните, в сянка. Зад него на слънчева маса майка дава на дъщеря си шишенце с жълти капсули. Жълт етикет с куката (монтаж). | a mysterious man in a trench coat and fedora holds a finger to his lips in the foreground shadow; behind him at a sunny kitchen table a mother hands her young daughter a bottle of yellow capsules |
-| 2 | 0:03 | Стъпка 1 | Карта „Стъпка 1“ (монтаж) | – |
-| 3 | 0:05 | Хиляди години в Китай и Индия… | [ТОПЛО] Старинна карта на Азия, ръка слага светещи жълти маркери по Китай и Индия. | an antique map of Asia on a wooden table, a gloved hand placing glowing golden markers across China and India, brass compass and scrolls |
-| 4 | 0:08 | …лечителите дават на хората един горчив жълт корен | [ТОПЛО] Стара китайска аптека с дървени чекмеджета. Лечител подава на старица купа жълта отвара, корени висят да съхнат. | an old traditional Chinese apothecary with wooden drawers, a healer hands an elderly woman a bowl of yellow herbal brew, bundles of yellow roots drying overhead |
-| 5 | 0:11 | В Китай и днес го продават в аптеките като лекарство | [ТОПЛО] Съвременна китайска аптека, фармацевтка подава кутия на клиент. | a modern Chinese pharmacy counter, a pharmacist hands a small medicine box to a customer, tidy shelves behind |
-| 6 | 0:13 | Помага на тялото да свали захарта след ядене | [ТОПЛО] Човече след обяд с празна чиния. До него вълниста линия, която се изглажда. | a figure sitting after lunch with an empty plate, beside him a wavy glowing line that smooths out into a calm gentle curve |
-| 7 | 0:16 | …„природния Оземпик“. Оземпик, който расте на храст. | [ТОПЛО] Храст с червени плодчета, корените му светят като злато под земята. | a barberry bush with small red berries, its roots glowing like gold under the soil, cross-section of the ground |
-| 8 | 0:19 | У нас също расте. Казва се кисел трън. | [ТОПЛО] Родопски склон, баба с кърпа минава покрай храст кисел трън, село в далечината. | a Bulgarian mountain slope in the Rhodopes, an old woman with a headscarf walks past a barberry bush, a village with red-tiled roofs in the distance |
-| 9 | 0:21 | Стъпка 2 | Карта (монтаж) | – |
-| 10 | 0:23 | …стана мода в социалните мрежи | [ТЪМНО] Ръка държи телефон. На екрана видео с жълти капсули и летящи сърчица. | a hand holding a smartphone showing a video of yellow capsules with floating heart icons, dim room |
-| 11 | 0:26 | Фабриките за добавки видяха пари… | [ТЪМНО] Сива фабрика с комини, конвейер с хиляди жълти капсули. | a grey industrial factory hall with smokestacks outside the windows, conveyor belts carrying thousands of yellow capsules |
-| 12 | 0:28 | …натъпкаха в най-евтиното – капсула | [ТЪМНО] Мъж в костюм с лопата пресипва жълт прах в купчина празни капсули. | a man in a dark suit shoveling yellow powder into a huge pile of empty gelatin capsules |
-| 13 | 0:30 | „1200 мг Максимална сила“ | [ТЪМНО] Ръка в бяла ръкавица реди шишенца по безкраен аптечен рафт. | a white-gloved hand lining up identical supplement bottles on an endless pharmacy shelf |
-| 14 | 0:32 | И никой не попита… | Черна карта „КАПСУЛА“ (монтаж) | – |
-| 15 | 0:33 | Стъпка 3 | Карта (монтаж) | – |
-| 16 | 0:35 | Така те удрят две вреди наведнъж | [ТЪМНО] Човече в сива кухня гълта капсула с чаша вода. | a figure in a grey kitchen swallowing a yellow capsule with a glass of water |
-| 17 | 0:37 | Червата изпомпват берберина обратно навън… | [ТЪМНО] Стилизиран разрез на червата: капсулата се разтваря, малки помпи изтласкват жълтите частици обратно. | a stylized cutaway of the intestine, a dissolving capsule releasing yellow particles, tiny pumps pushing the particles back out, arrows |
-| 18 | 0:40 | …черният дроб унищожава каквото мине | [ТЪМНО] Черен дроб като сива преса, жълтите частици се разпадат на прах. | a stylized liver drawn like a grey mechanical press crushing yellow particles into dust |
-| 19 | 0:43 | Под един процент… бионаличност | [ТЪМНО] Везна: в едната чашка 1 жълто зрънце, в другата цяла купчина. Табела БИОНАЛИЧНОСТ (монтаж). | an old balance scale, one pan holds a single tiny yellow grain, the other pan is piled high with yellow grains |
-| 20 | 0:46 | Подуване. Газове. | [ТЪМНО] Човече с подут корем като балон, държи се за корема. | a figure with a swollen belly like a balloon, holding the belly with both hands, worried |
-| 21 | 0:48 | Тичане до тоалетната | [ТЪМНО] Човече тича по коридор към вратата на тоалетната. | a figure hurrying down a dim hallway toward a bathroom door |
-| 22 | 0:50 | Плащаш за берберин, който не стига до теб… | [ТЪМНО] Портфейл, от който монети падат в празни капсули. | an open wallet with coins falling into a pile of empty capsules |
-| 23 | 0:52 | Стъпка 4 | Карта (монтаж) | – |
-| 24 | 0:54 | …сега ти продава хапчетата за подуването | [ТЪМНО] Ръка на аптечно гише слага второ шишенце до първото. | a hand at a pharmacy counter placing a second pill bottle next to the first one |
-| 25 | 0:56 | Плащаш два пъти. | Черна карта „ДВА ПЪТИ“ (монтаж) | – |
-| 26 | 0:57 | Стъпка 5 | Карта (монтаж) | – |
-| 27 | 1:00 | След всяко ядене захарта ти скача | [ТЪМНО] Човече пред чиния паста, над него линия, която скача като планински връх. | a figure at a table with a plate of pasta, above him a glowing line shooting up like a mountain peak |
-| 28 | 1:04 | …инсулинът е ключалката на мазнините | [ТЪМНО] Врата с голям старинен катинар, през ключалката се вижда стая, пълна с жълти буци мазнина. Табела ИНСУЛИН (монтаж). | a heavy door with a large old padlock, through the keyhole a room stacked with soft yellow blobs of fat |
-| 29 | 1:08 | Но от капсулата до кръвта не стига почти нищо | [ТЪМНО] Малко жълти частици стигат до кръвоносен съд. Повечето спират пред него. | a few yellow particles reaching a red blood vessel while most of them stop and scatter before it |
-| 30 | 1:11 | …това се усеща всеки ден | [ТЪМНО] Човече в цял ръст. Червено светят главата, стомахът и коремът (като фигурата със светещите стави в оригинала). | a full-body figure standing, soft red glowing spots on the head, the stomach and the belly, gloomy background |
-| 30а | 1:13 | Сънливост след обяд | [ТЪМНО] Човече заспива на бюрото, часовникът е на два следобед. | a figure dozing off at an office desk, a wall clock showing two o'clock in the afternoon |
-| 30б | 1:15 | Вълчи глад в девет вечерта | [ТЪМНО] Човече пред отворен хладилник в тъмна кухня, стенен часовник на девет. | a figure standing in front of an open glowing fridge in a dark kitchen, a wall clock showing nine o'clock |
-| 30в | 1:17 | Твърд корем, който не слиза с никаква диета | [ТЪМНО] Човече мери корема си с шивашки метър, до него листче с диета и чиния броколи. | a figure measuring a round belly with a tape measure, a diet sheet and a plate of broccoli on the table beside |
-| 31 | 1:15 | Още капсули? Още подуване. | [ТЪМНО] Купчина шишенца пред човече с още по-голям корем. | a tall pile of pill bottles in front of a figure with an even bigger swollen belly |
-| 32 | 1:18 | Инжекции? Над 200 евро на месец… | [ТЪМНО] Човече с инжекционна писалка, от ръката му се развива дълга касова бележка до пода. | a figure holding an injection pen while a very long paper receipt unrolls from his hand onto the floor |
-| 33 | 1:21 | …и гадене всеки ден | [ТЪМНО] Човече се държи за мивката, лошо му е. | a figure leaning over a bathroom sink, feeling sick |
-| 34 | 1:24 | Решението е по-старо и по-просто. Кожата. | [СВЕТЛО] Отблизо рамо на жена в сутрешна светлина до прозорец. | a close-up of a woman's bare shoulder in soft morning window light, calm |
-| 35 | 1:27 | От десетилетия лекарите дават лекарства през кожата… | [СВЕТЛО] Три различни лепенки на бяла маса до стетоскоп. | three different plain medical skin patches on a white table next to a stethoscope |
-| 36 | 1:31 | Трансдермален път | [СВЕТЛО] Разрез на кожата: слоеве, жълти частици минават надолу до капиляр. Табела ТРАНСДЕРМАЛЕН ПЪТ (монтаж). | a cutaway of skin layers, golden particles gently passing down through the layers into a small blood capillary |
-| 37 | 1:35 | Една лепенка сутрин… | [СВЕТЛО] Ръка лепи малка розова кръгла лепенка на рамото, сутрин до прозореца. | a hand applying a small round pink patch to the upper arm, morning light by a window |
-| 38 | 1:38 | Освобождава се бавно, чак до вечерта | [СВЕТЛО] Часовник, по който слънцето минава от сутрин до вечер, лепенката леко свети. | a wall clock with a sun moving from morning to evening, a soft glow from a small pink patch on a shoulder |
-| 39 | 1:41 | Вечерта минаваш покрай хладилника | [СВЕТЛО] Човече минава покрай хладилника вечер, усмихнато, с книга в ръка. | a smiling figure walking past a closed fridge in the evening holding a book |
-| 40 | 1:43 | Следобед вече не ти се спи | [СВЕТЛО] Човече на бюрото следобед, бодро, пише и се усмихва, часовникът е на два. | a bright, alert figure working at a desk in the afternoon, smiling, a wall clock showing two o'clock |
-| 41 | 1:45 | Дънките пак се закопчават | [СВЕТЛО] Човече закопчава дънки пред огледало и се усмихва. | a figure buttoning jeans in front of a mirror, pleased |
-| 42 | 1:47 | И на семейната снимка заставаш отпред | [СВЕТЛО] Семейна снимка на плажа, човечето е на първия ред. | a family photo on a sunny beach, the figure standing proudly in the front row |
-| 43 | 1:50 | Всичко минаваше през стомаха… Това минава покрай него. | [СВЕТЛО] Растение с разрез на почвата. Отгоре пръскалка мокри листата, отдолу корените светят. | a plant with a soil cross-section, a spray bottle misting the leaves above while the roots glow below |
-| 44 | 1:54 | Стъпка 6 | Карта (монтаж) | – |
-| 45 | 1:56 | В Китай и Индия го ползват и днес | [ТОПЛО] Китайско село, възрастна жена суши жълти корени на кръгли сита. | a Chinese village courtyard, an elderly woman drying yellow roots on round bamboo trays |
-| 46 | 1:59 | …десетки клинични проучвания… | [ТОПЛО] Учен в лаборатория държи епруветка с жълта течност. | a scientist in a lab coat holding up a test tube with yellow liquid, shelves of glassware |
-| 47 | 2:02 | …сравняват с метформин | [ТОПЛО] Везна в равновесие: жълт корен срещу бяло хапче. | a balance scale perfectly level, a yellow root on one pan and a single white pill on the other |
-| 48 | 2:04 | А у нас киселият трън си расте по планините | [ТОПЛО] Родопски склон с храсти кисел трън на залез. | a Rhodope mountain slope at sunset covered with barberry bushes with red berries |
-| 49 | 2:07 | …малка розова лепенка. FitPatches. | Продуктов кадър: малкият розов плик и лепенката върху ленен плат. Истинска снимка на продукта. | – (истинска продуктова снимка) |
-| 50 | 2:09 | FitPatches | Лого (монтаж) | – |
-| 51 | 2:11 | Стъпка 7 | Карта (монтаж) | – |
-| 52 | 2:13 | Повечето берберин в аптеките е в капсули | [СВЕТЛО] Рафт с шишенца с капсули. Червен Х (монтаж). | a shelf of identical supplement bottles in a pharmacy |
-| 53 | 2:16 | Обърни шишенцето… вече знаеш | [СВЕТЛО] Ръка обръща шишенце, лупа над етикета. Думите на етикета се пишат в монтажа. | a hand turning a supplement bottle around, a magnifying glass over the blank back label |
-| 54 | 2:20 | [ако не пише колко мг…] | [СВЕТЛО] Евтина безименна лепенка в картонена кутия, голям въпросителен знак. | a cheap plain unlabeled skin patch in a cardboard box with a big question mark above it |
-| 55 | 2:24 | FitPatches ги няма в аптеките | [СВЕТЛО] Аптечна витрина с празно място на рафта. | a pharmacy display shelf with one empty spot |
-| 56 | 2:27 | Всеки ден с капсулите… още една вечер пред хладилника | [ТЪМНО] Календар, на всеки ден капсула. До него хладилник, часовник на девет. | a wall calendar with a capsule drawn on every day, next to it a fridge and a clock at nine |
-| 57 | 2:31 | Инжекциите са над 200 евро на месец… 2+1 | [СВЕТЛО] Везна: инжекционна писалка с дълга сметка срещу малък розов плик. Цените в монтажа. | a balance scale, an injection pen with a long bill on one side and a small pink envelope on the other |
-| 58 | 2:35 | …плащаш чак когато куриерът го донесе | [СВЕТЛО] Куриер на вратата подава колет на усмихната жена. | a delivery courier at a front door handing a parcel to a smiling woman |
-| 59 | 2:39 | [гаранция] | Само ако има. | – |
-| 60 | 2:42 | Ако пиеш лекарства за захар… | Малък надпис върху следващия кадър (монтаж) | – |
-| 61 | 2:44 | Не го гълтай. Залепи го. | [СВЕТЛО] Сутрин до прозореца ръка лепи розова лепенка на рамото. На плота шишенцето с капсули е бутнато настрани. | morning by a window, a hand applies a small pink patch to the upper arm, a pill bottle pushed aside on the counter |
-
-**Общо за генериране:** 48 кадъра (без картите, логото и продуктовата снимка).
+- **Стил за всички кадри (промпт пред всеки):** `Vertical 9:16 storybook illustration in ink and soft watercolor, simple faceless white round-headed mannequin characters with tiny dot eyes and a small line mouth, hand-drawn paper texture, cinematic lighting, no text, no letters, no numbers, no logos.`
+- **Палитри:**
+  - [ТОПЛО] сепия и кехлибар – стъпки 1 и 6;
+  - [ТЪМНО] синьо-сиво – стъпки 2, 3, 4 и проблемът в 5;
+  - [СВЕТЛО] крем и праскова – решението в 5 и стъпка 7.
+- **Карти „Стъпка N“:** на хартиен фон.
+- **Черни карти с една дума:** „КОРЕНЪТ“, „ДВА ПЪТИ“.
+- **Надписи дума по дума:** бели, удебелени, с черен контур.
+  - Жълти: БЕРБЕРИН, БИОНАЛИЧНОСТ, ИНСУЛИН, ТРАНСДЕРМАЛЕН, ЕНЕРГИЯТА.
+  - Червени: МАЗНИНИТЕ, ПОДУВАНЕ, 200 €.
+- **Табели-свитъци и всички цифри и думи в кадър:** само в монтажа, за да няма грешни букви.
 
 ---
 
 ## Да се провери преди създаване
 
-- **„Минава през кожата… освобождава се бавно чак до вечерта“**: трябват данни от производителя.
-- **Милиграмите на плика**: ако на FitPatches не пише колко мг има, редът се маха.
+- **„Заобикаля стомаха… влиза в кръвта бавно чак до вечерта“, „захарта спира да скача“, „енергията се връща“**: трябват данни от производителя.
+- **„Над 2000 години в Китай“** (Шънън Бенцао): да се потвърди формулировката.
 - **„FitPatches ги няма в аптеките“**: да се потвърди.
-- **Гаранция**: само ако има.
-- **Цената на инжекциите** (над 200 евро на месец) да се провери за 2026.
+- **Сертификат/тест и гаранция**: само ако ги има.
+- **Цената на инжекциите** (над 200 евро на месец): да се провери за 2026.
 - **Вярно:**
-  - Китай и Индия, хиляди години;
   - в Китай берберинът е лекарство в аптеките;
-  - десетки клинични проучвания за захарта;
-  - проучване, което го сравнява с метформин;
-  - „природният Оземпик“ като прякор;
-  - киселият трън расте в България и съдържа берберин;
-  - под 1% усвояване от капсула, червата и черният дроб;
-  - подуване;
+  - десетки клинични проучвания за захарта, едно го сравнява с метформин;
+  - прякорът „природният Оземпик“ от 2023;
+  - под 1% усвояване от капсула;
+  - подуване, газове и запек са най-честите оплаквания;
+  - инсулинът спира изгарянето на мазнини;
   - лепенките с лекарства от десетилетия;
-  - инсулинът спира изгарянето на мазнини.
+  - киселият трън расте в България.
