@@ -25,7 +25,7 @@ def main():
     args = sys.argv[1:]
     res, ref, cfile, vdir = "720p", None, "chunks.json", "video"
     if "--file" in args:
-        i = args.index("--file"); cfile = args[i + 1]; vdir = "video_vo"; del args[i:i + 2]
+        i = args.index("--file"); cfile = args[i + 1]; vdir = "video_" + cfile.replace("chunks_","").replace(".json",""); del args[i:i + 2]
     if "--res" in args:
         i = args.index("--res"); res = args[i + 1]; del args[i:i + 2]
     if "--ref" in args:
