@@ -23,15 +23,17 @@ def call(url, body=None):
 
 def main():
     args = sys.argv[1:]
-    res, ref = "720p", None
+    res, ref, cfile, vdir = "720p", None, "chunks.json", "video"
+    if "--file" in args:
+        i = args.index("--file"); cfile = args[i + 1]; vdir = "video_vo"; del args[i:i + 2]
     if "--res" in args:
         i = args.index("--res"); res = args[i + 1]; del args[i:i + 2]
     if "--ref" in args:
         i = args.index("--ref"); ref = args[i + 1]; del args[i:i + 2]
-    chunks = json.load(open(os.path.join(HERE, "chunks.json"), encoding="utf-8"))
-    os.makedirs(os.path.join(HERE, "video"), exist_ok=True)
+    chunks = json.load(open(os.path.join(HERE, cfile), encoding="utf-8"))
+    os.makedirs(os.path.join(HERE, vdir), exist_ok=True)
     todo = [c for c in chunks if (not args or c["id"] in args)
-            and not os.path.exists(os.path.join(HERE, "video", c["id"] + ".mp4"))]
+            and not os.path.exists(os.path.join(HERE, vdir, c["id"] + ".mp4"))]
     tasks_path = os.path.join(HERE, "tasks.json")
     tasks = json.load(open(tasks_path)) if os.path.exists(tasks_path) else {}
     pending = {}
@@ -51,7 +53,7 @@ def main():
             d = call(API + "/recordInfo?taskId=" + tid)["data"]
             if d["state"] == "success":
                 url = json.loads(d["resultJson"])["resultUrls"][0]
-                urllib.request.urlretrieve(url, os.path.join(HERE, "video", cid + ".mp4"))
+                urllib.request.urlretrieve(url, os.path.join(HERE, vdir, cid + ".mp4"))
                 print(cid, "done"); del pending[cid]
             elif d["state"] == "fail":
                 print(cid, "FAILED:", d.get("failMsg")); del pending[cid]
