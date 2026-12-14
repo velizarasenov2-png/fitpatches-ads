@@ -12,10 +12,10 @@
 |---|---|---|---|---|---|
 | 1 | 0:00 The Copper Pipe Scandal Explained Like You're Five | Обещание + „скандал“ + „като за 5-годишни“ | Скандалът с берберина, обяснен като за 5-годишни. | Мъж в шлифер с пръст на устните + семейство на чешмата → мъж в шлифер с пръст на устните, зад него майка дава на дъщеря шишенце с жълти капсули на кухненската маса | a mysterious man in a trench coat and fedora holds a finger to his lips in the foreground shadow; behind him at a sunny kitchen table a mother hands her young daughter a bottle of yellow capsules |
 | 2 | 0:03 Step 1. Copper Pipes | Карта, заглавието е самият предмет | Стъпка 1. Жълтият корен. | Карта „Стъпка 1“ (монтаж) | – |
-| 3 | 0:05 For most of the last century, every American home ran its water through copper | Факт, с който никой не спори + мащаб + време | Над 2000 години лечителите в Китай и Индия дават на хората един горчив жълт корен. | Карта, по която се строи мрежа → старинна карта на Азия, ръка слага светещи маркери по Китай и Индия | an antique map of Asia on a wooden table, a gloved hand placing glowing golden markers across China and India |
-| 4 | 0:09 and hospitals gave patients copper water to drink | Институционален авторитет | В Китай и днес го продават в аптеките като лекарство. | Болнично отделение, сестра подава медна кана → китайска аптека, фармацевтка подава кутия | a traditional Chinese pharmacy with wooden drawers, a pharmacist hands a small medicine box to an elderly customer, yellow roots drying overhead |
-| 5 | 0:12 Copper kills the bacteria in still water | Полза 1 + диаграма с табела и кръгче | Берберинът в него помага на тялото да се справи със захарта след ядене. | Разрез на тръба с бактерии, табела STILL WATER → разрез на кръвоносен съд с кристалчета захар, жълти частици ги подреждат; табела ЗАХАР + кръгче (монтаж) | a cutaway of a blood vessel with small white sugar crystals, golden particles calmly sorting and clearing them, a zoom circle inset |
-| 6 | 0:14 and leaves behind the one mineral your body uses to put down inflammation | Полза 2, закачена за вярване; светеща пътека до коляното, червената дума | А когато захарта не скача, гладът вечер утихва и коремът започва да изчезва. | Човек пие, светла пътека до коляното → човече след вечеря, светла пътека до корема, катинарът на корема се отваря; „МАЗНИНИТЕ“ в червено | a figure sitting after dinner, a soft golden glowing path running down to the belly where a small padlock clicks open |
+| 3 | 0:05 For most of the last century, every American home ran its water through copper | Факт, с който никой не спори + мащаб + време | Повече от хиляда години китайските лечители дават един горчив жълт корен при „болестта на жаждата“. Така наричали диабета. | Карта, по която се строи мрежа → стара китайска лечебница: лечител подава купа жълта отвара на жаден мъж, около него празни кани с вода | an old Chinese healer's room with wooden drawers and drying yellow roots, the healer hands a bowl of yellow brew to a very thirsty man surrounded by empty water jugs |
+| 4 | 0:09 and hospitals gave patients copper water to drink | Институционален авторитет: болниците | По-късно берберинът от този корен влиза в китайските болници. Дават го на пациенти с разстроен стомах. | Болнично отделение, сестра подава медна кана → китайско болнично отделение, сестра раздава жълти таблетки на пациентите по леглата | a long old Chinese hospital ward with iron beds, a nurse in a white cap handing small yellow tablets and cups of water to patients in their beds |
+| 5 | 0:12 Copper kills the bacteria in still water | Полза 1: откритието | И лекарите забелязват нещо: на пациентите с диабет им пада и захарта. | Разрез на тръба с бактерии → лекар гледа картон с крива на захарта, която пада, и вдига вежди; табела ЗАХАР + кръгче (монтаж) | a hospital doctor in a white coat holding a patient chart with a line falling downward, raised eyebrows, a nurse looking over his shoulder |
+| 6 | 0:14 and leaves behind the one mineral your body uses to put down inflammation | Полза 2, закачена за вярване; светеща пътека, червената дума | А когато захарта не скача, гладът вечер утихва и коремът започва да изчезва. | Човек пие, светла пътека до коляното → човече след вечеря, светла пътека до корема, коремът се стопява; „КОРЕМЪТ“ в червено | a figure sitting after dinner, a soft golden glowing path running down to the belly, the belly gently shrinking |
 | 7 | 0:18 It was medicine built into the walls. | Образ-метафора, който се помни | Природен Оземпик, който расте на храст. | Медна тръба в стената, семейство пие → храст с червени плодчета, корените светят като злато, семейство до него | a barberry bush with small red berries in a sunny garden, its roots glowing like gold in a soil cross-section, a family standing beside it |
 | 8 | 0:20 Step 2. | Карта | Стъпка 2. | Карта (монтаж) | – |
 | 9 | 0:21 Then, after the war, the chemical companies that had scaled up plastic needed a new market for it | Времева котва + общ враг + мотив; мъж в костюм планира пред карта | После, през 2023-та, го откриха социалните мрежи. Фабриките за добавки видяха пари… | Фабрика за тръби, мъж в костюм пред карта → телефон със сърчица; мъж в костюм пред табло с растящи продажби | a man in a dark suit pointing at a wall chart of soaring sales with a stick, a smartphone with floating hearts on the desk |
@@ -50,7 +50,7 @@
 | 38 | 1:46 It was aimed at the symptom, while this reaches the cause. | Растение: симптом/причина | Всичко спираше в стомаха. Това стига до кръвта. | Пръскалка по листата / корени → пръскалка по листата (табелка СТОМАХ), корените светят (табелка КРЪВ) – табелки в монтажа | a plant with a soil cross-section, a spray bottle misting the leaves above while the roots glow below |
 | 39 | 1:50 Step 6 | Карта | Стъпка 6. | Карта (монтаж) | – |
 | 40 | 1:52 And that ritual never disappeared. | Непрекъснатост | Но в Китай коренът никога не е изчезвал. | Медно гърне на прозореца на изгрев → глинено гърне с жълти корени на прозореца на изгрев | a clay pot with yellow roots on a windowsill at sunrise |
-| 41 | 1:54 In India, resting water in a copper vessel overnight is 5,000 years old, and families still do it every single morning. | Конкретно число + жива практика | Там го ползват над 2000 години, и до днес. | Индийско село, жена с медна кана → китайско село, жена суши корени на кръгли сита | a Chinese village courtyard, an elderly woman drying yellow roots on round bamboo trays |
+| 41 | 1:54 In India, resting water in a copper vessel overnight is 5,000 years old, and families still do it every single morning. | Конкретно число + жива практика | Там го ползват повече от хиляда години, и до днес. | Индийско село, жена с медна кана → китайско село, жена суши корени на кръгли сита | a Chinese village courtyard, an elderly woman drying yellow roots on round bamboo trays |
 | 42 | 2:00 The vessels are still hammered by hand, a craft recognized by UNESCO. | Институционално признание | Изследван е в десетки клинични проучвания, а в едно го сравняват с метформин. | Ковач и ЮНЕСКО → учен с епруветка; везна корен срещу бяло хапче в равновесие | a scientist holding a test tube of yellow liquid; a balance scale perfectly level with a yellow root on one pan and a white pill on the other |
 | 43 | 2:05 One brand is finally bringing it back to the rest of us. House of Ayurveda. | Марката връща традицията | Една марка най-после го върна там, където трябва – в кръвта. На малка розова лепенка. FitPatches. | Бутилката, логото → розовият плик (истинска снимка); лого | – (истинска продуктова снимка) |
 | 44 | 2:08 Step 7. One warning. | Карта | Стъпка 7. Едно предупреждение. | Карта (монтаж) | – |
@@ -71,9 +71,9 @@
 Скандалът с берберина, обяснен като за 5-годишни.
 
 Стъпка 1. Жълтият корен.
-Над 2000 години лечителите в Китай и Индия дават на хората един горчив жълт корен.
-В Китай и днес го продават в аптеките като лекарство.
-Берберинът в него помага на тялото да се справи със захарта след ядене.
+Повече от хиляда години китайските лечители дават един горчив жълт корен при „болестта на жаждата“. Така наричали диабета.
+По-късно берберинът от този корен влиза в китайските болници. Дават го на пациенти с разстроен стомах.
+И лекарите забелязват нещо: на пациентите с диабет им пада и захарта.
 А когато захарта не скача, гладът вечер утихва и коремът започва да изчезва.
 Природен Оземпик, който расте на храст.
 
@@ -110,7 +110,7 @@
 Всичко спираше в стомаха. Това стига до кръвта.
 
 Стъпка 6. Но в Китай коренът никога не е изчезвал.
-Там го ползват над 2000 години, и до днес.
+Там го ползват повече от хиляда години, и до днес.
 Изследван е в десетки клинични проучвания, а в едно го сравняват с метформин.
 Една марка най-после го върна там, където трябва – в кръвта. На малка розова лепенка.
 FitPatches.
@@ -148,7 +148,7 @@ FitPatches ги няма в аптеките.
 ## Да се провери преди създаване
 
 - **„Заобикаля стомаха… влиза в кръвта бавно чак до вечерта“, „захарта спира да скача“, „енергията се връща“**: трябват данни от производителя.
-- **„Над 2000 години в Китай“** (Шънън Бенцао): да се потвърди формулировката.
+- **Китай:** жълтият корен (Coptis, хуанлиен) е описван в китайската медицина при „болестта на жаждата“ (сяокъ, състояние като диабета) от над хиляда години. В Китай берберинът се дава в болниците при разстройство от десетилетия. Понижаването на захарта е забелязано при диабетици, лекувани за разстройство (китайско проучване от 1988). Формулировките да се потвърдят преди пускане.
 - **„FitPatches ги няма в аптеките“**: да се потвърди.
 - **Сертификат/тест и гаранция**: само ако ги има.
 - **Цената на инжекциите** (над 200 евро на месец): да се провери за 2026.
