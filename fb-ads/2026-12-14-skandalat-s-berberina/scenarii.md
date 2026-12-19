@@ -60,7 +60,7 @@
 | 48 | 2:25 and House of Ayurveda is the only brand with an SGS certificate you can check yourself. | Доказателство, което само ние имаме | [Само ако има сертификат или тест, който може да се провери.] | – | – |
 | 49 | 2:29 They have never sold on Amazon. | Канал | FitPatches ги няма в аптеките. | Магазинче → аптечна витрина с празно място | a pharmacy display shelf with one empty spot |
 | 50 | 2:31 Each bottle is hammered by hand in small batches, and with copper prices climbing, every run costs more than the last | Логична спешност | Всеки ден с капсулите е още един ден, платен за подуване. И още една вечер пред хладилника. | Партиди, етикет „cost“ → календар с капсула на всеки ден, хладилник в 21:00 | a wall calendar with a capsule drawn on every day, a fridge and a clock at nine beside it |
-| 51 | 2:37 but you buy it once. The pills and the supplements bill you every month for the rest of your life. | Цена срещу месечни плащания | Инжекциите те таксуват над 200 евро всеки месец. Сега FitPatches е 2+1 подарък и плащаш чак когато куриерът го донесе. | Бутилка „ONCE“ срещу хапчета „EVERY MONTH“ → инжекция с дълга сметка срещу розов плик; куриер на вратата | a balance scale, an injection pen with a long bill on one side and a small pink envelope on the other; a courier at a front door handing a parcel to a smiling woman |
+| 51 | 2:37 but you buy it once. The pills and the supplements bill you every month for the rest of your life. | Цена срещу месечни плащания | Инжекциите те таксуват над 200 евро всеки месец. Сега FitPatches е 3+2 подарък и плащаш чак когато куриерът го донесе. | Бутилка „ONCE“ срещу хапчета „EVERY MONTH“ → инжекция с дълга сметка срещу розов плик; куриер на вратата | a balance scale, an injection pen with a long bill on one side and a small pink envelope on the other; a courier at a front door handing a parcel to a smiling woman |
 | 52 | 2:45 This is one of those bills, paid a single time with a 30-day money-back guarantee. | Гаранция | – (махнато от потребителя) | Малък надпис в последния кадър (монтаж, без глас): „Ако пиеш лекарства за захар, първо питай лекаря.“ | – |
 | 53 | 2:50 Put back the one thing they took out of your home. | Финал, който връща към историята | Берберинът не е проблемът. Пътят е. Не го гълтай. Залепи го. | Ръка слага бутилката до чешмата → сутрин до прозореца ръка лепи розова лепенка, шишенцето с капсули е бутнато настрани | morning by a window, a hand applies a small pink patch to the upper arm, a pill bottle pushed aside on the counter |
 
@@ -122,7 +122,7 @@ FitPatches.
 [Сертификат или тест, който можеш да провериш сам – само ако има.]
 FitPatches ги няма в аптеките.
 Всеки ден с капсулите е още един ден, платен за подуване. И още една вечер пред хладилника.
-Инжекциите те таксуват над 200 евро всеки месец. Сега FitPatches е 2+1 подарък и плащаш чак когато куриерът го донесе.
+Инжекциите те таксуват над 200 евро всеки месец. Сега FitPatches е 3+2 подарък и плащаш чак когато куриерът го донесе.
 Берберинът не е проблемът. Пътят е. Не го гълтай. Залепи го.
 
 ---
