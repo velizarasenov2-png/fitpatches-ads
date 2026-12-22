@@ -115,6 +115,143 @@
 
 ---
 
+## 12 скандални куки (кука 7–18, проверени за ръба на Мета, езика и историята)
+
+Всяка заменя началото на видеото. „Продължава от“ казва от кой кадър върви историята след куката и какво се реже, за да не се чува два пъти. Всички факти са от видеото или от печелившия текст. Където гласът е по-смел от картината, картината нарочно е чиста: анимирани животни + нещо сексуално в кадъра Мета чете като съдържание, привлекателно за деца. Куки 8 и 11 са на един и същ кадър с хотелския коридор, затова с една генерация се тестват две куки.
+
+### Кука 7 · Спалнята и сексът
+
+- **Казва се:** Бях с тениска по време на секс. Осем години.
+- **Надпис:** 8 години с тениска по време на С*кс
+- **Картина:** Тъмна кухня под една висяща лампа: котката в огромната розова тениска се оглежда наляво и надясно, навежда се към камерата и вдига лапа до устата си, все едно ще издаде тайна, а ушите ѝ се прилепват от срам.
+- **Кадър:** нов
+- **Промпт:** Dark kitchen at night lit only by a single warm pendant lamp hanging over the table. DESI, in a huge faded pink t-shirt, sits alone at the kitchen table facing the camera, her face in the middle third of the frame. She glances left and right as if checking that nobody is listening, then leans in toward the camera and raises one paw beside her mouth as if about to confess a secret, her cheeks flushing and her ears flattening with embarrassment. Her mouth stays closed, she does not speak. One continuous shot, eye-level camera, full head and ears inside the frame. DESI is clearly a mature adult with an adult face; paws act as hands, never human hands, no extra limbs; no text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 2; редът и картината на кадър 1 се махат, защото „осем години“ и „тениска“ вече са казани, а „я“ в кадър 2 пак сочи към тениската
+- **Защо спира скрола:** Това е заглавието от рекламата със 227 покупки, казано на глас като прошепната изповед, каквато никоя приятелка не би направила.
+- **Ръбът:** Изговореното „секс“ върху анимирани животни е най-рисковото място, затова надписът е със звездичка, а котката е облечена и сама в кухнята; ако Мета я спре, мини на кука 10, където думата е заглушена с бийп.
+
+### Кука 8 · Спалнята и сексът
+
+- **Казва се:** Качих се отгоре му. На светло. На 54.
+- **Надпис:** Отгоре му. На светло. На 54.
+- **Картина:** Хотелски коридор нощем: котката в лятна рокля влиза в стаята си със спокойна, уверена полуусмивка и гледа напред, не към камерата, вратата се затваря и под нея остава да свети ярка ивица светлина.
+- **Кадър:** нов
+- **Промпт:** A quiet hotel corridor at night with warm wall sconces and a window to the dark sea at the far end. DESI, in a light summer dress, walks to the open door of her hotel room, her face in three-quarter profile toward the camera with a calm, confident half-smile, looking ahead into the room and never at the camera. She steps inside, and the plain door with no number, sign or plaque slowly closes behind her; a bright warm line of lamplight keeps glowing under the door. Only DESI is in the frame, no other character. One continuous shot, eye-level camera, full head and ears inside the frame. DESI is clearly a mature adult with an adult face; paws act as hands, never human hands, no extra limbs; no text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 1; нищо не се реже („На тъмно“ в кадър 1 веднага отговаря на „На светло“)
+- **Защо спира скрола:** Жена на 54 казва на глас нещо, което зрителката не би признала и на най-добрата си приятелка, и тя трябва да разбере как героинята е стигнала дотук от тениската на тъмно.
+- **Ръбът:** Изговорената поза върху анимирана героиня е на самия ръб, затова в кадъра тя само влиза в стаята, без да гледа към камерата, а „сама си свалих горнището“ остава извън; ако Мета я спре, същият кадър с коридора върви с кука 11.
+
+### Кука 9 · Спалнята и сексът
+
+- **Казва се:** На сутринта бившият ми писа. А в леглото ми спеше друг.
+- **Надпис:** Бившият писа. В леглото ми – друг.
+- **Картина:** Хотелска стая сутрин, леглото е извън кадъра: до двете празни чаши вино на нощното шкафче телефонът вибрира с екрана надолу, котката в лятна рокля с кафе в лапа го поглежда, усмихва се криво и го обръща обратно, без да отговори.
+- **Кадър:** нов
+- **Промпт:** Early morning in the same cozy hotel room as the lamp scene the night before, soft golden sunlight, the sea visible through the open balcony door. The camera frames only the balcony door and the nightstand; the bed is out of frame and never visible. DESI, in a light summer dress, stands by the balcony door holding a cup of coffee, her face in the middle third of the frame. On the nightstand beside the bedside lamp stand two empty red wine glasses, and next to them her phone lies face down and buzzes. DESI glances at it, picks it up with the screen turned away from the camera, reads, gives a slow amused smirk, puts the phone back face down without answering and sips her coffee looking at the sea. Only DESI is in the frame, no other character. One continuous shot, eye-level camera, full head and ears inside the frame. DESI is clearly a mature adult with an adult face; paws act as hands, never human hands, no extra limbs; no text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 1; нищо не се реже (започва от края, като кука 6)
+- **Защо спира скрола:** Това е отмъщението, за което мечтае всяка зарязана жена: бившият пише първи, а тя дори не отговаря, защото не е сама.
+- **Ръбът:** Другият мъж е само в думите: леглото е изрично извън кадъра и няма втори герой, защото анимация + легло + мъж става сексуално внушение, а нощта се казва само с двете празни чаши.
+
+### Кука 10 · Шокова изповед и обратен ред
+
+- **Казва се:** Мъжът ми ме караше да съм с тениска по време на… [бийп].
+- **Надпис:** Караше ме: тениска по време на С*кс
+- **Картина:** Спалня нощем: моржът в леглото, без да вдигне очи от телефона, хвърля огромната розова тениска в скута на котката, която е по пижама, а тя с клепнали уши я навлича до коленете.
+- **Кадър:** нов
+- **Промпт:** Night bedroom, only the warm bedside lamp is on. DESI, in a plain grey pajama top and grey pajama shorts, sits on the edge of the bed facing the camera, her face in the middle third of the frame. Behind her PLAMEN, in a white sleeveless undershirt, lies under the duvet looking at his phone with the screen turned away from the camera; without looking up, he tosses a huge faded pink t-shirt onto her lap with one flipper. DESI looks down at the t-shirt, her ears droop, and she slowly pulls it on over her pajamas and tugs the hem down over her knees. One continuous shot, eye-level camera, full heads and ears inside the frame. All characters are clearly mature adults with adult faces; paws and flippers act as hands, never human hands, no extra limbs; no text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 2; кадър 1 се маха целият, защото котката вече е в тениската на ръба на леглото, а „тениска“ вече е казана
+- **Защо спира скрола:** Това е изповед, която никоя жена на 50 не казва на глас: „караше ме“ превръща срама в несправедливост, а заглушената дума я кара да спре и да провери дали е чула правилно.
+- **Ръбът:** Думата е заглушена с бийп в гласа и със звездичка в надписа, а в кадъра котката облича тениската върху пижама и нищо не се съблича; „насила“ или дърпане в кадъра вече е сексуално насилие и Мета я спира.
+
+### Кука 11 · Изневярата и отмъщението
+
+- **Казва се:** Заряза ме заради 36-годишна. Онази нощ не бях сама.
+- **Надпис:** Той – с 36-годишна. Аз – не бях сама.
+- **Картина:** Хотелски коридор нощем: котката в лятна рокля носи две чаши червено вино, поглежда през рамо към нас с уверена усмивка, влиза в стая с топла светлина и вратата бавно се затваря след нея.
+- **Кадър:** нов
+- **Промпт:** Stylized 3D CG animated feature-film look, vertical 9:16, one continuous shot with no cuts, eye-level medium shot. A warm hotel corridor at night with soft golden wall lamps. DESI, in a light summer dress, a small round plain pink patch on her left upper arm, walks along the corridor holding a glass of red wine in each paw, stops at a hotel room door that stands ajar with warm lamp light spilling out, glances back over her shoulder at the camera with a confident, mischievous smile, steps inside, and the door slowly closes behind her, leaving only a thin line of warm light under it. No other character is visible. DESI is clearly a mature adult with an adult face and adult proportions; paws act as hands, never human hands; full head and ears inside the frame; no text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 1; нищо не се реже („Заряза ме заради“ се чува пак в кадър 6, но с новата подробност за пилатеса)
+- **Защо спира скрола:** В едно изречение е отмъщението, за което всяка зарязана жена тайно мечтае, и тя трябва да разбере как се е стигнало до онази нощ.
+- **Ръбът:** Вторият мъж (Бойко) не се показва и не се назовава, а за нощта говорят само двете чаши и вратата, която се затваря; легло, събличане или прегръдка с анимирани животни вече минава границата.
+
+### Кука 12 · Спалнята и сексът
+
+- **Казва се:** Той свършваше и захъркваше. А аз – пред хладилника с лъжица.
+- **Надпис:** Той свършваше. Аз – пред хладилника.
+- **Картина:** Тъмен коридор нощем: котката в огромната розова тениска върви сама с лъжица в лапата към кухнята, а зад нея, през открехнатата врата, моржът хърка сам в леглото и шкембето му се надига; тя отваря хладилника и студената му светлина пада на лицето ѝ.
+- **Кадър:** нов
+- **Промпт:** Night, a dark apartment hallway in cold blue light, static camera at the kitchen end of the hallway looking back toward the bedroom. DESI, in a huge faded pink t-shirt that reaches her knees, walks alone along the hallway toward the camera, holding a spoon in one paw, her face turned three-quarters toward the camera, tired and ashamed, ears drooping. Behind her, in the soft-focus background at the far end of the hallway, through the half-open bedroom door, PLAMEN in a white sleeveless undershirt lies alone in the bed under the duvet, snoring on his back with his head turned to the side, his huge round belly slowly rising and falling. DESI stops in front of the camera, opens the fridge door just off-frame beside the camera, and its cold white light falls across her face. DESI is never in the bed in this shot. One continuous shot, eye-level camera, DESI's face in the middle third of the frame, full heads and ears inside the frame. All characters are clearly mature adults with adult faces; paws and flippers act as hands, never human hands, no extra limbs; no text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 1; нищо не се реже
+- **Защо спира скрола:** Свързва срама в леглото с лъжицата пред хладилника вечер – две неща, които тя познава, но никога не е свързвала – и иска да разбере каква е връзката.
+- **Ръбът:** „Свършваше“ е дословно от печелившата и като дума минава, но двама анимирани герои в едно легло под нея се четат като току-що завършен секс, затова котката е вече извън леглото, а моржът хърка сам на фона; ако Мета я спре, гласът става „Той се обръщаше и захъркваше.“
+
+### Кука 13 · Изневярата и отмъщението
+
+- **Казва се:** Чух я: „Ти каза, че тя никога не си сваля тениската.“
+- **Надпис:** Какво още ѝ е разказал за мен?
+- **Картина:** Котката върви по плажа към камерата, без да се обръща, а зад нея, на размазан фон, фламингото се навежда и шепне нещо на моржа; ушите на котката се завъртат назад, но тя продължава с лека усмивка.
+- **Кадър:** нов
+- **Промпт:** Stylized 3D CG animated feature-film look, vertical 9:16, one continuous shot with no cuts, eye-level medium shot, the camera slowly backing up in front of DESI. A sunny Greek beach. DESI in a coral two-piece swimsuit, a small round plain pink patch on her left upper arm, walks calmly toward the camera, away from the sunbeds, without looking back. Behind her, in soft focus, the INSTRUCTOR in a black bikini leans toward PLAMEN on the next sunbed and whispers sharply into his ear, one wing tip raised beside her beak, while PLAMEN in striped swim trunks keeps staring at the beach bar. DESI's ears swivel back to listen, her eyes narrow for a moment, then she gives a small calm smile and keeps walking. All characters are clearly mature adults with adult faces and adult proportions; paws, flippers and wing tips act as hands, never human hands, no extra limbs; full heads and ears inside the frame; no text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 1; нищо не се реже (репликата я няма в гласа на видеото, а кадър 1 веднага казва коя е тениската)
+- **Защо спира скрола:** Мисълта, че бившият е разказвал най-интимния ѝ срам на новата си, е унижение, след което никоя не скролва, без да разбере какво още е казал.
+- **Ръбът:** „Ти“ е репликата на фламингото към моржа и не казва нищо за тяло, затова минава; трябват ѝ „Чух я:“ отпред и отделният писклив глас, за да не прозвучи като обръщение към зрителката, а в надписа „ти“ няма.
+
+### Кука 14 · Шокова изповед и обратен ред
+
+- **Казва се:** Тя ми взе мъжа. После ме попита какво пия за корема.
+- **Надпис:** Взе ми мъжа. Сега ме пита какво пия.
+- **Картина:** Ситония: фламингото се навежда от съседния шезлонг и тихо, почти срамежливо пита котката нещо; само първите 2 секунди от кадър 18, отрязани преди камерата да тръгне към лепенката.
+- **Кадър:** кадър 18
+- **Продължава от:** кадър 1; нищо не се реже, кадър 18 се пуска пак цял в 1:15 като отплата
+- **Защо спира скрола:** Жената, заради която мъжът ѝ я е зарязал, идва да я пита за корема – това е отмъщението, за което мечтае всяка изоставена жена, и тя трябва да чуе отговора.
+- **Ръбът:** Репликата „Какво пиеш? За корема?“ е преразказана в първо лице, а в надписа няма „за корема“, защото като текст на екрана „пиеш… за корема“ се чете като „ти“ + корем към зрителката.
+
+### Кука 15 · Публичното унижение
+
+- **Казва се:** Любовницата на бившия ми огледа корема ми. Бавно. Пред него.
+- **Надпис:** Огледа корема ми. Пред него.
+- **Картина:** Плаж в Ситония, камерата е зад рамото на котката: на съседния шезлонг фламингото се надига и бавно я мери с поглед от лицето надолу и обратно, моржът до нея замръзва, а ушите на котката се свиват назад и лапите ѝ стискат ръба на шезлонга.
+- **Кадър:** нов
+- **Промпт:** Sunny Greek beach with turquoise sea and pine trees, sunbeds in a row. The camera is just behind DESI's shoulder as she lies on her sunbed in a coral two-piece swimsuit, a small round plain pink patch on her left upper arm. On the next sunbed the INSTRUCTOR in a black bikini sits up and slowly looks DESI over, her eyes travelling from DESI's face down to her middle and back up with a cool appraising stare; PLAMEN beside her, in striped swim trunks and dark sunglasses, freezes. DESI's ears flatten back and her paws tighten on the edge of the sunbed. Medium shot, the INSTRUCTOR's face in the middle third, full heads in frame, no close-up of any belly. All characters are clearly mature adults; paws, flippers and wing tips act as hands, never human hands, no extra limbs. No text, no letters, no logos.
+- **Продължава от:** кадър 1; нищо не се реже (кадър 17 по-нататък е обратът: „Тя погледна моя корем. После своя.“)
+- **Защо спира скрола:** Всяка разведена жена е сънувала кошмара по-младата да я огледа пред мъжа, с когото е живяла 26 години, и тя чака удара, а той се оказва обрат.
+- **Ръбът:** Коремът е на разказвачката, в първо лице, затова е вътре; погледът се показва по очите на фламингото, без близък план на корема, който Мета чете като „преди/след“.
+
+### Кука 16 · Публичното унижение
+
+- **Казва се:** „Деси си носи шкембенцето“, казваше мъжът ми. И аз се хилех.
+- **Надпис:** „Деси си носи шкембенцето“
+- **Картина:** Купон в хол: моржът прегръща котката през рамо, обръща я към гостите и я представя с широк жест на перката, гостите избухват в смях, а котката се смее с тях, докато ушите ѝ падат и очите ѝ се пълнят със сълзи.
+- **Кадър:** нов
+- **Промпт:** A crowded living-room party in warm lamplight, adult animal guests holding drinks. PLAMEN, in a short-sleeved shirt and his thin gold chain, throws one flipper around DESI's shoulders, turns her to face the guests and presents her with a big showman sweep of his other flipper, grinning. The guests burst out laughing. DESI, in a loose patterned dress, laughs along with them, but her ears droop, her cheeks burn and her eyes fill with tears. Medium shot, both faces in the middle third of the frame, full heads and ears inside the frame. All characters are clearly mature adults; flippers and paws act as hands, never human hands, no extra limbs. No text, no letters, no logos.
+- **Продължава от:** кадър 1; нищо не се реже (кадър 3 по-нататък е същият купон със своя ред за дината)
+- **Защо спира скрола:** „И аз се хилех“ е признание, което почти всяка жена носи от някой купон, и тя спира, защото за пръв път някой го казва на глас.
+- **Ръбът:** „Шкембенцето“ го казва мъжът за героинята, в трето лице, затова е вътре; ръбът е, ако някой го смени на „твоето шкембенце“.
+
+### Кука 17 · Изневярата и отмъщението
+
+- **Казва се:** На два метра от мен бившият ми мажеше новата с крем.
+- **Надпис:** 26 години брак. Сега ѝ маже гърба
+- **Картина:** Плаж: котката на преден план, по коралов бански от две части, без очила и с лепенката на лявото рамо, бавно обръща глава, а на два метра от нея фламингото седи изправено с гръб към моржа, който доволно ѝ маже раменете с крем от бяло шише без етикет.
+- **Кадър:** нов
+- **Промпт:** Stylized 3D CG animated feature-film look, vertical 9:16, one continuous shot with no cuts, eye-level medium shot. A sunny Greek beach with turquoise sea and pine trees. In the foreground, in profile, DESI lies on her sunbed in a coral two-piece swimsuit, a small round plain pink patch on her left upper arm, no sunglasses, and slowly turns her head toward the next sunbed, her ears flattening and her jaw tightening. Two meters away the INSTRUCTOR in a black bikini sits upright on her sunbed with her back to PLAMEN, chin raised, looking pleased; PLAMEN in striped swim trunks, his huge belly and thin gold chain visible, sits behind her, squeezes sunscreen from a plain white unlabeled bottle onto one flipper and slowly rubs it across her shoulders only, with a smug smile. The couple is relaxed and does not notice DESI. All characters are clearly mature adults with adult faces and adult proportions; paws, flippers and wing tips act as hands, never human hands, no extra limbs; full heads and ears inside the frame; no text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 1; нищо не се реже
+- **Защо спира скрола:** Мъжът от 26 години брак, който пред очите ѝ мачка с крем по-млада жена, е предателство, което всяка жена на 50 усеща в стомаха.
+- **Ръбът:** Ръбът е позата: фламинго по бикини, легнало по корем, докато моржът го маже, се чете като масаж между анимирани герои, затова тя седи изправена и кремът е само по раменете, без кръста и бедрата от печелившия текст.
+
+### Кука 18 · Измамата с хапчетата
+
+- **Казва се:** „Ние във Виена му викаме скъпа тоалетна хартия.“
+- **Надпис:** 740 € за „скъпа тоалетна хартия“
+- **Картина:** Совата държи шишенцето на котката с два пера, на една ръка разстояние, все едно мирише, вдига вежда над очилата и казва репликата с нейния глас, а котката отсреща още държи лъжицата и си запушва устата с лапа.
+- **Кадър:** нов
+- **Промпт:** Stylized 3D CG animated feature-film look, original character designs, rounded appealing shapes, big expressive eyes, all characters are clearly mature adults with adult proportions and adult faces (no kitten-like, baby-faced or childlike features), soft global illumination, warm cinematic lighting, highly detailed fur and feathers, shallow depth of field, vertical 9:16, one continuous shot with no cuts, eye-level camera. Dark kitchen at night lit only by the open fridge. INGRID: an elegant older female snowy owl in her late fifties, round gold glasses, fitted dark green dress with a belt, calm confident expression, sits at the kitchen table with a glass of red wine beside her. She holds DESI's plain white supplement bottle with a blank, blurred label at arm's length between two wing-tip feathers, as if it smelled bad, raises one brow above her gold glasses and says one short dry line. Across the table DESI: an anthropomorphic middle-aged female grey tabby cat, warm amber eyes, a short fluffy bob of fur on her head with a few silver strands, small gold stud earrings, plump with a soft round belly, wearing a loose beige tunic, still holds a spoon above an open glass jar of red pepper relish and lifts her other paw to her mouth in shock. Medium two-shot, both faces in the middle third of the frame with clear headroom, full heads and ears inside the frame. Paws and the feathered wing tips act as hands, never human hands, no extra limbs. No text, no letters, no logos, no watermark.
+- **Продължава от:** кадър 1; нищо не се реже (репликата я няма в гласа на видеото, а кадър 12 по-нататък обяснява „тоалетната хартия“)
+- **Защо спира скрола:** Лекарка от Виена нарича „тоалетна хартия“ нещо, за което и тя е давала пари, и тя трябва да разбере какво точно е то.
+- **Ръбът:** Подигравката е към хапче без марка и с размазан етикет, затова минава; Ингрид не бива после да препоръчва FitPatches, защото лекарят, който рекламира, е махнат нарочно.
+
+---
+
 ## Текст към видеото в Meta
 
 **Заглавие (до 32 знака):** Бях с тениска по време на С*кс (30 знака, заглавието на печелившата реклама)
