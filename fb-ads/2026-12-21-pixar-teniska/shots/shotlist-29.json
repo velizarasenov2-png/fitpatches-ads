@@ -1,0 +1,525 @@
+{
+ "shots": [
+  {
+   "id": "01",
+   "vo": "Тя ми взе мъжа. После ме попита как успях да отслабна толкова бързо.",
+   "est_sec": 5,
+   "characters": [
+    "DESI_NOW",
+    "INSTRUCTOR",
+    "PLAMEN"
+   ],
+   "location": "BEACH_NOW",
+   "era": "now_beach",
+   "shot_size": "medium three-shot, stacked in depth",
+   "camera": "Anamorphic look (oval bokeh, soft horizontal sun flare), 32mm, camera low at the reclining cat's eye level just above the sand between the two sunbeds, looking slightly up at the walrus; one slow push-in toward the flamingo; deeper focus so all three stay sharp.",
+   "staging": "Desi (now, coral two-piece, the small pink patch beside her navel in plain view) reclines on her white sunbed in the foreground left, facing screen right, eyes closed, a relaxed closed-mouth smile. On the next sunbed to the right the flamingo sits with one wing hooked possessively through the flipper of the walrus, who stands behind her sunbed; her white towel lies loose on her lap. Action: the flamingo turns her head from the walrus to Desi, her eyes drop to Desi's flat belly and she freezes, the feather ridges above her eyes shooting up and her black crest lifting, beak closed. The walrus, sunglasses down on his nose, turns his head away to screen right, mouth closed under his mustache.",
+   "visual_hook": "The whole reversal in one sunlit frame: the 36-year-old rival literally hangs on the husband, then freezes in envy at the 54-year-old's belly while Desi does not even open her eyes. The push-in lands on the flamingo's face as the line turns from 'took my husband' to 'asked me how'. The towel stays on her lap, so the towel pull is saved for shot 25.",
+   "golden_word": "взе мъжа",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "02",
+   "vo": "На 54 години заведох един мъж в хотелската си стая в Халкидики,",
+   "est_sec": 5,
+   "characters": [
+    "DESI_NOW",
+    "BOYKO"
+   ],
+   "location": "HOTEL_NIGHT",
+   "era": "now_hotel",
+   "shot_size": "wide",
+   "camera": "Anamorphic look, 24mm, static, from inside the dark room beside the made bed at the cat's eye level, looking toward the open door; deep focus.",
+   "staging": "The hotel room is dark, every lamp off, only cool moonlight from the balcony; the door already stands open on the warm, bright corridor. Desi (now, coral summer dress) steps in out of the light toward camera with a confident, unhurried stride, chin up, and the bear (white linen shirt) follows her, ducking his big head under the door frame, his belly brushing the frame; both mouths closed. They stop just inside the door.",
+   "visual_hook": "Two silhouettes cut out of a slab of warm corridor light, plus a scale gag: the big bear has to duck to get in. The darkness exists only to be destroyed in the next shot.",
+   "golden_word": "хотелската си стая",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "03",
+   "vo": "светнах всички лампи, сама си свалих горнището и се качих отгоре му.",
+   "est_sec": 5,
+   "characters": [
+    "DESI_NOW",
+    "BOYKO"
+   ],
+   "location": "HOTEL_NIGHT",
+   "era": "now_hotel",
+   "shot_size": "medium-wide two-shot, stacked in depth",
+   "camera": "Anamorphic look, 28mm, static, from the balcony side at the cat's eye level looking toward the shut door and slightly up at the much larger bear; deep focus; the lamps bloom into oval bokeh with a soft horizontal flare. Start frame dark in moonlight, end frame an edit of it with every lamp on (Kling start and end frames).",
+   "staging": "The door is now shut. Desi stands beside it on screen left, facing screen right, her round paw on the round wall switch. She presses it and the ceiling lamp and both bedside lamps come on, flooding the room with honey-amber light. The bear in the middle of the room on the right, facing screen left toward her, blinks at the glare and his ears shoot up, while Desi holds him in a slow, confident look under heavy lids with a small chin lift, mouth closed. The bed stays made, at the edge of the frame and out of focus.",
+   "visual_hook": "The lamp motif pays off first: one click turns a dark room into the brightest interior of the film. His surprise and her calm carry the whole line by implication while the picture shows nothing.",
+   "golden_word": "светнах всички лампи",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "04",
+   "vo": "Три години преди това мъжът ми ме караше да съм с широка тениска",
+   "est_sec": 5,
+   "characters": [
+    "DESI_PAST",
+    "PLAMEN"
+   ],
+   "location": "BEDROOM_PAST",
+   "era": "past_3y",
+   "shot_size": "medium-wide two-shot, stacked in depth",
+   "camera": "Clean spherical prime, 35mm, static, at the standing cat's eye level, deeper focus so both stay sharp; the single dim bedside lamp sits in the same screen position as the brightest hotel lamp of shot 03 (match cut).",
+   "staging": "Night, three years ago. Desi (past, plain cream nightdress) stands at the bedside in the foreground left, at the edge of the lamp pool, facing screen right. The walrus sits up in the sagging bed on the right under the beige duvet, in a white ribbed undershirt, eyes on the ceiling. Without looking at her, he pushes a huge folded faded t-shirt across the duvet toward her with one flipper; it stops at the edge of the bed in front of her. Her ears sink and her eyes drop to it; mouths closed.",
+   "visual_hook": "Match cut from the blazing hotel lamp to one dim bedside lamp: the world shrinks and goes cold. The t-shirt shoved across the bed without a glance makes 'he made me' visible.",
+   "golden_word": "широка тениска",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "05",
+   "vo": "по време на кекс, защото коремът ми го „разсейвал“.",
+   "est_sec": 3.5,
+   "characters": [
+    "DESI_PAST",
+    "PLAMEN"
+   ],
+   "location": "BEDROOM_PAST",
+   "era": "past_3y",
+   "shot_size": "medium two-shot, stacked in depth",
+   "camera": "Clean spherical prime, 40mm, static, at the standing cat's eye level, deeper focus so both stay sharp. Start frame in lamp light, end frame an edit of it with the lamp off and the room in blue darkness.",
+   "staging": "Desi, now in the huge faded t-shirt that hangs to her knees, stands in the foreground left facing screen right, ears flattened, holding the hem down over her hard round belly with both paws. Behind her in bed on the right, the walrus's eyes slide down to her belly, his mustache twitches into a sour grimace, he turns his head away and clicks the bedside lamp off with one flipper; the room sinks into blue darkness. Mouths closed.",
+   "visual_hook": "His one sideways glance at her belly says 'it distracted him' without a word, and the lamp going OFF mirrors the hotel, where she switched every lamp ON. Her paws pulling cloth over her belly is the gesture the flamingo repeats with the towel in shot 25.",
+   "golden_word": "разсейвал",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "06",
+   "vo": "После ме заряза заради инструкторката си по пилатес.",
+   "est_sec": 3,
+   "characters": [
+    "DESI_PAST",
+    "PLAMEN",
+    "INSTRUCTOR"
+   ],
+   "location": "HOUSE_FRONT",
+   "era": "past_3y",
+   "shot_size": "wide over-the-shoulder, framed by the door",
+   "camera": "Clean spherical prime, 35mm, static, from just behind the cat inside the dim hallway, her head and both ears in the foreground left, the dark door frame boxing the view; deep focus.",
+   "staging": "Overcast day. Desi (past, loose grey t-shirt, dark grey trousers) stands in the open doorway with her back to us, one paw on the frame. The walrus (light blue shirt) rolls a big dark suitcase down the garden path away from camera, toward the plain silver car at the curb on the right, his belly jiggling a beat late, never looking back. By the car the flamingo in black pilates clothes stands on one leg, a rolled grey mat under one wing, beak closed.",
+   "visual_hook": "A cramped dark doorway frames a drained grey world in which the flamingo's salmon pink, posed on one leg like a pilates advert, is the only color. The same doorway framing returns in gold when Ingrid arrives (shot 09).",
+   "golden_word": "заряза",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "07",
+   "vo": "Пробвах всичко. Осем различни добавки за отслабване за две години. 740 евро пропиляни.",
+   "est_sec": 5.5,
+   "characters": [
+    "DESI_PAST"
+   ],
+   "location": "BATHROOM_PAST",
+   "era": "past_supplements",
+   "shot_size": "macro insert",
+   "camera": "Clean spherical prime, macro look, 50mm, camera at sink-edge height, one slow lateral dolly from left to right along the row; shallow depth of field.",
+   "staging": "Eight different weight-loss supplements stand in a row on the edge of the bathroom sink: jars, bottles and boxes of different shapes and muted cap colors, all with blank labels, in cold grey daylight. As the camera tracks along them, Desi's round paw comes in at the end of the row and sets down the eighth, a small white bottle with a yellow cap, then withdraws.",
+   "visual_hook": "Two years of hope lined up like a museum row of failures. The 740 € overlay lands on the last bottle as it is set down, so the money reads as the jars.",
+   "golden_word": "740 евро",
+   "graphic": false,
+   "overlay_text": "740 €"
+  },
+  {
+   "id": "08",
+   "vo": "Само се подувах като балон, а мазнината си оставаше.",
+   "est_sec": 3.5,
+   "characters": [
+    "DESI_PAST"
+   ],
+   "location": "BATHROOM_PAST",
+   "era": "past_supplements",
+   "shot_size": "medium, side profile",
+   "camera": "Clean spherical prime, 35mm, static, at the cat's eye level, strict side profile so the belly silhouette reads; the row of jars soft on the sink behind her.",
+   "staging": "Desi (past, grey t-shirt, dark grey trousers buttoned under her hard bloated belly) stands at the sink in profile facing screen left; the mirror above the sink is covered by a mint-green towel. She sucks her belly in and holds her breath with her mouth closed, then lets go: the belly puffs back out round like a balloon over the waistband with a jiggle, the top button pops off and pings away out of frame, and her ears droop.",
+   "visual_hook": "Physical comedy with real pain under it: the belly inflates like a balloon and fires the button. The towel over the mirror says she stopped looking at herself.",
+   "golden_word": "като балон",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "09",
+   "vo": "Бъдещата свекърва на дъщеря ми е ендокринолог от 30 години във Виена. Казва се Ингрид.",
+   "est_sec": 6,
+   "characters": [
+    "DESI_PAST",
+    "INGRID"
+   ],
+   "location": "HOUSE_FRONT_GOLDEN",
+   "era": "past_engagement",
+   "shot_size": "wide over-the-shoulder, framed by the door",
+   "camera": "Clean spherical prime, 35mm, the exact setup of shot 06 from behind the cat in the doorway, static; deep focus.",
+   "staging": "Five months ago, warm golden late afternoon, plain paper lanterns over the door. Desi (past, beige tunic, faded blue apron) stands in the open doorway with her back to us, head and both ears in frame. Beat 1: the snowy owl glides down over the low garden gate toward camera, wide white wings spread, her small dark suitcase gripped by its handle in her talons and her brown handbag worn across her body. Beat 2: she touches down on the path, sets the suitcase on its wheels and folds her wings with a settling ruffle; one white feather drifts down. Beat 3: she pushes her round gold glasses up with one wing tip and holds, beak closed. She wears the fitted dark green dress with the narrow brown belt.",
+   "visual_hook": "An exact mirror of shot 06: the same doorway and framing, but someone arrives instead of leaving, grey turns gold, and 'flew in for the engagement' is taken literally by an owl carrying her suitcase in her talons. A film-style character card lands on the glasses push.",
+   "golden_word": "ендокринолог",
+   "graphic": false,
+   "overlay_text": "Ингрид · ендокринолог · Виена"
+  },
+  {
+   "id": "10",
+   "vo": "Долетя за годежа у нас и ме завари три дни да готвя.",
+   "est_sec": 5,
+   "characters": [
+    "DESI_PAST",
+    "INGRID"
+   ],
+   "location": "KITCHEN_COOKING",
+   "era": "past_engagement",
+   "shot_size": "high-angle wide",
+   "camera": "Clean spherical prime, 24mm, one slow crane down from high above the counters to the cat's eye level; deep focus.",
+   "staging": "Desi's kitchen by day, buried in three days of cooking: every counter and the table covered with trays, pots, bowls and pastries, steam rising, a tall tower of washed pans by the sink. Desi (past, beige tunic, faded blue apron straining over her hard belly, flour on her muzzle) stands at the stove on the left, facing screen right, stirring a steaming pot with a wooden spoon pressed between both paws. As the crane settles, her ears swivel to the doorway at the back right, where the owl has stopped with her suitcase, eyes round behind her glasses; Desi freezes with the spoon raised and gives a sheepish closed-mouth smile, ears flattening. Mouths and beak closed.",
+   "visual_hook": "The crane reveals a comic mountain of food that reads as 'three days' at a glance, and the two frozen faces across it give it scale. It is the one warm, daylit frame of the past.",
+   "golden_word": "три дни да готвя",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "11",
+   "vo": "На следващата вечер ме хвана в кухнята в 21:30, с филия хляб и няколко парчета салам.",
+   "est_sec": 6.5,
+   "characters": [
+    "DESI_PAST",
+    "INGRID"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_kitchen",
+   "shot_size": "medium close-up, POV from inside the fridge",
+   "camera": "Clean spherical prime, 28mm, static, from inside the fridge between plain unlabeled jars on the shelves, at the cat's eye level looking out; deep enough focus to hold the doorway behind her.",
+   "staging": "The dark kitchen at night, the cold white-blue fridge light on Desi (past, beige tunic), who faces camera with a slice of bread topped with a few pieces of salami pressed between both paws at chest height, one bite missing, cheeks puffed full, mouth closed. Beat 1: she leans her muzzle toward the bread. Beat 2: behind her at frame right the owl, standing in the dark doorway, tilts her head and her round glasses catch the fridge light; Desi freezes, her ears swivel back one at a time and her eyes dart up and to the right. Beat 3: her paws tighten guiltily and one piece of salami slides off the bread and drops out of frame; hold.",
+   "visual_hook": "The fridge's-eye view: we are the food looking at her, and she is caught red-pawed with puffed cheeks. The falling salami lands on the word 'салам'. This exact framing returns the next evening with empty paws (shot 20).",
+   "golden_word": "21:30",
+   "graphic": false,
+   "overlay_text": "21:30"
+  },
+  {
+   "id": "12",
+   "vo": "Тя седна срещу мен и ме попита нещо,",
+   "est_sec": 3,
+   "characters": [
+    "DESI_PAST",
+    "INGRID"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_kitchen",
+   "shot_size": "top-down overhead two-shot",
+   "camera": "Clean spherical prime, 28mm, static, straight down over the small kitchen table from just beside the low lamp, the rim of the lampshade at the top edge; deep focus.",
+   "staging": "Seen from above: Desi sits on the left side of the small table with the bread and salami on a plate in front of her, her half of the table washed by the cold light of the ajar fridge. On the right, in the warm circle of the lamp, the owl lowers her plump body onto the small chair opposite; the chair squashes and creaks under her, her feathers puff out, then settle, and she folds her wings on the table and leans toward Desi, beak closed.",
+   "visual_hook": "A graphic split of the frame by light, cold fridge on Desi's side and warm lamp on Ingrid's, with the table as a confession booth seen from above, plus a small weight gag as the round owl squashes the little chair.",
+   "golden_word": "срещу мен",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "13",
+   "vo": "което никой лекар в България не ме беше питал. „Подуваш ли се? След всяко хапче?“",
+   "est_sec": 6,
+   "characters": [
+    "DESI_PAST"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_kitchen",
+   "shot_size": "medium close-up pushing in to the tightest close-up of the film",
+   "camera": "Clean spherical prime, 65mm, one very slow push-in at the seated cat's eye level, from head-and-chest to the whole head with both ears just inside the frame; shallow depth of field.",
+   "staging": "Desi sits at the table facing screen right toward the owl off-screen, half in cold fridge light and half in the warm lamp glow. Beat 1, before the push-in tightens: one paw slowly slides onto her hard round belly under the tunic and rests there. Beat 2: as the camera closes in, her eyes glisten, her ears sink sideways and her whiskers droop. Final second: still hold, mouth closed.",
+   "visual_hook": "The single tightest close-up of the film, saved for the moment someone finally asks the right question; the paw on the belly answers before she does.",
+   "golden_word": "Подуваш ли се?",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "14",
+   "vo": "Проблемът е в начина на приемане. До кръвта стига под един процент активни вещества.",
+   "est_sec": 5.5,
+   "characters": [],
+   "location": "GRAPHIC",
+   "era": "graphic",
+   "shot_size": "full-frame 2D graphic",
+   "camera": "Flat 2D motion graphic, locked vertical 9:16 frame, built in the edit; night-kitchen palette (deep blue-teal, warm red-brown, amber dots, a red blood vessel), no product pink.",
+   "staging": "A clean side-view outline of a torso: a white tablet drops into the stomach, the gut puffs up like a balloon, a crowd of amber dots is pushed back out of the gut wall, a liver shape blocks most of the rest, and only a thin trickle of single dots reaches the red blood vessel at the top. The overlay pops up at the vessel as the trickle arrives.",
+   "visual_hook": "Explains the mechanism faster than any scene, and the gut puffing up calls back to the balloon belly of shot 08. Its layout is mirrored by the skin graphic in shot 19.",
+   "golden_word": "под един процент",
+   "graphic": true,
+   "overlay_text": "<1%"
+  },
+  {
+   "id": "15",
+   "vo": "Извадих шишенцето с берберинови таблетки от шкафа. Тя го обърна,",
+   "est_sec": 4,
+   "characters": [
+    "DESI_PAST"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_kitchen",
+   "shot_size": "medium close-up, POV from inside the wall cabinet",
+   "camera": "Clean spherical prime, 28mm, static, from inside the open wall cabinet between plain jars, at the cat's eye level looking out.",
+   "staging": "The cabinet door is already open. Desi (past, beige tunic), lit warm from behind by the table lamp, rises onto her toes facing camera, her belly squashing against the counter edge below, reaches in with both paws and takes the small white bottle with the yellow cap from between the plain jars, pressed between her paws. She turns toward screen right and holds it out to the owl off-screen; mouth closed.",
+   "visual_hook": "A second inside-looking-out view: the past is all cupboards and fridges. The belly pressing into the counter keeps the problem in view, and the yellow-cap bottle from the bathroom row comes back as the evidence.",
+   "golden_word": "берберинови таблетки",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "16",
+   "vo": "прочете ситния шрифт и поклати глава. „Целулоза. Магнезиев стеарат.",
+   "est_sec": 3.5,
+   "characters": [
+    "INGRID"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_kitchen",
+   "shot_size": "medium close-up with the bottle in the macro foreground",
+   "camera": "Clean spherical prime, 85mm, static, at the seated owl's eye level, her whole head inside the frame, the bottle held close to the lens in the lower foreground; shallow depth of field with focus on her eye behind the lens.",
+   "staging": "The owl sits under the warm lamp facing screen left toward Desi off-screen, holding the small white bottle with the yellow cap up between her wing-tip feathers, its blank label facing camera. Behind her round gold-rimmed lens one golden eye looks huge as she peers at the small print; she turns the bottle a quarter turn, her eye narrows, the feather tuft above it lowers, then one slow head shake; beak closed.",
+   "visual_hook": "A giant magnified eye reading tiny print: the expert's verdict in one look. The ingredient words are typed onto the blank label in the edit exactly as they are heard.",
+   "golden_word": "Целулоза",
+   "graphic": false,
+   "overlay_text": "Целулоза. Магнезиев стеарат."
+  },
+  {
+   "id": "17",
+   "vo": "Ние във Виена му викаме скъпа тоалетна хартия.“",
+   "est_sec": 3,
+   "characters": [
+    "INGRID"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_kitchen",
+   "shot_size": "medium",
+   "camera": "Clean spherical prime, 35mm, static, at the seated owl's eye level, the small open wicker wastebasket beside her chair in frame at the lower right.",
+   "staging": "The owl, seated facing screen left, holds the bottle out to screen right at full wing length, pinched between two wing-tip feathers like a dirty sock, beak tipped up and away, eyes half closed. She lets go: the bottle drops into the wastebasket and bounces once. She brushes her wing tips together and settles, beak closed.",
+   "visual_hook": "'Expensive toilet paper' as pure body language: held away like something smelly, then binned. The same binning returns on the beach in the last shot.",
+   "golden_word": "скъпа тоалетна хартия",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "18",
+   "vo": "После бръкна в чантата си и извади малък бял плик с розов кръг.",
+   "est_sec": 5,
+   "characters": [
+    "INGRID",
+    "DESI_PAST"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_kitchen",
+   "shot_size": "medium two-shot in depth",
+   "camera": "The first anamorphic shot of the past: 40mm, one slow push-in at the seated eye level, a soft horizontal flare from the lamp, oval bokeh on the dark kitchen; deeper focus so both stay sharp.",
+   "staging": "Desi sits in the left foreground in profile, facing screen right. The owl sits under the warm lamp center-right, three-quarter toward Desi. She reaches into the brown leather handbag hanging on her chair at frame right, draws out the small plain white pouch with a pink circle and holds it still at chest height, facing camera, unobstructed. Desi's ears lift and her eyes widen as if she has been handed a winning lottery ticket; the pouch does not move for the last two seconds; mouth and beak closed.",
+   "visual_hook": "The first clean bright pink of the film appears and the lens itself changes, so the turn is felt before it is understood, and hope arrives on Desi's face in the same frame. The still pouch takes the real product composite.",
+   "golden_word": "бял плик с розов кръг",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "19",
+   "vo": "„Това е берберин, който минава през кожата и се усвоява много по-добре.“",
+   "est_sec": 5,
+   "characters": [],
+   "location": "GRAPHIC",
+   "era": "graphic",
+   "shot_size": "full-frame 2D graphic",
+   "camera": "Flat 2D motion graphic, locked vertical 9:16 frame, the exact layout of shot 14, built in the edit.",
+   "staging": "The same torso outline as shot 14, now with a small round pink patch on the skin line: a steady stream of amber dots passes straight through the skin into the blood vessel, while the stomach and gut stay calm and flat.",
+   "visual_hook": "A graphic match cut: same picture, opposite result, so the difference reads instantly with the sound off. The patch is the only bright pink, as in the live shots.",
+   "golden_word": "през кожата",
+   "graphic": true,
+   "overlay_text": "през кожата"
+  },
+  {
+   "id": "20",
+   "vo": "На другата вечер в 21:00 отворих хладилника…",
+   "est_sec": 3,
+   "characters": [
+    "DESI_PAST"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_next_evening",
+   "shot_size": "medium close-up, POV from inside the fridge",
+   "camera": "Anamorphic look, 28mm, static, the exact framing of shot 11 from inside the fridge.",
+   "staging": "The next evening the fridge door swings open and the cold light falls on Desi (past, loose grey t-shirt, still plump after one day), facing camera with empty paws at her sides. She looks over the shelves calmly with half-lidded eyes, ears relaxed, mouth closed; behind her the warm table lamp is on and the doorway at frame right is empty.",
+   "visual_hook": "A repeat of shot 11's framing with every guilty detail removed: no bread, no puffed cheeks, nobody in the doorway. The viewer spots the difference at once.",
+   "golden_word": "21:00",
+   "graphic": false,
+   "overlay_text": "21:00"
+  },
+  {
+   "id": "21",
+   "vo": "Затворих го след това, защото просто не бях гладна.",
+   "est_sec": 3.5,
+   "characters": [
+    "DESI_PAST"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "past_next_evening",
+   "shot_size": "medium-wide",
+   "camera": "Anamorphic look, 35mm, static, from the kitchen doorway at the cat's eye level, deep focus.",
+   "staging": "Desi stands at the open fridge on frame left, facing screen left into it. She gives a tiny unbothered shrug, calmly pushes the door shut so the wedge of cold light shrinks to nothing, and turns toward the warm lamp over the table on the right, where the small white pouch with a pink circle lies flat; her tail lifts into a relaxed curl, mouth closed.",
+   "visual_hook": "The lighting turn in one gesture: she shuts out the cold light herself and stays in the warm one, next to the pouch that explains why. The shrug makes 'not hungry' readable with the sound off. It is the last dark frame before the hard cut to blazing sun.",
+   "golden_word": "не бях гладна",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "22",
+   "vo": "Миналия месец, на 54, ги срещнах и двамата на плажа в Ситония.",
+   "est_sec": 5,
+   "characters": [
+    "DESI_NOW",
+    "PLAMEN",
+    "INSTRUCTOR"
+   ],
+   "location": "BEACH_NOW",
+   "era": "now_beach",
+   "shot_size": "wide establishing, stacked in depth",
+   "camera": "Anamorphic look, 24mm, one slow crane down from the tops of the umbrella pines to the reclining cat's eye level; deep focus.",
+   "staging": "Bright afternoon on Sitonia beach. Desi (now, coral two-piece, the pink patch beside her navel) reclines on her white sunbed in the foreground left, facing screen right, eyes closed. From the background right the walrus (striped trunks, sunglasses pushed up on his head, belly jiggling) and the flamingo (black two-piece) stroll screen left along the sand with white towels over their shoulders toward the two empty sunbeds right next to hers; mouth and beak closed.",
+   "visual_hook": "Hard cut from the shut fridge to an open sky: the past was cupboards and doorways, the present is a horizon. The crane lands at her level just as, of all the sunbeds, they pick the ones beside her.",
+   "golden_word": "и двамата",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "23",
+   "vo": "Тогава тя се надига. Поглежда Пламен. Поглежда мен.",
+   "est_sec": 3.5,
+   "characters": [
+    "INSTRUCTOR",
+    "PLAMEN"
+   ],
+   "location": "BEACH_NOW",
+   "era": "now_beach",
+   "shot_size": "medium",
+   "camera": "Anamorphic look, 35mm, static, at the eye level of the flamingo on her sunbed, from beside the cat's sunbed (off-screen left); deeper focus so both stay sharp.",
+   "staging": "The flamingo lies on her sunbed in the right half of the frame, her towel on her lap, the walrus on the next sunbed behind her with his sunglasses on top of his head. She props herself up on her wing tips, her head snaps right to the walrus, then snaps left toward Desi off-screen left, her long black crest whipping after each snap and settling; beak closed. The walrus lies still, mouth closed under his mustache.",
+   "visual_hook": "A tennis-match head swivel with a crest whip, bird-true and quick, timed to 'Поглежда Пламен. Поглежда мен.'",
+   "golden_word": "Поглежда мен.",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "24",
+   "vo": "„Боже. Ти си тази, дето не си сваляше тениската в джакузито.“",
+   "est_sec": 4.5,
+   "characters": [
+    "INSTRUCTOR",
+    "PLAMEN"
+   ],
+   "location": "BEACH_NOW",
+   "era": "now_beach",
+   "shot_size": "medium close-up",
+   "camera": "Anamorphic look, 50mm, static, at the flamingo's eye level from Desi's side, the walrus smaller behind her and still sharp.",
+   "staging": "The flamingo faces screen left toward Desi off-screen, tilts her head with a smug half-lidded look and arches one feather brow ridge, beak closed. Behind her the walrus slowly sinks lower on his sunbed and his sunglasses slide down from the top of his head onto his nose, mouth closed.",
+   "visual_hook": "Two reactions in one frame: her smug jab in front, and the guilty walrus melting into his sunbed behind her, which says he told her everything.",
+   "golden_word": "тениската в джакузито",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "25",
+   "vo": "Погледна към корема ми. После – своя. И си придърпа хавлията върху корема.",
+   "est_sec": 5,
+   "characters": [
+    "DESI_NOW",
+    "INSTRUCTOR"
+   ],
+   "location": "BEACH_NOW",
+   "era": "now_beach",
+   "shot_size": "medium-wide two-shot",
+   "camera": "Anamorphic look, 28mm, static, from the side at the seated flamingo's eye level, in front of the two sunbeds; deep focus so both stay sharp.",
+   "staging": "Desi reclines on the left sunbed, three-quarter toward screen right, relaxed, the swimsuit fully in place, her flat belly with the pink patch in plain view. The flamingo sits on the right sunbed facing screen left. Her eyes drop to Desi's belly, then down to her own; she snatches her white towel up over her belly with both wing tips and holds it there, shoulders hunching, and her black crest flops forward over one eye. Desi does not move; mouth and beak closed.",
+   "visual_hook": "The match cut of the film: the same pull of cloth over a belly that Desi made in the dark bedroom (shot 05), now made by the younger woman in full sun, with both bellies in one frame so it reads without sound. The crest flop is the punchline.",
+   "golden_word": "придърпа хавлията",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "26",
+   "vo": "„Може ли да те питам нещо?“, каза. „Какво пиеш? За отслабване имам предвид?“",
+   "est_sec": 5,
+   "characters": [
+    "DESI_NOW",
+    "INSTRUCTOR",
+    "PLAMEN"
+   ],
+   "location": "BEACH_NOW",
+   "era": "now_beach",
+   "shot_size": "over-the-shoulder two-shot, stacked in depth",
+   "camera": "Anamorphic look, 40mm, one slow push-in over the cat's shoulder at her seated eye level; deeper focus so both named characters stay sharp.",
+   "staging": "Desi has sat up on the edge of her sunbed in the foreground left, seen from behind her right shoulder with her head and both ears in frame. Across from her the flamingo, still clutching the towel to her belly with one wing tip, glances back at the walrus, who stares off toward the beach bar with his sunglasses on his nose; then she curves her long neck toward Desi into a hesitant question-mark shape and raises her other wing tip beside her beak like a whisper screen, feather brows lifted, beak closed.",
+   "visual_hook": "Her neck literally becomes a question mark, and the whisper gesture behind the husband's back makes the question quiet and a little humiliating for her: the rival turns into a customer.",
+   "golden_word": "Какво пиеш?",
+   "graphic": false,
+   "overlay_text": ""
+  },
+  {
+   "id": "27",
+   "vo": "„Нищо не пия. Лепя.“ И ѝ посочих розовото кръгче до пъпа ми. „FitPatches. Няма ги в аптеките.“",
+   "est_sec": 7,
+   "characters": [
+    "DESI_NOW"
+   ],
+   "location": "BEACH_NOW",
+   "era": "now_beach",
+   "shot_size": "medium (head to knees)",
+   "camera": "Anamorphic look, 50mm, static locked-off, at the seated cat's eye level from the flamingo's side, shallow depth of field, the turquoise bay in oval bokeh; product-shot framing.",
+   "staging": "Reverse angle: Desi sits on the edge of her sunbed facing screen right toward the flamingo off-screen, three-quarter view, the swimsuit fully in place. Beat 1: she softens into a warm closed-mouth smile. Beat 2: she points one paw from the side at the small round pink patch beside her navel, never covering it. Beat 3: she holds the pose still for the overlay; mouth closed.",
+   "visual_hook": "The calmest frame of the film after all the darkness, with the reserved pink patch as the only bright pink, framed like a product shot; the long hold carries the FitPatches overlay and the real product.",
+   "golden_word": "Лепя",
+   "graphic": false,
+   "overlay_text": "FitPatches"
+  },
+  {
+   "id": "28",
+   "vo": "Всичко, което Ингрид ми обясни онази вечер в кухнята, е на линка под видеото.",
+   "est_sec": 5.5,
+   "characters": [
+    "INGRID"
+   ],
+   "location": "KITCHEN_NIGHT",
+   "era": "end",
+   "shot_size": "medium",
+   "camera": "Anamorphic look, 35mm, static, at the seated owl's eye level, the pouch sharp in the foreground; deeper focus.",
+   "staging": "Callback to that night: the owl sits under the warm lamp, the small white pouch with a pink circle lying flat on the table at the lower edge of the safe area, facing up. She looks straight into the camera over her gold glasses with a knowing look, lowers one wing tip and points down past the table edge toward the bottom of the frame, beside the pouch and never over it, and holds; beak closed.",
+   "visual_hook": "'Everything Ingrid explained in the kitchen' gets her face and a direction: the expert breaks the fourth wall and points to the link, with the product sitting in the light.",
+   "golden_word": "на линка под видеото",
+   "graphic": false,
+   "overlay_text": "↓"
+  },
+  {
+   "id": "29",
+   "vo": "Кликнете, за да разберете защо всичко, което сте пили досега не е работело.",
+   "est_sec": 5,
+   "characters": [
+    "DESI_NOW",
+    "INSTRUCTOR"
+   ],
+   "location": "BEACH_NOW",
+   "era": "end",
+   "shot_size": "medium-wide, stacked in depth",
+   "camera": "Anamorphic look, 35mm, static, at the eye level of the cat sitting on her sunbed; deeper focus so both stay sharp.",
+   "staging": "Desi sits on her sunbed in the left foreground facing the camera, the pink patch in plain view, and gives one slow sly wink with a closed-mouth smile and a small nod down toward the bottom of the frame. Behind her on the right the flamingo, towel tied around her waist, glances around and quietly drops a small amber-brown supplement bottle with a blank label into a wooden beach bin, beak closed.",
+   "visual_hook": "A comic button that acts out the line: the rival secretly bins her own pills, rhyming with Ingrid binning the bottle in shot 17, while Desi looks at us for the first time and hands the question to the viewer.",
+   "golden_word": "не е работело",
+   "graphic": false,
+   "overlay_text": "↓"
+  }
+ ],
+ "new_locations": [
+  {
+   "key": "HOUSE_FRONT_GOLDEN",
+   "why": "Shot 09: Ingrid flies in for the engagement at the same front door Plamen left through in shot 06, so the doorway framing mirrors the exit. Use the HOUSE_FRONT set and location sheet and change only the light and the dressing. It is five months ago: warm golden late-afternoon sun low from behind the camera's left, long warm shadows, and hedges and roses in bloom edged in gold. A string of plain round paper lanterns hangs over the door for the engagement (no signs, no text). The low garden gate is open and the curb is empty, with no car, because she arrives by air. Standard look, dominant warm gold and cream; the accent is the owl's deep green dress and her white plumage glowing in the warm light. Clean spherical prime."
+  },
+  {
+   "key": "KITCHEN_COOKING",
+   "why": "Shot 10: 'ме завари три дни да готвя' needs Desi in the middle of three days of cooking. Use the KITCHEN_NIGHT set and location sheet: the same tall rounded fridge and wall cabinet on the left, the small table and low lamp center-right, and the doorway at the back right. It is by day, five months ago: warm late-afternoon window light, with soft steam haze and flour dust in the light. Every counter and the table are piled with food, described by shape and color, with nothing labeled: a big tray of moussaka with a golden top, a pot of stuffed cabbage rolls, a round tray of banitsa, foil-covered dishes, bowls of salad, mixing bowls, stacks of plates, a steaming pot on the stove and a tall tower of washed pans by the sink. Standard look, warm cream and golden brown; the accent is the owl's deep green dress in the doorway. Clean spherical prime."
+  }
+ ],
+ "notes": "SCORES (out of 10, in this order: story clarity with the sound off / visual interest and variety / feasibility as one 5-10 s image-to-video clip / continuity / exact fidelity to the narration)\n\n- VERSION A: 8 / 8 / 7.5 / 8.5 / 9 = 41/50.\n  - Strongest on cinematic grammar: the lens and light plan, the fridge and cabinet POVs, the doorway mirror, the overhead table, the graphic mirror 15/20 and the Ingrid intro card. Also strongest on exact word-to-picture sync.\n  - Weak points:\n    - The towel is already over the flamingo's belly in the hook, which spends the shot-25 payoff, and the hook is a static tableau.\n    - The deadpan label reveal (18) only reads with sound.\n    - The flamingo single in 25 depends on Desi being off-screen.\n    - The split-diopter (18) and the domino physics (29) are risky.\n    - Two chunks are only 7 words (about 2.8 s).\n    - The film ends in the cold bathroom instead of the vivid payoff.\n\n- VERSION B: 7 / 8 / 6 / 7.5 / 8.5 = 37/50.\n  - Strongest on physical comedy and species-true gags: the button pop, the owl flying in, the chair squash, the magnified eye, the dirty-sock binning, the sunglasses slide and the rival binning her own pills. It also has tighter VO splits around the bedroom, the label and the beach jab.\n  - Weak points:\n    - The t-shirt lands over Desi's head (04), which needs cloth simulation.\n    - Shot 02 puts a paw-pull and a lamp cascade in one clip.\n    - The tail-flick door slam is a hinge beat.\n    - In the wide 21:30 shot the bread barely reads.\n    - There is no picture for 'through the skin'.\n    - The ending has two pointing shots in a row.\n    - 'Тя го обърна' is heard over Desi's shot instead of Ingrid's.\n\nA is the base, with B's best gags and splits grafted on.\n\nFROM A\n- Hook camera: low anamorphic 32mm between the sunbeds, with a push-in.\n- Hotel 02 (dark room, the door open on a bright corridor, the bear ducking under the frame) and 03 (one click, every lamp on).\n- The match cut from the hotel lamp to the bedroom lamp.\n- The walrus pushing the t-shirt across the duvet without looking.\n- The doorway over-the-shoulder framing of 06, mirrored in 09.\n- The macro dolly along the 8 jars, with 740 € on the row.\n- The profile belly shot with the towel over the mirror.\n- The Ingrid intro card.\n- The high-angle crane over the cooking.\n- The fridge POV at 21:30 and its repeat at 21:00.\n- The overhead table split between cold and warm light.\n- The tightest close-up with the paw on the belly.\n- Graphics 14/19 as a mirror pair.\n- The cabinet POV.\n- Separate shots for opening (20) and closing (21) the fridge.\n- The question-mark neck over-the-shoulder shot (26).\n- The product single (27).\n- The lens plan and the HOUSE_FRONT_GOLDEN idea.\n\nFROM B\n- Hook action: the flamingo hangs on the walrus's flipper, then freezes at Desi's belly. Desi's eyes are closed and the towel stays on the flamingo's lap.\n- The bedroom VO split, and the walrus's glance at her belly before he switches the lamp off (05).\n- The flamingo standing on one leg by the car (06).\n- The button popping off (08).\n- Ingrid literally flying in for 'Долетя' (09).\n- Desi frozen mid-stir with a sheepish smile (10).\n- Puffed cheeks (11).\n- The chair squashing under the owl (12).\n- The label VO split: the magnified eye reads the small print (16), then the dirty-sock binning on 'скъпа тоалетна хартия' (17).\n- Desi's 'winning ticket' face at the pouch reveal (18).\n- The shrug before she closes the fridge (21).\n- The double take (23) split from the jab (24), with the walrus sinking and his sunglasses sliding.\n- The towel pull as a two-shot with both bellies and the crest flop (25).\n- The whisper wing (26).\n- Ingrid's fourth-wall callback with the pouch on the table (28).\n- The rival binning her pills (29).\n- The outfit and screen-direction lists, the KITCHEN_COOKING dishes and the engagement lanterns.\n\nNEW IN THE MERGE\n- One 21:30 shot carries both the catch and the bread and salami. This keeps every chunk at 3-9 s with 29 shots.\n- The owl carries her suitcase in her talons, so the landing makes sense.\n- The pouch lies on the table in 21, so 'not hungry' has a visible cause.\n- Desi's first direct look is saved for the last shot (a wink and a nod down), so there is one pointing gesture at the end instead of two.\n- A's domino jars stay as the fallback for 29.\n\nVO CHECK\n- 29 shots. Joining the vo values with single spaces gives exactly ' '.join(text.split()) of doc_section_now.txt (checked in Python).\n- The soft line break (\\x0b) after 'е на линка под видеото.' falls exactly on the 28/29 boundary.\n- 337 words (the dash not counted), about 135 s at 2.5 words per second. The est_sec values add up to 135.\n\nCLIP LENGTHS\n- Kling 5 s: every shot of 5.5 s or less. Shots 07 and 28 hold the last frame for half a second, or use a 10 s clip trimmed.\n- Kling 10 s with ordered beats, trimmed in the edit: 09, 11, 13, 27.\n- Graphics 14 and 19 are built in the edit.\n- Start and end frames, where the end frame is a Nano Banana edit of the approved start frame: 03 (lamps off to on) and 05 (lamp on to off).\n- Every Kling prompt ends with 'She/He is silent.' Birds keep their beaks closed. No lipsync anywhere.\n\nLENS AND LIGHT\n- Present (01-03, 22-27, 29): anamorphic, open horizons, vivid sun, every lamp on.\n- Past (04-17): clean spherical primes, low-key and cramped. Framing is through door frames, from inside the fridge and the cabinet, past the towel-covered mirror, and overhead.\n- The lens turns anamorphic at the pouch reveal (18) and stays anamorphic for 20-21 and the callback in 28.\n- Color arc: muted problem (04-08), then the warming discovery (gold in 09-10, cold fridge against the warm lamp in 11-17, the first product pink in 18), then the vivid payoff (22-29).\n- Hard cut from 21 to 22: the shut fridge jumps to blazing sun.\n\nMOTIFS\n- Lamp: she switches it ON in the hotel (03), he switches it OFF in the bedroom (05). The dim bedroom lamp sits where the bright hotel lamp was (03 to 04).\n- Doorway: he walks out in grey (06), Ingrid flies in in gold (09), same setup.\n- Fridge POV: caught with full cheeks (11) vs empty paws and an empty doorway (20). Then she shuts it herself and turns to the lamp and the pouch (21).\n- Cloth pulled over a belly: Desi's t-shirt in the dark (05) vs the flamingo's towel in the sun (25).\n- Bin: Ingrid bins the bottle (17), the rival bins her own pills (29).\n- Graphics: the tablet reaches the blood at <1% (14) vs the patch goes through the skin (19).\n- Yellow-cap bottle: 8th in the bathroom row (07), taken from the cabinet (15), read (16), binned (17).\n\nBIBLE UPDATES\n- KITCHEN_NIGHT:\n  - Remove the red pepper relish jar and spoon everywhere.\n  - Add a small plate with a slice of bread and a few pieces of salami.\n  - Add a wall cabinet over the counter beside the fridge on the left, holding plain jars and the small white bottle with the yellow cap.\n  - Hang the brown handbag on Ingrid's chair on the right, with a small open wicker wastebasket beside the chair.\n  - The fridge stays ajar in 11-13. The warm lamp carries 15-18.\n  - The pouch lies on the table in 21 and in 28.\n  - Lens: spherical in 11-17, anamorphic in 18, 20-21 and 28.\n  - Accent: the red salami until 17, then the product pink.\n- BATHROOM_PAST:\n  - 'Eight different weight-loss supplements: jars, bottles and boxes of different shapes and muted cap colors, all with blank labels', with the yellow-cap bottle as the eighth.\n  - The trousers are buttoned (the button pops in 08).\n- HOTEL_NIGHT: in 02 every lamp is off, with moonlight plus the bright corridor. In 03 the door is shut and every lamp is on. The bed stays made and out of focus.\n- BEACH_NOW: add a plain wooden beach bin with no signs.\n- DINNER_PAST is no longer used.\n\nOUTFITS\n- DESI_PAST:\n  - 04: cream nightdress.\n  - 05: the huge faded t-shirt to the knees. Keep it a muted dusty pink, never the clean product pink. Faded grey-lilac protects the reserved pink better, if the owner agrees.\n  - 06-08: grey t-shirt and dark grey button-waist trousers.\n  - 09-10: beige tunic, faded blue apron, flour on the muzzle.\n  - 11-18: beige tunic and dark brown trousers.\n  - 20-21: grey t-shirt and trousers, still plump.\n- DESI_NOW: coral two-piece with the patch in 01, 22, 25-27 and 29. Coral summer dress in 02-03.\n- INGRID: green belted dress and gold glasses throughout. The suitcase and the handbag worn across her body in 09-10. The handbag on her chair in the kitchen.\n- INSTRUCTOR:\n  - 06: pilates clothes and the grey mat.\n  - Beach: black two-piece and a gold navel ring.\n  - Towel: on her lap in 01 and 23-24, over her shoulder in 22, over her belly in 25-26, tied around her waist in 29.\n- PLAMEN:\n  - 04-05: undershirt.\n  - 06: light blue shirt and the suitcase.\n  - Beach: striped trunks. Sunglasses on top of his head in 22-23, sliding down in 24, on his nose in 26 and in the flash-forward 01.\n- BOYKO: white linen shirt.\n\nSCREEN DIRECTION\n- Beach: Desi on the left sunbed facing right, the flamingo on the right sunbed facing left, the walrus behind the flamingo.\n- Kitchen: fridge and cabinet on the left, doorway on the right. Desi sits on the left facing right, Ingrid on the right facing left.\n- Bedroom: Desi on the left, the walrus in bed on the right.\n- Hotel 03: the door and switch screen left, the bear facing left.\n\nPRODUCT\n- The pouch is still and unobstructed in 18 (the last 2 s), 21 (small) and 28.\n- The patch is visible in 01, 22, 25, 27 and 29.\n- Clean bright pink appears only from 18 on.\n\nSAFETY\n- The hotel line is shown only by implication: darkness, the bear ducking in, one click lighting every lamp, her confident look and his surprise. She keeps her dress on, they stand by the door, and the bed stays made and out of focus.\n- Beach shots are medium or wider. Shot 27 is a static product framing with the swimsuit fully in place.\n- No readable text in any generated image. Every overlay is a 2D overlay of words heard in the VO: '740 €', the Ingrid card, '21:30', '<1%', the label words, 'през кожата', '21:00', 'FitPatches' and the arrows.\n\nRISKY BEATS AND FALLBACKS\n- 09 (the landing): if the wings or talons morph, start with her already landed beside the suitcase, wings half open and settling, a feather drifting down.\n- 08 (the button pop): if the small flying object breaks, drop the button and keep the balloon belly.\n- 03 and 05 (light changes): if the start and end frames flicker, cut on the click between two stills.\n- 20 and 21 (the fridge hinge): if the door morphs, start 20 with the door already open and the light rising on her face. In 21, shrink the light wedge with the door edge out of frame.\n- 17 (the drop): if the bounce looks wrong, end on the bottle disappearing into the basket.\n- 29 (two actions at once): if the background binning drifts, keep the best wink take, or fall back to A's jar row toppling like dominoes.\n\nEND CARD IDEA (not a shot)\n- The real pouch photo on a turquoise-and-gold beach background, the pink circle as the only bright pink, with 'FitPatches' and a big arrow down to the link.\n- No new copy unless the owner asks. The winning ad's last line 'И остави лампата светната.' would close the lamp motif, but it is not in the final narration, so it is not added."
+}

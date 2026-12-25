@@ -2,7 +2,7 @@
  "01": {
   "start_file": "shots/s01-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/0413f060/9b7df7c50594951b9c9b26ca379e81e4.png",
-  "status": "start frame approved; video waiting approval",
+  "status": "approved (start frame and video)",
   "model": "kie.ai nano-banana-pro 2K 9:16",
   "refs": [
    "DESI_NOW sheet",
@@ -17,5 +17,22 @@
   "video_prompt": "Very slow push-in. The flamingo slowly turns her head away from the walrus toward the sleeping cat and stares at the cat's slim belly, her eyes widening in jealous surprise. The walrus stays standing in place behind her. The cat lies still, eyes closed, mouth closed. Holds still for the last second. Nobody speaks.",
   "video_negative": "walking, leaving the frame, walking away, standing up, laughing, smiling with open mouth, open mouth, talking, lip movement, open beak, crest standing up, spiky feathers, text, subtitles, extra limbs, human hands, fingers, morphing, distorted face, camera shake",
   "video_takes": "t1-t2 rejected (walrus walks out of frame, cat laughs with open mouth, crest spikes up); t3 ok; t4 picked"
+ },
+ "02": {
+  "start_file": "shots/s02-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798216133322-31izv74xss4.png",
+  "refs": [
+   "DESI_NOW sheet",
+   "BOYKO sheet",
+   "HOTEL_NIGHT location sheet"
+  ],
+  "takes": "start: t3 of 3 picked (t1 bear already inside, t2 patch not visible)",
+  "prompt_file": "s02_prompt.txt",
+  "video_file": "shots/s02-video.mp4",
+  "video_model": "kie.ai kling/v2-5-turbo-image-to-video-pro, 5 s, cfg 0.7",
+  "video_prompt": "Static wide shot at the cat's eye level. The cat walks two unhurried steps toward the camera and stops, chin up; behind her the bear ducks under the door frame, his belly brushing it, and steps in; paws planted, no sliding. Final second held. Both are silent.",
+  "video_negative": "talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
+  "video_takes": "t2 of 2 picked (t1 the cat walks too close to the camera)",
+  "status": "waiting approval"
  }
 }

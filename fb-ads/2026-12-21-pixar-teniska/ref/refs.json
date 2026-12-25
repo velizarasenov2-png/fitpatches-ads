@@ -46,5 +46,9 @@
  "LOC_BEACH_NOW": {
   "sheet_file": "ref/beach-sheet.jpg",
   "sheet_url": "https://tempfile.aiquickdraw.com/17a22457/53bd89b2e898220af6beb1e1ad1e5ac1.png"
+ },
+ "LOC_HOTEL_NIGHT": {
+  "sheet_file": "ref/hotel-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/p/7c25e94c7d1de748ecf8b9708fd7c6af_1_1798216027_3301.png"
  }
 }
