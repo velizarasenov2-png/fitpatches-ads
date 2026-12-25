@@ -41,5 +41,9 @@
   "DESI_NOW_beach_outfit": "an ordinary red two-piece swimsuit, a bikini top with wide straps and mid-rise bottoms",
   "INSTRUCTOR_top": "a fitted black sleeveless sports top that leaves her wings completely free",
   "PLAMEN_note": "true walrus head with no external ears, broad smooth paddle-shaped front flippers with no fingers, no thumbs and no nails; light blue collared shirt"
+ },
+ "LOC_BEACH_NOW": {
+  "sheet_file": "ref/beach-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/17a22457/53bd89b2e898220af6beb1e1ad1e5ac1.png"
  }
 }

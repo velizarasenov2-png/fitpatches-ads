@@ -1,0 +1,16 @@
+{
+ "01": {
+  "start_file": "shots/s01-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/552b8f43/830ad08a3dbda85142dbab0966a2f3df.png",
+  "status": "waiting approval",
+  "model": "kie.ai nano-banana-pro 2K 9:16",
+  "refs": [
+   "DESI_NOW sheet",
+   "INSTRUCTOR sheet",
+   "PLAMEN sheet",
+   "BEACH_NOW location sheet"
+  ],
+  "takes": "t1-t3 rejected (walrus fingers, flamingo in leggings), t5 rejected (2D style), t6 rejected (leggings), t4 picked, then one edit to add the flamingo crest",
+  "prompt_file": "s01_prompt_v2.txt"
+ }
+}
