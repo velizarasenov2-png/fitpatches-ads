@@ -50,5 +50,9 @@
  "LOC_HOTEL_NIGHT": {
   "sheet_file": "ref/hotel-sheet.jpg",
   "sheet_url": "https://tempfile.aiquickdraw.com/p/7c25e94c7d1de748ecf8b9708fd7c6af_1_1798216027_3301.png"
+ },
+ "LOC_BEDROOM_PAST": {
+  "sheet_file": "ref/bedroom-past-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/64dc85c1/f1b3b17a9d10aa2c90541608d935e85e.png"
  }
 }

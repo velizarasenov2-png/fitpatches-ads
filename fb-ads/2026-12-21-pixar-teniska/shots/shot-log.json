@@ -33,6 +33,77 @@
   "video_prompt": "Static wide shot at the cat's eye level. The cat walks two unhurried steps toward the camera and stops, chin up; behind her the bear ducks under the door frame, his belly brushing it, and steps in; paws planted, no sliding. Final second held. Both are silent.",
   "video_negative": "talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
   "video_takes": "t2 of 2 picked (t1 the cat walks too close to the camera)",
-  "status": "waiting approval"
+  "status": "approved (start frame and video)"
+ },
+ "03": {
+  "start_file": "shots/s03-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798218250851-2xkvwvytrc.png",
+  "start_source": "s03-start-t4e1.png",
+  "start_rejected": [
+   "t1: the ceiling lamp is visibly on (the bulb glows warm through the woven shade) and the foreground bedside lamp glows too, so the room is not dark before the switch. The balcony, moon and sea sit in the background next to the door, but the camera should be on the balcony side. The patch is a pink rectangle, not a circle.",
+   "t2: the image is two stacked panels (a split-screen collage), not one frame. The ceiling-lamp bulb glows in the top panel.",
+   "t3: the image is two stacked panels (a collage), and the cat is missing from the lower panel. The foreground bedside lamp is lit warm amber in both panels.",
+   "t5: the pink patch is a small square or rectangle, not a round patch. Everything else was usable: lamps off, layout correct.",
+   "t6: the patch is an irregular, fuzzy, bright-magenta blob rather than a clean small round pink patch. It is also on the arm reaching for the switch, so it would be hidden or distorted when she presses.",
+   "t4 (base, not delivered as is): the warm tan bedside-lamp shade in the lower-right foreground had bright spots inside and could read as lit. Fixed with one edit, giving t4e1."
+  ],
+  "video_url": "https://tempfile.aiquickdraw.com/k/40d0a06382e84218afbbac04ddc12ba2_1_1798218483_1580.mp4",
+  "video_prompt": "Static shot at the cat's eye level. The cat presses the wall switch; the ceiling lamp and the bedside lamps come on and warm amber light floods the room; the bear blinks at the glare, ears shooting up; the cat slowly lifts her chin. Final second held. Both are silent.",
+  "video_rejected": [
+   "t1: an invented second patch appears. A pink-and-white rim shows on the outer side of the switch arm (her right upper arm) in the end frame. A table lamp also fades in from nothing on the small side table, and one of the two wine glasses disappears as it does.",
+   "t3 (round 2, simplified prompt): the side-table lamp still fades in from nothing, and this time both wine glasses vanish and the lamp base changes shape. The round wall switch turns into a toggle with a lever, and the same second-patch rim appears on the switch arm.",
+   "t4 (round 2, simplified prompt): the side-table lamp still fades in from nothing at about 1.6 s, and the second-patch rim appears on the outer side of the switch arm. Otherwise clean."
+  ],
+  "status": "waiting approval",
+  "video_file": "shots/s03-video.mp4"
+ },
+ "04": {
+  "start_file": "shots/s04-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798219507582-2gns7c044za.png",
+  "start_source": "s04-start-t8.png (t6 + edit 1 flipper + edit 2 t-shirt on the duvet)",
+  "start_rejected": [
+   "t1: the walrus's flipper has three fat finger-like digits. A brown belt or trouser waistband from his sheet outfit shows under the undershirt. The lamp stands to the walrus's left (about 63% across), not to his right at 85%, which breaks the staging and the match cut.",
+   "t2: the walrus is not under the duvet; he lies on top of the bed with his belly bare and no duvet over his lower half. His flipper has four human-like fingers. The lamp and bedside table are cut off by the right edge.",
+   "t3: the gold chain is missing from the walrus's neck. His flipper has three finger-like digits. The lamp shade is cut off by the right edge.",
+   "t4: the walrus has no tusks and reads as a seal. The cat is off-model: brownish and dim, not the grey tabby from her sheet. (This was the only take with a smooth flipper.)",
+   "t5: the walrus's flipper still has three or four finger-like digits. The lamp is again to the walrus's left, at about 60% across.",
+   "t6: the base for the chosen frame. Everything passed except the walrus's near flipper, which had four finger-like digits. Fixed with one edit, saved as t7."
+  ],
+  "video_url": "https://tempfile.aiquickdraw.com/k/34d07d987c4001142762e45bcb788445_1_1798219633_7089.mp4",
+  "video_prompt": "Static locked-off shot, no camera movement. The walrus keeps his head tilted up and his eyes on the ceiling the whole time; he never looks at the cat. His one smooth rounded paddle flipper, flat on the folded pink t-shirt, slides it slowly across the duvet toward the cat and stops when the t-shirt reaches the bed edge right in front of her; the t-shirt stays lying flat on the bed and does not fall. The cat stays standing still; her ears slowly sink flat and her eyes drop to the t-shirt. Mouths stay closed. Final second held still.",
+  "video_rejected": [
+   "t1 (reviewed motion prompt): the t-shirt slides off the bed at about 3 s and ends standing upright against the bed frame, which is physically wrong. The required stop at the bed edge does not happen. In the last frame the walrus flipper has four or five finger lobes. He also turns his face toward the cat at about 2.5 s instead of keeping his eyes on the ceiling.",
+   "t2 (reviewed motion prompt): the walrus pinches the t-shirt by its collar, lifts it, dangles it and drops it on the floor, so the required stop at the bed edge does not happen. He looks at the cat for most of the clip, which contradicts 'without looking at her'.",
+   "t3 (motion v2 plus extra negatives): the t-shirt is still pushed off the bed. At about 3.5 to 4 s it hangs upright in mid-air beside the bed, then lands crumpled on the rug, so the required stop at the bed edge does not happen. At the end the walrus throws his head back. His flipper stays one smooth paddle, which is the only clean point.",
+   "t4 (motion v2 plus extra negatives): the t-shirt slides off the bed and falls to the floor at about 3 to 4.5 s, so the required stop at the bed edge does not happen. At 4 s the flipper grows a thumb-like lobe, and in the last frame it has clear finger digits next to the cat's head. At the end the walrus opens his eyes and looks at the cat."
+  ],
+  "status": "waiting approval",
+  "start_edit2_prompt": "Using the first provided image, change only where the folded faded dusty-pink t-shirt lies. Move it fully onto the top of the beige duvet: folded into a neat flat square on the duvet, about halfway between the walrus's body and the bed edge nearest the cat, with nothing hanging over the bed edge. The walrus's near front flipper stays resting flat on top of the folded t-shirt, one single smooth undivided paddle with a rounded tip like on the walrus sheet in the second image, no fingers, no digits, no thumb. Keep everything else exactly the same: the same framing and camera, the same cat, her pose, face, earring and nightdress, the same walrus head, tusks, mustache, eyes on the ceiling, gold chain, undershirt and pose, the same duvet, bed, lamp, furniture, room, colors and lighting. Fully rendered 3D animated-feature CG look. No text, no letters, no logos anywhere.",
+  "video_file": "shots/s04-video.mp4",
+  "video_negative": "t-shirt falling off the bed, t-shirt on the floor, dropping, lifting, gripping, throwing, walrus looking at the cat, fingers, digits, thumb, hand, talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
+  "video_note": "In all 6 Kling takes the t-shirt ends on the floor; take 5 picked: it slides off the bed edge and drops at her feet, flipper stays a smooth paddle."
+ },
+ "05": {
+  "start_file": "shots/s05-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798218162293-7oir8lsda8r.png",
+  "start_source": "s05-start-t5e2.png",
+  "start_rejected": [
+   "t1: the walrus's flipper on the bedside table splits into 2-3 fingers. The t-shirt is only hip-length, with the cream nightdress showing below like a skirt (the prompt asks for a t-shirt to the knees). The walrus looks at the camera instead of at Desi, her ears are upright rather than flattened, and her tail tip runs off the left edge.",
+   "t2: the walrus has no gold chain. The t-shirt is hip-length, tight over the belly and has the nightdress showing below. The lamp is cut by the right frame edge and sits far from his flipper, and there is an extra bedside table behind the cat.",
+   "t3: the lamp is on the wrong side, behind the cat on the left, so he could not switch it off. Both walrus flippers have clear fingers. The walrus's eyes are closed or looking down, not at her, and the t-shirt is hip-length with the nightdress showing.",
+   "t4: Desi lifts the t-shirt up and shows her bare belly, the opposite of holding it down over the belly. The shirt is short and the walrus's mouth is open.",
+   "t5 (raw): the walrus's flipper on the duvet has 3 split fingers and his head has no pink mottled patch. Desi's tail tip leaves the left frame edge, the charcoal ear tip is unclear and the shirt ends at mid-thigh. The composition was otherwise the best, so I used this take as the base for the edits.",
+   "t6: the walrus has no gold chain. Desi wears dark leggings or trousers under the t-shirt (the prompt forbids them), and the lamp sits at mid-frame on the cat's side of the walrus instead of on his right.",
+   "t5e1 (edit 1 on t5): it fixed the flipper, head patch, tail and ear tip, but the t-shirt still ended at mid-thigh, so I made one more edit just for the shirt length."
+  ],
+  "video_url": "https://tempfile.aiquickdraw.com/k/d4c1431f5bfbaaf2850ac329fcec997f_1_1798218691_2591.mp4",
+  "video_prompt": "Static locked-off camera at the cat's eye level. The cat stays still and silent, eyes lowered. Behind her, the walrus's eyes slide down to her belly and his mustache twitches sourly; then he turns his head away toward the bedside lamp and pats the lamp base once with his near flipper, a broad smooth seal paddle held flat. The lamp stays exactly where it is and only its light goes out; the room sinks into cool blue darkness. Final second held still. He does nothing else; his other flipper rests flat on the duvet. Both mouths stay closed. Both flippers stay single smooth paddles the whole time, never splitting into fingers or a thumb. The lamp never moves, vanishes or changes shape.",
+  "video_rejected": [
+   "t1: The walrus turns away and reaches, but at about 2 s the lamp flares and disappears, turning into a group of vases (prop morph), so in the end frame the lamp is gone. The reaching flipper also looks like a hand.",
+   "t2: He switches the lamp off and it goes dark properly, but first he pulls the duvet with both flippers (an action nobody asked for), and both flippers show clear separate fingers. At about 3 s the reaching flipper has distinct fingers and a thumb-like shape.",
+   "t3: The required action never happens. The walrus does not turn to the lamp or reach for it, and the lamp glows pink while the whole room just darkens like a colour grade. The flipper on the duvet becomes finger-like late in the clip."
+  ],
+  "status": "waiting approval",
+  "video_file": "shots/s05-video.mp4"
  }
 }
