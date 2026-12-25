@@ -54,5 +54,9 @@
  "LOC_BEDROOM_PAST": {
   "sheet_file": "ref/bedroom-past-sheet.jpg",
   "sheet_url": "https://tempfile.aiquickdraw.com/64dc85c1/f1b3b17a9d10aa2c90541608d935e85e.png"
+ },
+ "LOC_HOUSE_FRONT": {
+  "sheet_file": "ref/house-front-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798220226686-lna3gecb29j.png"
  }
 }

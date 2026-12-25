@@ -54,7 +54,7 @@
    "t3 (round 2, simplified prompt): the side-table lamp still fades in from nothing, and this time both wine glasses vanish and the lamp base changes shape. The round wall switch turns into a toggle with a lever, and the same second-patch rim appears on the switch arm.",
    "t4 (round 2, simplified prompt): the side-table lamp still fades in from nothing at about 1.6 s, and the second-patch rim appears on the outer side of the switch arm. Otherwise clean."
   ],
-  "status": "waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s03-video.mp4"
  },
  "04": {
@@ -77,7 +77,7 @@
    "t3 (motion v2 plus extra negatives): the t-shirt is still pushed off the bed. At about 3.5 to 4 s it hangs upright in mid-air beside the bed, then lands crumpled on the rug, so the required stop at the bed edge does not happen. At the end the walrus throws his head back. His flipper stays one smooth paddle, which is the only clean point.",
    "t4 (motion v2 plus extra negatives): the t-shirt slides off the bed and falls to the floor at about 3 to 4.5 s, so the required stop at the bed edge does not happen. At 4 s the flipper grows a thumb-like lobe, and in the last frame it has clear finger digits next to the cat's head. At the end the walrus opens his eyes and looks at the cat."
   ],
-  "status": "waiting approval",
+  "status": "approved (start frame and video)",
   "start_edit2_prompt": "Using the first provided image, change only where the folded faded dusty-pink t-shirt lies. Move it fully onto the top of the beige duvet: folded into a neat flat square on the duvet, about halfway between the walrus's body and the bed edge nearest the cat, with nothing hanging over the bed edge. The walrus's near front flipper stays resting flat on top of the folded t-shirt, one single smooth undivided paddle with a rounded tip like on the walrus sheet in the second image, no fingers, no digits, no thumb. Keep everything else exactly the same: the same framing and camera, the same cat, her pose, face, earring and nightdress, the same walrus head, tusks, mustache, eyes on the ceiling, gold chain, undershirt and pose, the same duvet, bed, lamp, furniture, room, colors and lighting. Fully rendered 3D animated-feature CG look. No text, no letters, no logos anywhere.",
   "video_file": "shots/s04-video.mp4",
   "video_negative": "t-shirt falling off the bed, t-shirt on the floor, dropping, lifting, gripping, throwing, walrus looking at the cat, fingers, digits, thumb, hand, talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
@@ -103,7 +103,16 @@
    "t2: He switches the lamp off and it goes dark properly, but first he pulls the duvet with both flippers (an action nobody asked for), and both flippers show clear separate fingers. At about 3 s the reaching flipper has distinct fingers and a thumb-like shape.",
    "t3: The required action never happens. The walrus does not turn to the lamp or reach for it, and the lamp glows pink while the whole room just darkens like a colour grade. The flipper on the duvet becomes finger-like late in the clip."
   ],
-  "status": "waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s05-video.mp4"
+ },
+ "06": {
+  "start_file": "shots/s06-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798220287743-6ldhgq7lb8n.png",
+  "start_rejected": [
+   "t1: flamingo tiny and blurred far away, odd perspective",
+   "t3: flamingo stands on two legs, walrus flipper on the handle reads like a hand"
+  ],
+  "status": "start frame waiting approval; video waits for kie credits"
  }
 }
