@@ -113,7 +113,7 @@
    "t1: flamingo tiny and blurred far away, odd perspective",
    "t3: flamingo stands on two legs, walrus flipper on the handle reads like a hand"
   ],
-  "status": "start frame waiting approval; video waits for kie credits",
+  "status": "start frame approved; video waits for kie credits",
   "start_source": "s06-start-t2e1.png (t2 + edit 1: the cat made taller, owner note)",
   "start_edit1_prompt": "Using the first provided image, change only the cat in the foreground doorway: make her much taller. She is an adult-sized cat standing fully upright, with longer legs and a longer body, as tall as on her character sheet in the second image, so the top of her ears reaches about two thirds of the way up the open door, about 35% down from the top of the frame, and her head is clearly level with the walrus's head out on the path. Keep her heavy round build, her grey tabby markings, the small gold hoop earring, the loose plain grey t-shirt and dark grey trousers, her tail, and her pose seen from behind with her near round paw resting on the door frame; round cat paws, no fingers. Keep everything else exactly the same: the same framing and camera, the door, the hallway, the rug, the walrus with the suitcase, the flamingo by the car, the garden, colors and lighting. Fully rendered 3D animated-feature CG look. No text, no letters, no logos anywhere."
  }
