@@ -113,8 +113,24 @@
    "t1: flamingo tiny and blurred far away, odd perspective",
    "t3: flamingo stands on two legs, walrus flipper on the handle reads like a hand"
   ],
-  "status": "start frame approved; video waits for kie credits",
+  "status": "video waiting approval",
   "start_source": "s06-start-t2e1.png (t2 + edit 1: the cat made taller, owner note)",
-  "start_edit1_prompt": "Using the first provided image, change only the cat in the foreground doorway: make her much taller. She is an adult-sized cat standing fully upright, with longer legs and a longer body, as tall as on her character sheet in the second image, so the top of her ears reaches about two thirds of the way up the open door, about 35% down from the top of the frame, and her head is clearly level with the walrus's head out on the path. Keep her heavy round build, her grey tabby markings, the small gold hoop earring, the loose plain grey t-shirt and dark grey trousers, her tail, and her pose seen from behind with her near round paw resting on the door frame; round cat paws, no fingers. Keep everything else exactly the same: the same framing and camera, the door, the hallway, the rug, the walrus with the suitcase, the flamingo by the car, the garden, colors and lighting. Fully rendered 3D animated-feature CG look. No text, no letters, no logos anywhere."
+  "start_edit1_prompt": "Using the first provided image, change only the cat in the foreground doorway: make her much taller. She is an adult-sized cat standing fully upright, with longer legs and a longer body, as tall as on her character sheet in the second image, so the top of her ears reaches about two thirds of the way up the open door, about 35% down from the top of the frame, and her head is clearly level with the walrus's head out on the path. Keep her heavy round build, her grey tabby markings, the small gold hoop earring, the loose plain grey t-shirt and dark grey trousers, her tail, and her pose seen from behind with her near round paw resting on the door frame; round cat paws, no fingers. Keep everything else exactly the same: the same framing and camera, the door, the hallway, the rug, the walrus with the suitcase, the flamingo by the car, the garden, colors and lighting. Fully rendered 3D animated-feature CG look. No text, no letters, no logos anywhere.",
+  "video_file": "shots/s06-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/k/96b545333592b8634b60ce1c1e9a35f8_1_1798222234_3091.mp4",
+  "video_prompt": "Static shot from behind the cat in the doorway. The walrus rolls the suitcase down the path toward the car without looking back, his belly swinging a beat late with each step, and stops beside the car; the flamingo waits on one leg; the cat stays still in the doorway, her paw on the door frame. Final second held. Everyone is silent.",
+  "video_negative": "walrus leaving the frame, walking out of frame, fingers, digits, thumb, hand, cat walking away, flamingo flying, talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
+  "video_rejected": [
+   "t2: the walrus opens his mouth wide at the end, as if laughing"
+  ],
+  "video_note": "t1: at the car the walrus turns round and faces the doorway, mouth closed"
+ },
+ "07": {
+  "start_file": "shots/s07-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798222290857-v9zkbmk0cfc.png",
+  "start_rejected": [
+   "t2: the paw comes in from the lower left, not from the upper right"
+  ],
+  "status": "start frame waiting approval"
  }
 }
