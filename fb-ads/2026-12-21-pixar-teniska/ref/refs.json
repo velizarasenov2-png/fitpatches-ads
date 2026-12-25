@@ -1,0 +1,38 @@
+{
+ "DESI_PAST": {
+  "sheet_file": "ref/cat-past-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/1e3bad10/edd078fbe173e95e456a7cae55d5e520.png",
+  "hero_file": "ref/cat-past-hero.jpg",
+  "hero_url": "https://tempfile.aiquickdraw.com/a864b066/762a02f6767609976dea7627e50fc815.png"
+ },
+ "DESI_NOW": {
+  "sheet_file": "ref/cat-now-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/d2501cc4/0644870bbef19fc19f8ccfa06976093a.png",
+  "hero_file": "ref/cat-now-hero.jpg",
+  "hero_url": "https://tempfile.aiquickdraw.com/1c8b5266/7f46707e4829de12449ae1e01955acab.png"
+ },
+ "PLAMEN": {
+  "sheet_file": "ref/walrus-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/7d206eb9/2dbbead2e5eaee267d01c5d45e5df55c.png",
+  "hero_file": "ref/walrus-hero.jpg",
+  "hero_url": "https://tempfile.aiquickdraw.com/f23ff361/a37f3a49871ee15368ce3f1f3aa2c109.png"
+ },
+ "INSTRUCTOR": {
+  "sheet_file": "ref/flamingo-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/32bfd56c/009bcf612d302a35bee00742bd6450a3.png",
+  "hero_file": "ref/flamingo-hero.jpg",
+  "hero_url": "https://tempfile.aiquickdraw.com/98e11546/0f9abccc61b5254e9722d7db0b63bda1.png"
+ },
+ "INGRID": {
+  "sheet_file": "ref/owl-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/5b555936/ed1609e649cbe803429e0730a06a42ce.png",
+  "hero_file": "ref/owl-hero.jpg",
+  "hero_url": "https://tempfile.aiquickdraw.com/e04504d4/aa7557ab5865fdf8cff74b19374898c6.png"
+ },
+ "BOYKO": {
+  "sheet_file": "ref/bear-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/8a24030d/d3a6c874ef9e32ab068bac87b96097f3.png",
+  "hero_file": "ref/bear-hero.jpg",
+  "hero_url": "https://tempfile.aiquickdraw.com/1bc95892/f539d910839868c675097a98ad239a0c.png"
+ }
+}
