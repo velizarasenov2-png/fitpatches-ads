@@ -163,7 +163,7 @@
   "start_file": "shots/s09-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798222719695-lgk2lcyxcp.png",
   "start_note": "location ref: the house-front sheet (same place, golden light in the prompt); t1 timed out at kie",
-  "status": "video waiting approval (cut version)",
+  "status": "approved (start frame and cut video)",
   "video_file": "shots/s09-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/k/7eba7bba3ab0537685d9566defa12f3d_1_1798223628_9889.mp4",
   "video_prompt": "Static shot from behind the cat in the doorway. The owl glides in over the gate and lands on the path, setting the suitcase down; her wings fold with a ruffle, one white feather drifting down; she looks at the doorway. Final second held. Everyone is silent.",
@@ -180,6 +180,22 @@
    "t2: the cat is small and far away, less food in view"
   ],
   "start_note": "the lamp over the table is on (bible: off) - minor",
+  "status": "video waiting approval (cut version)",
+  "video_file": "shots/s10-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/k/8f6531dab669074d81a8f3cbe6f87a3d_1_1798223975_4061.mp4",
+  "video_prompt": "Slow crane down from above the counters to the cat's eye level. The cat stirs the pot, then her ears swivel to the owl in the doorway; she freezes with the spoon raised, a sheepish closed-mouth smile, ears flattening; the owl stands still. Final second held. Everyone is silent.",
+  "video_negative": "arms, hands, fingers, thumb, owl walking in, food disappearing, food morphing, mouth opening, talking, talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
+  "video_note": "t1 cut to 0-1.95 s (crane down while she stirs), slowed to 77% speed, plus a 0.6 s hold; after 2 s she turns to the camera and grins with an open mouth",
+  "video_rejected": [
+   "t1 after 2 s and t2: she turns to the camera with an open-mouthed grin instead of a closed-mouth look at the owl"
+  ]
+ },
+ "11": {
+  "start_file": "shots/s11-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798223906968-vewzgf7o7c.png",
+  "start_rejected": [
+   "t2: no bite missing, cheeks not full; t1 matches the moment better"
+  ],
   "status": "start frame waiting approval"
  }
 }

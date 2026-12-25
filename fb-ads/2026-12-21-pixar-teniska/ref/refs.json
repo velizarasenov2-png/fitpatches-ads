@@ -66,5 +66,9 @@
  "LOC_KITCHEN_COOKING": {
   "sheet_file": "ref/kitchen-cooking-sheet.jpg",
   "sheet_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798223549170-w49d5xxvk5.png"
+ },
+ "LOC_KITCHEN_NIGHT": {
+  "sheet_file": "ref/kitchen-night-sheet.jpg",
+  "sheet_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798223854008-wvtwj4mt4zj.png"
  }
 }
