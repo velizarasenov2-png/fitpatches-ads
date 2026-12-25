@@ -113,7 +113,7 @@
    "t1: flamingo tiny and blurred far away, odd perspective",
    "t3: flamingo stands on two legs, walrus flipper on the handle reads like a hand"
   ],
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "start_source": "s06-start-t2e1.png (t2 + edit 1: the cat made taller, owner note)",
   "start_edit1_prompt": "Using the first provided image, change only the cat in the foreground doorway: make her much taller. She is an adult-sized cat standing fully upright, with longer legs and a longer body, as tall as on her character sheet in the second image, so the top of her ears reaches about two thirds of the way up the open door, about 35% down from the top of the frame, and her head is clearly level with the walrus's head out on the path. Keep her heavy round build, her grey tabby markings, the small gold hoop earring, the loose plain grey t-shirt and dark grey trousers, her tail, and her pose seen from behind with her near round paw resting on the door frame; round cat paws, no fingers. Keep everything else exactly the same: the same framing and camera, the door, the hallway, the rug, the walrus with the suitcase, the flamingo by the car, the garden, colors and lighting. Fully rendered 3D animated-feature CG look. No text, no letters, no logos anywhere.",
   "video_file": "shots/s06-video.mp4",
@@ -130,6 +130,23 @@
   "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798222290857-v9zkbmk0cfc.png",
   "start_rejected": [
    "t2: the paw comes in from the lower left, not from the upper right"
+  ],
+  "status": "video waiting approval",
+  "video_file": "shots/s07-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/k/9a90d582fe1e6eece6e87a4fe43789a1_1_1798222519_9611.mp4",
+  "video_prompt": "Slow lateral dolly from left to right along the row at sink-edge height. At the end of the row the cat's round grey paw slides the white bottle with the yellow cap into line, then lifts up out of frame. Final second held. No other movement.",
+  "video_negative": "letters on labels, writing, numbers, fingers, thumb, human hand, nails, extra bottles appearing, bottles disappearing, talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
+  "video_rejected": [
+   "t2: a second white bottle appears from nowhere and the paw lifts the yellow-cap bottle away"
+  ]
+ },
+ "08": {
+  "start_file": "shots/s08-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798222545557-c7utfo4tmzu.png",
+  "start_source": "s08-start-t1e1.png (t1 + edit 1: held breath, wide eyes, visible round button)",
+  "start_edit1_prompt": "Using the provided image, change only the cat's expression, breath and waistband. She is holding her breath and sucking her belly in as far as it goes: her cheeks puffed full and round, her mouth pressed shut, her eyes wide open, her ears stiffly up, her chest lifted and her shoulders raised; her big belly pulled in but still round. The grey t-shirt ends just above the waistband, and the dark grey trousers have one single big round button at the front of the waistband, done up, in plain view and straining. Make the mint-green towel cover the whole mirror. Keep everything else exactly the same: the same framing and camera, her side profile facing screen left, her grey tabby markings, gold hoop earring, round cat paws with no fingers, tail, the sink with the row of supplements with blank labels, the tiles, colors and lighting. Fully rendered 3D animated-feature CG look. No text, no letters, no numbers anywhere.",
+  "start_rejected": [
+   "t1 and t2 raw: calm smile instead of holding her breath, no visible button for the button-pop beat"
   ],
   "status": "start frame waiting approval"
  }
