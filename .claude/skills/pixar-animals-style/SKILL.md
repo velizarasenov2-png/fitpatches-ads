@@ -138,7 +138,7 @@ Ask three questions of every frame:
 
 ## Product integration
 
-- Two stand-ins: the pouch ("a small plain white pouch with a pink circle, no text") and the patch ("a small round plain pink patch", on the fur beside the navel once the character uses it). The real pouch and patch are composited over them in the edit from the product photos in `ref/`. A generator never draws the brand, the label or any letters.
+- Two stand-ins: the pouch ("a small plain white pouch with a pink circle, no text") and the patch ("a small round plain pink patch", on the outer side of the upper arm just below the shoulder once the character uses it; never on the belly and never beside the navel, which looks wrong). The real pouch and patch are composited over them in the edit from the product photos in `ref/`. A generator never draws the brand, the label or any letters.
 - Size the stand-in to the paw and hold it at chest height inside the safe box, unobstructed and facing the camera, lit slightly warm against a neutral background. Put product beats in locked-off or slow push-in shots and keep the stand-in steady for the whole clip: it does not rotate, and no paw, wing or prop crosses in front of it, so the cut-out can be laid over it cleanly (ffmpeg overlay, or the editor).
 - The product is the frame's one reserved accent color.
 - Paws hold it pressed between both paws or by an edge, never in sticky contact.
@@ -247,7 +247,7 @@ standard / genre / emotional], dominant [hue], one accent of [color]. [DESCRIPTO
 B, and where B stands: smaller, behind A, in the upper part of the frame]. The moment: [the pose
 at the start of the action, expression written as physical detail]. Props: [by shape and color,
 scaled to the animal]. [Product stand-in: a small plain white pouch with a pink circle, no text,
-held at chest height / a small round plain pink patch on the fur beside the navel]. Keep each
+held at chest height / a small round plain pink patch on the outer side of the upper arm just below the shoulder]. Keep each
 character exactly as on the attached sheet: design, proportions, fur colors and markings.
 ```
 
@@ -346,7 +346,7 @@ This skill replaces any older style line, such as the ones in fb-ads/2026-12-21-
 6. No humans in frame unless the brief asks for one. Every background character is an animal.
 7. Every image prompt (hero image, sheet, start frame, edit) carries the descriptor of each visible character word for word, and that character's sheet goes into `image_input`. Motion prompts carry no descriptors: only role labels (plus Seedance's single 2-3-feature label), with the approved start frame as the first frame.
 8. Nothing is delivered before it passes the QA checklist at full size.
-9. The picture is never sexual. Sex, nudity and body talk stay in the voiceover; frames show only suggestion: a lamp switched off, a closing door, curtains moving, two glasses, the morning after. Never two characters in bed together, no kissing on the body, no undressing, no lingerie, no lingering or sexualized close-ups of the chest, hips or rear, and no camera that pans over a body. A product close-up of the patch beside the navel is fine when it is framed like a product shot, static, with the swimsuit fully in place. Swimwear is ordinary beachwear (a one-piece or a sporty two-piece), framed medium or wider. Female characters read as female through outfit, accessories, coat markings and posture, never through long lashes, lipstick, curves or a pin-up pose.
+9. The picture is never sexual. Sex, nudity and body talk stay in the voiceover; frames show only suggestion: a lamp switched off, a closing door, curtains moving, two glasses, the morning after. Never two characters in bed together, no kissing on the body, no undressing, no lingerie, no lingering or sexualized close-ups of the chest, hips or rear, and no camera that pans over a body. A product close-up of the patch on the upper arm is fine when it is framed like a product shot, static. Swimwear is ordinary beachwear (a one-piece or a sporty two-piece), framed medium or wider. Female characters read as female through outfit, accessories, coat markings and posture, never through long lashes, lipstick, curves or a pin-up pose.
 
 ## QA checklist (every image and clip, at full size, before delivering)
 
