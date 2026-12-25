@@ -131,7 +131,7 @@
   "start_rejected": [
    "t2: the paw comes in from the lower left, not from the upper right"
   ],
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s07-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/k/9a90d582fe1e6eece6e87a4fe43789a1_1_1798222519_9611.mp4",
   "video_prompt": "Slow lateral dolly from left to right along the row at sink-edge height. At the end of the row the cat's round grey paw slides the white bottle with the yellow cap into line, then lifts up out of frame. Final second held. No other movement.",
@@ -148,6 +148,21 @@
   "start_rejected": [
    "t1 and t2 raw: calm smile instead of holding her breath, no visible button for the button-pop beat"
   ],
+  "status": "video waiting approval (cut version)",
+  "video_file": "shots/s08-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/k/2ba2a97b013a1056fc16a924a81dbbc0_1_1798222856_4286.mp4",
+  "video_prompt": "Static shot at the cat's eye level. Holding her breath, the cat lets go: her belly puffs out like a balloon over the waistband, wobbles once and settles, and the top button pops off and flies out of frame left; her ears droop. Final second held. She is silent.",
+  "video_negative": "fingers, thumb, human hand, mouth opening, talking, trousers falling, undressing, belly button exposed growing, extra limbs, talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
+  "video_note": "t1 cut to 0-2.7 s (the belly balloons out) plus a 1.5 s freeze of the last frame; after 2.7 s she opens her mouth and her belly shrinks flat, which would reverse the story",
+  "video_rejected": [
+   "t2: the belly balloons, then she turns to face the camera",
+   "t1 after 2.7 s: mouth opens, belly shrinks flat"
+  ]
+ },
+ "09": {
+  "start_file": "shots/s09-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798222719695-lgk2lcyxcp.png",
+  "start_note": "location ref: the house-front sheet (same place, golden light in the prompt); t1 timed out at kie",
   "status": "start frame waiting approval"
  }
 }
