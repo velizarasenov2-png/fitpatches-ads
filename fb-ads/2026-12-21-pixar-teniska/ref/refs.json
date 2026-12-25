@@ -1,15 +1,15 @@
 {
  "DESI_PAST": {
   "sheet_file": "ref/cat-past-sheet.jpg",
-  "sheet_url": "https://tempfile.aiquickdraw.com/1e3bad10/edd078fbe173e95e456a7cae55d5e520.png",
+  "sheet_url": "https://tempfile.aiquickdraw.com/d2ed534b/a661efe3f4e83d3e1464cc0dce8553a2.png",
   "hero_file": "ref/cat-past-hero.jpg",
-  "hero_url": "https://tempfile.aiquickdraw.com/a864b066/762a02f6767609976dea7627e50fc815.png"
+  "hero_url": "https://tempfile.aiquickdraw.com/46f22a08/36dcc63ce51ea4087070fd73cb79ae3b.png"
  },
  "DESI_NOW": {
   "sheet_file": "ref/cat-now-sheet.jpg",
-  "sheet_url": "https://tempfile.aiquickdraw.com/d2501cc4/0644870bbef19fc19f8ccfa06976093a.png",
+  "sheet_url": "https://tempfile.aiquickdraw.com/914d3a2a/a96409f93303faa17f245f0a34284e3f.png",
   "hero_file": "ref/cat-now-hero.jpg",
-  "hero_url": "https://tempfile.aiquickdraw.com/1c8b5266/7f46707e4829de12449ae1e01955acab.png"
+  "hero_url": "https://tempfile.aiquickdraw.com/cb1735e6/6345e12088bd36183401810c81172d4f.png"
  },
  "PLAMEN": {
   "sheet_file": "ref/walrus-sheet.jpg",
@@ -34,5 +34,12 @@
   "sheet_url": "https://tempfile.aiquickdraw.com/8a24030d/d3a6c874ef9e32ab068bac87b96097f3.png",
   "hero_file": "ref/bear-hero.jpg",
   "hero_url": "https://tempfile.aiquickdraw.com/1bc95892/f539d910839868c675097a98ad239a0c.png"
+ },
+ "_notes": {
+  "DESI_PAST_descriptor": "DESI: a fully adult anthropomorphic female grey tabby cat, about 54, medium height, clearly overweight, heavy and round, with a big, hard, bloated round belly that pushes far forward and spills over every waistband, wide soft hips, thick soft thighs, plump upper arms, a soft double chin and fuller cheeks, a gumdrop-shaped head with a longer adult muzzle, full cheeks and whisker pads that flow into the cheeks, a soft pink nose and a small narrow mouth that stays closed with no teeth showing, moderately sized almond-shaped warm amber eyes with slightly heavy upper lids and soft grey brow markings blended into the coat, a soft catchlight in each eye, short dense natural mid-grey tabby fur with subtle cool blue-gray tints and charcoal tabby stripes, darker at the roots and lighter at the tips, a clean luminous cream muzzle, chin and chest bib; exact identity markings: a short fluffy bob of fur on top of her head with a few silver strands, three thin dark vertical stripes on the forehead between the ears, two thin charcoal stripes curving back from the outer corner of each eye, three rows of small dark whisker spots on each whisker pad with white whiskers, a charcoal tip on her right ear only, a long striped tail with four dark rings and a charcoal tip, small gold stud earrings in both ears; round front paws with soft pink toe beans and no thumbs, holding things pressed between both paws",
+  "DESI_NOW_descriptor": "DESI: a fully adult anthropomorphic female grey tabby cat, about 54, medium height, visibly slim and slender, soft and feminine, not muscular and not athletic, with a flat soft belly, a narrow waist, slim soft arms and slim legs, slightly slimmer cheeks, a gumdrop-shaped head with a longer adult muzzle, full cheeks and whisker pads that flow into the cheeks, a soft pink nose and a small narrow mouth that stays closed with no teeth showing, moderately sized almond-shaped warm amber eyes with slightly heavy upper lids and soft grey brow markings blended into the coat, a soft catchlight in each eye, short dense natural mid-grey tabby fur with subtle cool blue-gray tints and charcoal tabby stripes, darker at the roots and lighter at the tips, a clean luminous cream muzzle, chin and chest bib; exact identity markings: a short fluffy bob of fur on top of her head with a few silver strands, three thin dark vertical stripes on the forehead between the ears, two thin charcoal stripes curving back from the outer corner of each eye, three rows of small dark whisker spots on each whisker pad with white whiskers, a charcoal tip on her right ear only, a long striped tail with four dark rings and a charcoal tip, small gold stud earrings in both ears; round front paws with soft pink toe beans and no thumbs, holding things pressed between both paws",
+  "DESI_NOW_beach_outfit": "an ordinary red two-piece swimsuit, a bikini top with wide straps and mid-rise bottoms",
+  "INSTRUCTOR_top": "a fitted black sleeveless sports top that leaves her wings completely free",
+  "PLAMEN_note": "true walrus head with no external ears, broad smooth paddle-shaped front flippers with no fingers, no thumbs and no nails; light blue collared shirt"
  }
 }
