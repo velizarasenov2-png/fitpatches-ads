@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Google_Docs__read_doc",
+      "mcp__Google_Docs__update_doc"
+    ]
+  }
+}
