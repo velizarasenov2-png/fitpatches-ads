@@ -1,0 +1,15 @@
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "header": {
+      "type": "zr-header",
+      "settings": {
+        "logo_width": 150
+      }
+    }
+  },
+  "order": [
+    "header"
+  ]
+}

@@ -1,0 +1,2 @@
+{%- comment -%} amount: price in cents. EUR is written the Bulgarian way, "18,90 €". {%- endcomment -%}
+{%- if cart.currency.iso_code == 'EUR' -%}{{ amount | money_without_currency }}&nbsp;€{%- else -%}{{ amount | money }}{%- endif -%}

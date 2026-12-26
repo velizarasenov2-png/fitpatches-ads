@@ -1,0 +1,16 @@
+<section class="zr zr-sec zr-sec--white"><div class="zr-in">
+  <p class="zr-eye">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2>
+  <table class="zr-cmp">
+    <thead><tr><td></td><th scope="col" class="us">{{ section.settings.us }}</th><th scope="col" class="them">{{ section.settings.them }}</th></tr></thead>
+    <tbody>
+    {%- for b in section.blocks -%}
+      <tr {{ b.shopify_attributes }}><th scope="row">{{ b.settings.text }}</th>
+      <td class="us">{%- render 'zr-icon', name: 'check', size: 28, stroke: 2.4 -%}<span class="visually-hidden">Да</span></td>
+      <td class="them">{%- if b.settings.them == blank -%}{%- render 'zr-icon', name: 'x', size: 24 -%}<span class="visually-hidden">Не</span>{%- else -%}{{ b.settings.them }}{%- endif -%}</td></tr>
+    {%- endfor -%}
+    </tbody>
+  </table>
+</div></section>
+{% schema %}
+{"name":"Zrenika: сравнение","class":"section","settings":[{"type":"text","id":"eyebrow","label":"Малък ред"},{"type":"inline_richtext","id":"heading","label":"Заглавие"},{"type":"text","id":"us","label":"Наша колона","default":"Zrenika"},{"type":"text","id":"them","label":"Другата колона","default":"Другите"}],"blocks":[{"type":"row","name":"Ред","settings":[{"type":"textarea","id":"text","label":"Критерий"},{"type":"text","id":"them","label":"При другите","info":"Празно = X"}]}],"presets":[{"name":"Zrenika: сравнение"}]}
+{% endschema %}

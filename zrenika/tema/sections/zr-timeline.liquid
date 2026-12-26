@@ -1,0 +1,20 @@
+<section class="zr zr-sec"><div class="zr-in" data-zr="tabs">
+  <p class="zr-eye">{{ section.settings.eyebrow }}</p><h2 id="t-{{ section.id }}">{{ section.settings.heading }}</h2>
+  <div class="zr-tabs" role="tablist" aria-labelledby="t-{{ section.id }}">
+    {%- for b in section.blocks -%}
+      <button type="button" role="tab" id="tb-{{ b.id }}" aria-controls="tp-{{ b.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"{% unless forloop.first %} tabindex="-1"{% endunless %} {{ b.shopify_attributes }}><small>{{ b.settings.unit }}</small>{{ b.settings.num }}</button>
+    {%- endfor -%}
+  </div>
+  {%- for b in section.blocks -%}
+    <div class="zr-step" role="tabpanel" id="tp-{{ b.id }}" aria-labelledby="tb-{{ b.id }}" tabindex="0"{% unless forloop.first %} hidden{% endunless %}>
+      {%- render 'zr-img', image: b.settings.image, width: 700, sizes: '(min-width:750px) 560px, 100vw' -%}
+      <div class="zr-step__b"><h3 class="zr-serif">{{ b.settings.heading }}</h3><p>{{ b.settings.text }}</p>
+        <ul class="zr-tags" role="list">{%- if b.settings.tag1 != blank -%}<li>{{ b.settings.tag1 }}</li>{%- endif -%}{%- if b.settings.tag2 != blank -%}<li>{{ b.settings.tag2 }}</li>{%- endif -%}</ul>
+      </div>
+    </div>
+  {%- endfor -%}
+  {%- if section.settings.note != blank -%}<p class="zr-note">{{ section.settings.note }}</p>{%- endif -%}
+</div></section>
+{% schema %}
+{"name":"Zrenika: по седмици","class":"section","settings":[{"type":"text","id":"eyebrow","label":"Малък ред"},{"type":"inline_richtext","id":"heading","label":"Заглавие"},{"type":"textarea","id":"note","label":"Бележка отдолу"}],"blocks":[{"type":"step","name":"Период","settings":[{"type":"text","id":"unit","label":"Ден/Седмица","default":"Седмица"},{"type":"text","id":"num","label":"Номер","default":"1"},{"type":"image_picker","id":"image","label":"Снимка"},{"type":"text","id":"heading","label":"Заглавие"},{"type":"textarea","id":"text","label":"Текст"},{"type":"text","id":"tag1","label":"Етикет 1"},{"type":"text","id":"tag2","label":"Етикет 2"}]}],"presets":[{"name":"Zrenika: по седмици"}]}
+{% endschema %}

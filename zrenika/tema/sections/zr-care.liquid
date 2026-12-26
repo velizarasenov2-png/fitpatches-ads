@@ -1,0 +1,15 @@
+<section class="zr zr-sec zr-sec--white"><div class="zr-in zr-care">
+  <div class="zr-care__img">{%- render 'zr-img', image: section.settings.image, width: 700, sizes: '(min-width:990px) 540px, 100vw' -%}</div>
+  <div>
+    <h2>{{ section.settings.heading }}</h2>
+    {%- for b in section.blocks -%}
+      <details class="zr-acc" {{ b.shopify_attributes }}{% if forloop.first %} open{% endif %}>
+        <summary>{{ b.settings.label }}{%- render 'zr-icon', name: 'plus' -%}</summary>
+        <div class="zr-acc__b"><h3>{{ b.settings.heading }}</h3><p>{{ b.settings.text }}</p></div>
+      </details>
+    {%- endfor -%}
+  </div>
+</div></section>
+{% schema %}
+{"name":"Zrenika: насочена грижа","class":"section","settings":[{"type":"image_picker","id":"image","label":"Снимка"},{"type":"inline_richtext","id":"heading","label":"Заглавие"}],"blocks":[{"type":"item","name":"Ред","settings":[{"type":"text","id":"label","label":"Ред","default":"Ред"},{"type":"text","id":"heading","label":"Подзаглавие"},{"type":"textarea","id":"text","label":"Текст"}]}],"presets":[{"name":"Zrenika: насочена грижа"}]}
+{% endschema %}

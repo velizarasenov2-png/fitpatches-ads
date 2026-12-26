@@ -1,0 +1,7 @@
+<section class="zr zr-sec"><div class="zr-in">
+  <p class="zr-eye">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2>
+  <ul class="zr-revs" role="list">{%- for b in section.blocks -%}<li {{ b.shopify_attributes }}><p>{{ b.settings.text }}</p><p>{{ b.settings.name }}</p></li>{%- endfor -%}</ul>
+</div></section>
+{% schema %}
+{"name":"Zrenika: отзиви","class":"section","settings":[{"type":"text","id":"eyebrow","label":"Малък ред","default":"РЕАЛНИ ХОРА. СПОКОЙНА ОЦЕНКА."},{"type":"inline_richtext","id":"heading","label":"Заглавие","default":"Изпробвано в ежедневието."}],"blocks":[{"type":"review","name":"Отзив","settings":[{"type":"inline_richtext","id":"text","label":"Текст","info":"Само истински отзиви от клиенти"},{"type":"text","id":"name","label":"Име"}]}],"presets":[{"name":"Zrenika: отзиви"}]}
+{% endschema %}

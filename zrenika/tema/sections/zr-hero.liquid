@@ -1,0 +1,8 @@
+<section class="zr zr-hero">
+  <div class="zr-hero__b"><h1>{{ section.settings.heading }}</h1><p>{{ section.settings.text }}</p>
+    {%- if section.settings.button != blank -%}<a class="zr-btn zr-btn--auto" href="{{ section.settings.product.url | default: '#' }}">{{ section.settings.button }}</a>{%- endif -%}</div>
+  {%- render 'zr-img', image: section.settings.image, width: 1000, sizes: '(min-width:990px) 50vw, 100vw', eager: true -%}
+</section>
+{% schema %}
+{"name":"Zrenika: начало","class":"section","settings":[{"type":"image_picker","id":"image","label":"Снимка"},{"type":"inline_richtext","id":"heading","label":"Заглавие"},{"type":"textarea","id":"text","label":"Текст"},{"type":"text","id":"button","label":"Бутон"},{"type":"product","id":"product","label":"Продукт"}],"presets":[{"name":"Zrenika: начало"}]}
+{% endschema %}

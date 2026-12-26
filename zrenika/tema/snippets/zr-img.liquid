@@ -1,0 +1,9 @@
+{%- comment -%} image, width, sizes, eager, alt {%- endcomment -%}
+{%- if image != blank -%}
+  {%- assign w2 = width | times: 2 -%}
+  {%- assign l = 'lazy' -%}
+  {%- if eager -%}{%- assign l = 'eager' -%}{%- endif -%}
+  <img src="{{ image | image_url: width: width }}" srcset="{{ image | image_url: width: width }} {{ width }}w, {{ image | image_url: width: w2 }} {{ w2 }}w" sizes="{{ sizes | default: '100vw' }}" width="{{ image.width }}" height="{{ image.height }}" alt="{{ alt | default: image.alt | escape }}" loading="{{ l }}">
+{%- else -%}
+  <div class="zr-ph"></div>
+{%- endif -%}

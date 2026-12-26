@@ -1,0 +1,123 @@
+{%- assign p = section.settings.product | default: product -%}
+{%- assign sel = nil -%}
+{%- for b in section.blocks -%}{%- if b.type == 'bundle' -%}{%- if b.settings.selected or sel == nil -%}{%- assign sel = b -%}{%- endif -%}{%- endif -%}{%- endfor -%}
+<section class="zr zr-sec zr-pdpsec">
+  <div class="zr-in zr-pdp">
+    <div class="zr-gal" data-zr="gallery">
+      {%- if p.media.size > 0 -%}
+        <div class="zr-gal__stage">
+          <ul class="zr-gal__track" data-track tabindex="0" role="list" aria-label="Снимки на {{ p.title | escape }}">
+            {%- for m in p.media -%}
+              <li>{%- assign eager = false -%}{%- if forloop.first -%}{%- assign eager = true -%}{%- endif -%}{%- render 'zr-img', image: m.preview_image, alt: m.alt, width: 800, sizes: '(min-width:990px) 600px, 100vw', eager: eager -%}</li>
+            {%- endfor -%}
+          </ul>
+          {%- if p.media.size > 1 -%}
+            <button class="zr-gal__nav zr-gal__nav--p" type="button" data-dir="-1" aria-label="Предишна снимка">{%- render 'zr-icon', name: 'left' -%}</button>
+            <button class="zr-gal__nav zr-gal__nav--n" type="button" data-dir="1" aria-label="Следваща снимка">{%- render 'zr-icon', name: 'right' -%}</button>
+          {%- endif -%}
+        </div>
+        {%- if p.media.size > 1 -%}
+          <ul class="zr-gal__thumbs" role="list">
+            {%- for m in p.media -%}
+              <li><button type="button" data-thumb aria-current="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="Снимка {{ forloop.index }}"><img src="{{ m.preview_image | image_url: width: 160 }}" width="80" height="80" alt="" loading="lazy"></button></li>
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+      {%- else -%}<div class="zr-ph"></div>{%- endif -%}
+    </div>
+    <div class="zr-buy">
+      <h1>{{ section.settings.heading | default: p.title }}</h1>
+      <div data-zr="buy">
+        {%- if p != blank -%}
+          <p class="zr-buy__price" data-price aria-live="polite">
+            {%- assign v = p.variants[0] -%}
+            {%- if sel -%}{%- assign i = sel.settings.variant | minus: 1 -%}{%- assign v = p.variants[i] | default: p.variants[0] -%}{%- endif -%}
+            {%- render 'zr-price-line', v: v -%}
+          </p>
+        {%- endif -%}
+        <ul class="zr-points" role="list">
+          {%- for b in section.blocks -%}{%- if b.type == 'point' -%}
+            <li {{ b.shopify_attributes }}>{%- render 'zr-icon', name: b.settings.icon -%}<span>{{ b.settings.text }}</span></li>
+          {%- endif -%}{%- endfor -%}
+        </ul>
+        {%- if p != blank -%}
+          <div id="offers">
+          <form method="post" action="{{ routes.cart_add_url }}" data-add="{{ routes.cart_add_url }}.js" data-cart="{{ routes.cart_url }}" data-ok="Добавено е в количката." data-err="Не успяхме да го добавим. Опитай пак.">
+            <fieldset class="zr-bund">
+              <legend>{{ section.settings.bundle_heading }}</legend>
+              {%- for b in section.blocks -%}{%- if b.type == 'bundle' -%}
+                {%- assign i = b.settings.variant | minus: 1 -%}
+                {%- assign v = p.variants[i] -%}
+                {%- if v -%}
+                  <label class="zr-opt" data-opt {{ b.shopify_attributes }}>
+                    <input type="radio" name="id" value="{{ v.id }}"{% if b.id == sel.id %} checked{% endif %}{% unless v.available %} disabled{% endunless %}>
+                    <span class="zr-opt__card">
+                      <span class="zr-opt__dot"></span>
+                      <span class="zr-opt__img">{%- if b.settings.image -%}<img src="{{ b.settings.image | image_url: width: 160 }}" width="76" height="76" alt="">{%- endif -%}</span>
+                      <span><b>{{ v.title }}</b>
+                        <small>{{ b.settings.note }}</small>
+                        {%- if b.settings.packs > 1 -%}<small>{%- assign per = v.price | divided_by: b.settings.packs -%}{%- render 'zr-price', amount: per -%} за опаковка</small>{%- endif -%}
+                      </span>
+                      <span class="zr-opt__pr"><b>{%- render 'zr-price', amount: v.price -%}</b>{%- if v.compare_at_price > v.price -%}<s>{%- render 'zr-price', amount: v.compare_at_price -%}</s>{%- endif -%}</span>
+                    </span>
+                    {%- if b.settings.badge != blank -%}<span class="zr-opt__tag">{{ b.settings.badge }}</span>{%- endif -%}
+                    <template>{%- render 'zr-price-line', v: v -%}</template>
+                  </label>
+                {%- endif -%}
+              {%- endif -%}{%- endfor -%}
+            </fieldset>
+            <button class="zr-btn" type="submit">{{ section.settings.button }}</button>
+            <p class="zr-msg" data-msg role="status"></p>
+          </form>
+          </div>
+        {%- endif -%}
+      </div>
+      <ul class="zr-perks" role="list">
+        {%- for b in section.blocks -%}{%- if b.type == 'perk' -%}
+          <li {{ b.shopify_attributes }}>{%- if b.settings.image -%}<img src="{{ b.settings.image | image_url: width: 120 }}" width="46" height="46" alt="" loading="lazy">{%- endif -%}{{ b.settings.text }}</li>
+        {%- endif -%}{%- endfor -%}
+      </ul>
+      {%- if section.settings.g_heading != blank -%}
+        <div class="zr-mini">
+          {%- if section.settings.g_image -%}<img src="{{ section.settings.g_image | image_url: width: 160 }}" width="64" height="64" alt="" loading="lazy">{%- endif -%}
+          <div><h3>{{ section.settings.g_heading }}</h3><p>{{ section.settings.g_text }}</p></div>
+        </div>
+      {%- endif -%}
+      <div class="zr-accs">
+        {%- for b in section.blocks -%}{%- if b.type == 'accordion' -%}
+          <details class="zr-acc" {{ b.shopify_attributes }}>
+            <summary>{{ b.settings.heading }}{%- render 'zr-icon', name: 'plus' -%}</summary>
+            <div class="zr-acc__b">
+              {%- if b.settings.rows != blank -%}
+                {%- assign rows = b.settings.rows | newline_to_br | split: '<br />' -%}
+                <dl>{%- for r in rows -%}{%- assign c = r | strip | split: '|' -%}{%- if c.size > 1 -%}<div><dt>{{ c[0] | strip }}</dt><dd>{{ c[1] | strip }}</dd></div>{%- endif -%}{%- endfor -%}</dl>
+              {%- endif -%}
+              {{ b.settings.text }}
+            </div>
+          </details>
+        {%- endif -%}{%- endfor -%}
+      </div>
+    </div>
+  </div>
+</section>
+<div class="zr zr-stick" data-zr="stick"><p>{{ section.settings.stick_text }}</p><a class="zr-btn" href="#offers">{{ section.settings.stick_button }}</a></div>
+{%- if p != blank -%}<script type="application/ld+json">{{ p | structured_data }}</script>{%- endif -%}
+{% schema %}
+{"name":"Zrenika: продукт","tag":"div","class":"section","settings":[
+{"type":"product","id":"product","label":"Продукт","info":"Празно = продуктът на страницата"},
+{"type":"inline_richtext","id":"heading","label":"Заглавие (H1)"},
+{"type":"text","id":"bundle_heading","label":"Заглавие над пакетите","default":"Купи повече, спести повече"},
+{"type":"text","id":"button","label":"Бутон","default":"Добави в количката"},
+{"type":"text","id":"stick_text","label":"Мобилна лента: текст","default":"Zrenika"},
+{"type":"text","id":"stick_button","label":"Мобилна лента: бутон","default":"Пакети"},
+{"type":"header","content":"Карта под бутона"},
+{"type":"image_picker","id":"g_image","label":"Икона"},
+{"type":"text","id":"g_heading","label":"Заглавие"},
+{"type":"textarea","id":"g_text","label":"Текст"}],
+"blocks":[
+{"type":"point","name":"Предимство","settings":[{"type":"select","id":"icon","label":"Икона","default":"check","options":[{"value":"eye","label":"Око"},{"value":"scan-eye","label":"Фокус"},{"value":"shield","label":"Щит"},{"value":"pill","label":"Капсула"},{"value":"list","label":"Списък"},{"value":"doc","label":"Етикет"},{"value":"clock","label":"Час"},{"value":"check","label":"Отметка"}]},{"type":"text","id":"text","label":"Текст","default":"Предимство"}]},
+{"type":"bundle","name":"Пакет","settings":[{"type":"range","id":"variant","label":"Вариант номер","min":1,"max":10,"step":1,"default":1},{"type":"range","id":"packs","label":"Брой опаковки","min":1,"max":10,"step":1,"default":1},{"type":"text","id":"note","label":"Бележка"},{"type":"text","id":"badge","label":"Етикет отгоре"},{"type":"image_picker","id":"image","label":"Снимка"},{"type":"checkbox","id":"selected","label":"Избран по подразбиране","default":false}]},
+{"type":"perk","name":"Доставка и плащане","settings":[{"type":"image_picker","id":"image","label":"Икона"},{"type":"text","id":"text","label":"Текст","default":"Бърза доставка"}]},
+{"type":"accordion","name":"Падащ текст","settings":[{"type":"text","id":"heading","label":"Заглавие","default":"Описание"},{"type":"textarea","id":"rows","label":"Таблица","info":"Един ред: Име | количество"},{"type":"richtext","id":"text","label":"Текст"}]}],
+"presets":[{"name":"Zrenika: продукт"}]}
+{% endschema %}

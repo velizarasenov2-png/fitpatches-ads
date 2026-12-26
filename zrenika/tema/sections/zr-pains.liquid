@@ -1,0 +1,13 @@
+<section class="zr zr--dark zr-sec zr-pain">
+  <div class="zr-pain__bg" style="--fp:{{ section.settings.image.presentation.focal_point | default: '50% 50%' }}">{%- render 'zr-img', image: section.settings.image, width: 1400, sizes: '100vw' -%}</div>
+  <div class="zr-in zr-pain__in"><div class="zr-pain__box">
+    <h2>{{ section.settings.heading }}</h2>
+    <ul class="zr-pain__cards" role="list">
+      {%- for b in section.blocks -%}<li {{ b.shopify_attributes }}>{%- render 'zr-icon', name: b.settings.icon, size: 28 -%}<h3>{{ b.settings.heading }}</h3><p>{{ b.settings.text }}</p></li>{%- endfor -%}
+    </ul>
+  </div></div>
+</section>
+{% schema %}
+{"name":"Zrenika: познато ли е","class":"section","settings":[{"type":"image_picker","id":"image","label":"Снимка"},{"type":"inline_richtext","id":"heading","label":"Заглавие","default":"Звучи ли ти познато?"}],
+"blocks":[{"type":"card","name":"Карта","settings":[{"type":"select","id":"icon","label":"Икона","default":"eye","options":[{"value":"eye","label":"Око"},{"value":"monitor","label":"Екран"},{"value":"droplet","label":"Капка"},{"value":"moon","label":"Нощ"},{"value":"sun","label":"Слънце"},{"value":"clock","label":"Час"}]},{"type":"text","id":"heading","label":"Заглавие","default":"Заглавие"},{"type":"textarea","id":"text","label":"Текст"}]}],"presets":[{"name":"Zrenika: познато ли е"}]}
+{% endschema %}

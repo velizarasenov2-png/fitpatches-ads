@@ -1,0 +1,5 @@
+<strong>{%- render 'zr-price', amount: v.price -%}</strong>
+{%- if v.compare_at_price > v.price -%}
+  {%- assign off = v.compare_at_price | minus: v.price | times: 100.0 | divided_by: v.compare_at_price | round -%}
+  <s>{%- render 'zr-price', amount: v.compare_at_price -%}</s><span class="zr-pill">Спести {{ off }}%</span>
+{%- endif -%}

@@ -1,0 +1,19 @@
+<section class="zr zr-sec zr-sec--white"><div class="zr-in">
+  <div class="zr-form__h"><p class="zr-eye">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2></div>
+  <ul class="zr-form" role="list">
+    {%- for b in section.blocks -%}
+      <li class="zr-ing" {{ b.shopify_attributes }}>
+        {%- render 'zr-img', image: b.settings.image, width: 264, sizes: '132px' -%}
+        <div>
+          <div class="zr-ing__top"><h3>{{ b.settings.name }}</h3><b>{{ b.settings.dose }}</b></div>
+          <p>{{ b.settings.sub }}</p>
+          <details><summary><span class="m">Прочети повече</span><span class="l">Покажи по-малко</span></summary><p>{{ b.settings.text }}</p></details>
+        </div>
+      </li>
+    {%- endfor -%}
+  </ul>
+  {%- if section.settings.note != blank -%}<p class="zr-note">{{ section.settings.note }}</p>{%- endif -%}
+</div></section>
+{% schema %}
+{"name":"Zrenika: формулата","class":"section","settings":[{"type":"text","id":"eyebrow","label":"Малък ред"},{"type":"inline_richtext","id":"heading","label":"Заглавие"},{"type":"textarea","id":"note","label":"Бележка отдолу"}],"blocks":[{"type":"ing","name":"Съставка","settings":[{"type":"image_picker","id":"image","label":"Снимка"},{"type":"text","id":"name","label":"Име","default":"Съставка"},{"type":"text","id":"dose","label":"Количество"},{"type":"text","id":"sub","label":"Кратко"},{"type":"textarea","id":"text","label":"Повече"}]}],"presets":[{"name":"Zrenika: формулата"}]}
+{% endschema %}

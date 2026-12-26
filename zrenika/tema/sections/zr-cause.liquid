@@ -1,0 +1,25 @@
+<section class="zr zr-sec"><div class="zr-in zr-cause">
+  <figure class="zr-fig">
+    {%- render 'zr-img', image: section.settings.image, width: 700, sizes: '(min-width:990px) 560px, 100vw' -%}
+    {%- for b in section.blocks -%}{%- if b.type == 'label' -%}
+      <span class="zr-fig__l{% if b.settings.left %} zr-fig__l--left{% endif %}" style="left:{{ b.settings.x }}%;top:{{ b.settings.y }}%" {{ b.shopify_attributes }}><i></i><b>{{ b.settings.text }}</b></span>
+    {%- endif -%}{%- endfor -%}
+  </figure>
+  <div>
+    <p class="zr-eye">{{ section.settings.eyebrow }}</p>
+    <h2>{{ section.settings.heading }}</h2>
+    <div class="zr-cause__t">{{ section.settings.text }}</div>
+    <ul class="zr-checks" role="list">
+      {%- for b in section.blocks -%}{%- if b.type == 'check' -%}<li {{ b.shopify_attributes }}>{%- render 'zr-icon', name: 'check', size: 22, stroke: 2.4 -%}<span>{{ b.settings.text }}</span></li>{%- endif -%}{%- endfor -%}
+    </ul>
+    {%- if section.settings.card_text != blank -%}
+      <div class="zr-pcard">{%- render 'zr-img', image: section.settings.card_image, width: 240, sizes: '120px' -%}
+        <div><p>{{ section.settings.card_text }}</p>{%- if section.settings.button != blank -%}<a class="zr-btn zr-btn--auto" href="{{ section.settings.link | default: '#offers' }}">{{ section.settings.button }}</a>{%- endif -%}</div>
+      </div>
+    {%- endif -%}
+  </div>
+</div></section>
+{% schema %}
+{"name":"Zrenika: причината","class":"section","settings":[{"type":"image_picker","id":"image","label":"Илюстрация"},{"type":"text","id":"eyebrow","label":"Малък ред"},{"type":"inline_richtext","id":"heading","label":"Заглавие"},{"type":"richtext","id":"text","label":"Текст"},{"type":"header","content":"Карта с продукта"},{"type":"image_picker","id":"card_image","label":"Снимка"},{"type":"inline_richtext","id":"card_text","label":"Текст"},{"type":"text","id":"button","label":"Бутон"},{"type":"url","id":"link","label":"Линк","info":"Празно = пакетите на същата страница"}],
+"blocks":[{"type":"label","name":"Надпис върху снимката","settings":[{"type":"text","id":"text","label":"Текст","default":"Надпис"},{"type":"range","id":"x","label":"Отляво","min":0,"max":100,"step":1,"unit":"%","default":50},{"type":"range","id":"y","label":"Отгоре","min":0,"max":100,"step":1,"unit":"%","default":50},{"type":"checkbox","id":"left","label":"Надписът е вляво от точката","default":false}]},{"type":"check","name":"Отметка","settings":[{"type":"textarea","id":"text","label":"Текст"}]}],"presets":[{"name":"Zrenika: причината"}]}
+{% endschema %}

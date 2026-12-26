@@ -1,0 +1,9 @@
+<section class="zr zr-sec"><div class="zr-in zr-faq">
+  <div class="zr-faq__h"><p class="zr-eye">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2><p>{{ section.settings.text }}</p></div>
+  <div>{%- for b in section.blocks -%}
+    <details class="zr-acc" {{ b.shopify_attributes }}><summary>{{ b.settings.q }}{%- render 'zr-icon', name: 'plus' -%}</summary><div class="zr-acc__b">{{ b.settings.a }}</div></details>
+  {%- endfor -%}</div>
+</div></section>
+{% schema %}
+{"name":"Zrenika: въпроси","class":"section","settings":[{"type":"text","id":"eyebrow","label":"Малък ред"},{"type":"inline_richtext","id":"heading","label":"Заглавие"},{"type":"textarea","id":"text","label":"Текст"}],"blocks":[{"type":"q","name":"Въпрос","settings":[{"type":"text","id":"q","label":"Въпрос","default":"Въпрос?"},{"type":"richtext","id":"a","label":"Отговор"}]}],"presets":[{"name":"Zrenika: въпроси"}]}
+{% endschema %}

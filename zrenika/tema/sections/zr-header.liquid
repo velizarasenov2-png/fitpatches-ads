@@ -1,0 +1,7 @@
+<header class="zr zr-head"><div class="zr-head__in">
+  <a class="zr-head__logo" href="{{ routes.root_url }}">{%- if settings.logo -%}<img src="{{ settings.logo | image_url: width: 400 }}" width="{{ section.settings.logo_width }}" height="{{ section.settings.logo_width | divided_by: settings.logo.aspect_ratio | round }}" alt="{{ settings.logo.alt | default: shop.name | escape }}">{%- else -%}{{ shop.name }}{%- endif -%}</a>
+  <a href="{{ routes.cart_url }}" class="zr-head__cart" id="cart-icon-bubble">{%- render 'zr-bubble' -%}</a>
+</div></header>
+{% schema %}
+{"name":"Zrenika: горе","class":"section-header","settings":[{"type":"range","id":"logo_width","label":"Ширина на логото","min":80,"max":240,"step":5,"unit":"px","default":150}]}
+{% endschema %}

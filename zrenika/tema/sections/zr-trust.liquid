@@ -1,0 +1,10 @@
+<section class="zr zr--dark zr-sec zr-trust">
+  <div class="zr-pain__bg" style="--fp:{{ section.settings.image.presentation.focal_point | default: '50% 50%' }}">{%- render 'zr-img', image: section.settings.image, width: 1400, sizes: '100vw' -%}</div>
+  <div class="zr-in zr-trust__in"><div class="zr-trust__box">
+    <p class="zr-eye">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2><p>{{ section.settings.text }}</p>
+    <ul role="list">{%- for b in section.blocks -%}<li {{ b.shopify_attributes }}>{%- render 'zr-icon', name: b.settings.icon, size: 30 -%}{{ b.settings.text }}</li>{%- endfor -%}</ul>
+  </div></div>
+</section>
+{% schema %}
+{"name":"Zrenika: доверие","class":"section","settings":[{"type":"image_picker","id":"image","label":"Снимка"},{"type":"text","id":"eyebrow","label":"Малък ред"},{"type":"inline_richtext","id":"heading","label":"Заглавие"},{"type":"textarea","id":"text","label":"Текст"}],"blocks":[{"type":"item","name":"Точка","settings":[{"type":"select","id":"icon","label":"Икона","default":"check","options":[{"value":"eye","label":"Око"},{"value":"shield","label":"Щит"},{"value":"doc","label":"Етикет"},{"value":"undo","label":"Връщане"},{"value":"pill","label":"Капсула"},{"value":"check","label":"Отметка"}]},{"type":"text","id":"text","label":"Текст","default":"Текст"}]}],"presets":[{"name":"Zrenika: доверие"}]}
+{% endschema %}
