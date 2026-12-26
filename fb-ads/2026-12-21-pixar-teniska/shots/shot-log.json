@@ -236,7 +236,7 @@
   "start_file": "shots/s15-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/058ff928/e9472b491c4aaaf24ba271a7317f46e7.png",
   "start_model": "nano-banana-3 2K",
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s15-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/v/e0bf7f25c643be5e29a7108e8dfea523_0_1798309145.mp4",
   "video_model": "gemini-omni-flash-1-2, first frame, 4 s, 720p (36 credits); audio removed",
@@ -249,6 +249,16 @@
   "start_rejected": [
    "t1: the wing wraps the bottle like a feathered hand, framing too wide"
   ],
+  "status": "video waiting approval",
+  "video_file": "shots/s16-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/b555096b2d798505d0dd5b2f7ea8b161_0_1798309387.mp4",
+  "video_model": "gemini-omni-flash-1-2, first frame, 4 s, 720p (36 credits); audio removed",
+  "video_prompt": "Static close shot at the owl's eye level. The owl turns the bottle a quarter turn between her feather tips; her magnified eye narrows, her brow tuft lowers; then one slow head shake, the bottle steady; holds still for the last second. She is silent. Her beak stays closed. Her wings are her only arms, no hands or fingers. The bottle label stays blank. No speech, silent."
+ },
+ "17": {
+  "start_file": "shots/s17-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/5692621f/81d71185c558a9495787fddbd2956f4f.png",
+  "start_model": "nano-banana-3 2K",
   "status": "start frame waiting approval"
  }
 }
