@@ -223,6 +223,19 @@ html{scroll-behavior:smooth}
 .zr-revs__nav{display:flex;justify-content:center;gap:12px;margin-top:22px}
 .zr-revs__nav button{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border:0;border-radius:50%;background:var(--zr-navy);color:#fff;cursor:pointer}
 .zr-revs__nav[hidden]{display:none}
+/* reviews dark */
+.zr-life--dk{color:#fff}
+.zr-life--dk h2,.zr-life--dk .zr-rate b{color:#fff}
+.zr-life--dk .zr-pill{background:rgba(255,255,255,.1);color:rgba(255,255,255,.85)}
+.zr-life--dk .zr-pill::before{background:var(--zr-sky);border-color:var(--zr-sky)}
+.zr-life--dk .zr-revs li{background:rgba(255,255,255,.07)}
+.zr-life--dk .zr-revs h3{color:#fff}
+.zr-life--dk .zr-revs p{color:rgba(255,255,255,.7)}
+.zr-life--dk .zr-revs__n{color:#fff!important}
+.zr-life--dk .zr-revs__v{color:rgba(255,255,255,.65)}
+.zr-life--dk .zr-rate{color:#fff}
+.zr-life--dk .zr-stars{color:rgba(255,255,255,.18)}
+.zr-life--dk .zr-revs__nav button{background:rgba(255,255,255,.12)}
 /* home hero */
 .zr-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px;background:var(--zr-ice)}
 .zr-hero__b{align-self:center;justify-self:end;width:100%;max-width:614px;padding:56px 56px 56px 24px}
