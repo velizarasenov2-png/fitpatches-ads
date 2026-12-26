@@ -1,0 +1,62 @@
+{
+ "start": "https://tempfile.aiquickdraw.com/feaaa059/07ea79358a55fd8e0d1b77d1cff46946.png",
+ "prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
+ "jobs": {
+  "wan": {
+   "model": "wan/2-6-flash-image-to-video",
+   "input": {
+    "prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/feaaa059/07ea79358a55fd8e0d1b77d1cff46946.png"
+    ],
+    "duration": "5",
+    "resolution": "1080p",
+    "audio": false,
+    "multi_shots": false
+   }
+  },
+  "grok": {
+   "model": "grok-imagine/image-to-video",
+   "input": {
+    "prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/feaaa059/07ea79358a55fd8e0d1b77d1cff46946.png"
+    ],
+    "mode": "normal",
+    "duration": "6",
+    "resolution": "720p"
+   }
+  },
+  "veo": {
+   "model": "veo-3-1",
+   "input": {
+    "prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
+    "model": "veo3_lite",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/feaaa059/07ea79358a55fd8e0d1b77d1cff46946.png"
+    ],
+    "generation_type": "FIRST_AND_LAST_FRAMES_2_VIDEO",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 6
+   }
+  }
+ },
+ "res": [
+  [
+   "wan",
+   "shots/s12-wan.mp4",
+   "https://tempfile.aiquickdraw.com/wan26/1798307128503-iawj8ecrqyl.mp4"
+  ],
+  [
+   "grok",
+   "shots/s12-grok.mp4",
+   "https://tempfile.aiquickdraw.com/ggg/users/c270bdd5-993f-4988-9bea-6bb00f484109/generated/36ca6fa5-bab1-48f4-a198-24abdb0631a0/generated_video.mp4"
+  ],
+  [
+   "veo",
+   "shots/s12-veo.mp4",
+   "https://tempfile.aiquickdraw.com/v/4bc68c8a763133a62bcc896673b5f1cd_0_1798307343.mp4"
+  ]
+ ]
+}
