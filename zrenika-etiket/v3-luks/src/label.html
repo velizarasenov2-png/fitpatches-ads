@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="bg"><head><meta charset="utf-8"><title>Zrenika – луксозен етикет 165×70 mm</title>
+<style>
+@font-face{font-family:Ten;src:url(fonts/Tenor.ttf)}
+@font-face{font-family:Man;src:url(fonts/Manrope.ttf);font-weight:200 800}
+@page{size:171mm 76mm;margin:0}
+:root{--bg:#0F1637;--name:#F6F1E6;--gold:#D9BF8C;--txt:#D5D8E6;--line:#3A4268}
+.white{--bg:#FFFFFF;--name:#0F1637;--gold:#A98545;--txt:#343A5C;--line:#DDD3BF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{width:171mm;height:76mm}body{position:relative;width:171mm;height:76mm;overflow:hidden;background:var(--bg);color:var(--txt);font:500 2.3mm/1.42 Man;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+svg.art{position:absolute;left:0;top:0;width:171mm;height:76mm}
+.front{position:absolute;left:60.5mm;width:50mm;top:0;height:76mm;text-align:center}
+.front>*{position:absolute;left:0;right:0}
+.name{top:37.2mm;font:400 11.4mm/1 Ten;letter-spacing:-.01em;color:var(--name)}
+.tag{top:51.4mm;font:500 3.7mm/1 Man;color:var(--gold)}
+.foot{top:64.6mm;font:500 2.5mm/1.45 Man;color:var(--name)}
+.p{position:absolute;top:10.5mm;height:58mm;width:41mm;display:flex;flex-direction:column;justify-content:space-between}
+.l{left:7mm;width:50.4mm}.r{left:120.5mm}
+h2{font:600 3mm/1 Man;color:var(--gold);margin-bottom:2.2mm}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:.85mm 0;border-top:.15mm solid var(--line);white-space:nowrap}
+tr:last-child td{border-bottom:.15mm solid var(--line)}
+td:nth-child(2){text-align:right;padding-left:1.4mm;color:var(--name);font-weight:600}td:nth-child(3){text-align:right;width:10.8mm}
+.ph{background:#FFE3F1;color:#C4007A;font-weight:700;padding:0 .5mm;border-radius:.4mm}
+.mock .ph{visibility:hidden}.mock .cnt{display:none}.mock .foot{top:66.4mm}
+</style></head><body><svg class="art" viewBox="0 0 171 76"></svg>
+<div class="p l"><div><h2>В една дневна доза</h2><table>
+<tr><td>Черна боровинка, екстракт</td><td>150 mg</td><td></td></tr><tr><td>Витамин C</td><td>100 mg</td><td>125%*</td></tr><tr><td>Витамин E</td><td>30 mg</td><td>250%*</td></tr><tr><td>Лутеин</td><td>10 mg</td><td></td></tr><tr><td>Цинк</td><td>6 mg</td><td>60%*</td></tr><tr><td>Зеаксантин</td><td>2 mg</td><td></td></tr></table>
+<p style="margin-top:1.2mm">*от референтните стойности</p></div>
+<p>Цинкът допринася за поддържане на нормално зрение.</p></div>
+<div class="front"><div class="name">Zrenika</div><div class="tag">Грижа за очите</div><div class="foot"><span class="cnt"><span class="ph">__ капсули</span><br></span>Хранителна добавка</div></div>
+<div class="p r"><div><h2>Прием</h2><p><span class="ph">__ капсули</span> дневно с вода.</p></div>
+<p>Не превишавай препоръчителната дневна доза. Не замества разнообразното хранене. Пази от малки деца, на сухо и хладно.</p>
+<p>Съставки: <span class="ph">списък от SupShip</span></p>
+<p>Партида, най-добър до: <span class="ph">SupShip</span></p>
+<p>ВС АСПЕНДОС ООД, София 1700, ж.к. Студентски град, Търговски център, ул. „Проф. д-р Димитър Добрев“</p></div>
+<script>
+const q=location.search;if(q.includes('mock'))document.body.classList.add('mock');if(q.includes('white'))document.documentElement.classList.add('white');
+let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647;const cx=85.5,cy=22.4,N=132;let d='';
+const P=(r,a)=>(cx+r*Math.cos(a)).toFixed(3)+' '+(cy+r*Math.sin(a)).toFixed(3);
+for(let i=0;i<N;i++){const a=i/N*Math.PI*2,k=i%2,r1=4.5+(k?1.5:0)+R()*.35,r2=(k?10.9:9.9)-R()*.8,w=(R()-.5)*.06;d+=`M${P(r1,a)}Q${P((r1+r2)/2,a+w)} ${P(r2,a)}`}
+document.querySelector('.art').innerHTML=`<g fill="none" stroke="var(--gold)" stroke-linecap="round"><path stroke-width=".15" d="${d}"/><circle cx="${cx}" cy="${cy}" r="11.7" stroke-width=".22"/><circle cx="${cx}" cy="${cy}" r="3.9" stroke-width=".22"/></g>`;
+</script></body></html>
