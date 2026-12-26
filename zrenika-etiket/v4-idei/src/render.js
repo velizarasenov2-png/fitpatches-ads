@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');const p=require('path');(async()=>{const b=await chromium.launch();const g=await b.newPage({viewport:{width:647,height:288},deviceScaleFactor:6});const u='file://'+p.join(__dirname,'label.html');
+for(const v of ['1','2','3'])for(const m of ['','&mock']){await g.goto(u+'?v='+v+m);await g.waitForFunction(()=>document.title=='ok');await g.waitForTimeout(250);await g.screenshot({path:p.join(__dirname,m?`mock-${v}.png`:`etiket-${v}.png`),clip:{x:0,y:0,width:646.3,height:287.2}});if(!m)await g.pdf({path:p.join(__dirname,`etiket-${v}.pdf`),width:'171mm',height:'76mm',printBackground:true})}
+await b.close()})()

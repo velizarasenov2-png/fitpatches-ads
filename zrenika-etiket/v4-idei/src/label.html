@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="bg"><head><meta charset="utf-8"><title>Zrenika – етикет 165×70 mm</title>
+<style>
+@font-face{font-family:Ten;src:url(fonts/Tenor.ttf)}
+@font-face{font-family:Man;src:url(fonts/Manrope.ttf);font-weight:200 800}
+@page{size:171mm 76mm;margin:0}
+:root{--bg:#C3DAEF;--name:#143A6B;--gold:#1F5FA8;--acc:#B98A3C;--txt:#1F3F66;--line:#94B6D6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{width:171mm;height:76mm}body{position:relative;width:171mm;height:76mm;overflow:hidden;background:var(--bg);color:var(--txt);font:500 2.3mm/1.42 Man;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+svg.art{position:absolute;left:0;top:0;width:171mm;height:76mm}
+.front{position:absolute;left:60.5mm;width:50mm;top:0;height:76mm;text-align:left}
+.front>*{position:absolute;left:5.4mm;right:0}
+.name{top:37.2mm;font:400 11.4mm/1 Ten;letter-spacing:-.01em;color:var(--name)}
+.tag{top:51.4mm;font:500 3.7mm/1 Man;color:var(--gold)}
+.foot{top:64.6mm;font:500 2.5mm/1.45 Man;color:var(--name)}
+.p{position:absolute;top:10.5mm;height:58mm;width:41mm;display:flex;flex-direction:column;justify-content:space-between}
+.l{left:7mm;width:50.4mm}.r{left:120.5mm}
+h2{font:600 3mm/1 Man;color:var(--gold);margin-bottom:2.2mm}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:.85mm 0;border-top:.15mm solid var(--line);white-space:nowrap}
+tr:last-child td{border-bottom:.15mm solid var(--line)}
+td:nth-child(2){text-align:right;padding-left:1.4mm;color:var(--name);font-weight:600}td:nth-child(3){text-align:right;width:10.8mm}
+.ph{background:#FFE3F1;color:#C4007A;font-weight:700;padding:0 .5mm;border-radius:.4mm}
+.mock .ph{visibility:hidden}.mock .cnt{display:none}.mock .foot{top:66.4mm}
+</style></head><body><svg class="art" viewBox="0 0 171 76"></svg>
+<div class="p l"><div><h2>В една дневна доза</h2><table>
+<tr><td>Черна боровинка, екстракт</td><td>150 mg</td><td></td></tr><tr><td>Витамин C</td><td>100 mg</td><td>125%*</td></tr><tr><td>Витамин E</td><td>30 mg</td><td>250%*</td></tr><tr><td>Лутеин</td><td>10 mg</td><td></td></tr><tr><td>Цинк</td><td>6 mg</td><td>60%*</td></tr><tr><td>Зеаксантин</td><td>2 mg</td><td></td></tr></table>
+<p style="margin-top:1.2mm">*от референтните стойности</p></div>
+<p>Цинкът допринася за поддържане на нормално зрение.</p></div>
+<div class="front"><div class="name">Zrenika</div><div class="tag">Грижа за очите</div><div class="foot"><span class="cnt"><span class="ph">__ капсули</span><br></span>Хранителна добавка</div></div>
+<div class="p r"><div><h2>Прием</h2><p><span class="ph">__ капсули</span> дневно с вода.</p></div>
+<p>Не превишавай препоръчителната дневна доза. Не замества разнообразното хранене. Пази от малки деца, на сухо и хладно.</p>
+<p>Съставки: <span class="ph">списък от SupShip</span></p>
+<p>Партида, най-добър до: <span class="ph">SupShip</span></p>
+<p>ВС АСПЕНДОС ООД, София 1700, ж.к. Студентски град, Търговски център, ул. „Проф. д-р Димитър Добрев“</p></div>
+<script>
+const q=new URLSearchParams(location.search),v=q.get('v')||'1';if(q.has('mock'))document.body.classList.add('mock');
+const nm=document.querySelector('.name'),art=document.querySelector('.art');
+document.fonts.ready.then(()=>{const mm=document.body.getBoundingClientRect().width/171;const t=nm.firstChild;const box=(a,b)=>{const r=document.createRange();r.setStart(t,a);r.setEnd(t,b);const c=r.getBoundingClientRect();return[c.left/mm,c.right/mm]};
+const i=box(4,5),X=(i[0]+i[1])/2,L=box(0,1)[0],E=box(6,7)[1];let h='';
+if(v=='1'){const cy=23,lx=L+15.5,H=9,n=13,fx=E-1;let d='';for(let k=0;k<n;k++){const u=k/(n-1)*2-1,y=cy+u*(H-1);d+=`M${L} ${y}H${lx}L${fx} ${cy}`}
+const lens=`M${lx} ${cy-H}Q${lx+3.4} ${cy} ${lx} ${cy+H}Q${lx-3.4} ${cy} ${lx} ${cy-H}Z`;
+h=`<path d="${d}" fill="none" stroke="#1F5FA8" stroke-width=".17"/><path d="${lens}" fill="#fff" fill-opacity=".7" stroke="#143A6B" stroke-width=".22"/><circle cx="${fx}" cy="${cy}" r="1.15" fill="#B98A3C"/>`}
+if(v=='2'){const n=5,r=3.3,x0=L+r,st=(E-L-2*r)/(n-1),erf=x=>{const t=1/(1+.3275911*Math.abs(x)),y=1-((((1.061405429*t-1.453152027)*t+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-x*x);return x<0?-y:y};
+[1.35,.85,.42,.15,0].forEach((b,k)=>{const cx=x0+k*st;if(!b){h+=`<circle cx="${cx}" cy="23.5" r="${r}" fill="#B98A3C"/>`;return}
+const R=r+b*2.8,N=26;let g='';for(let i=0;i<=N;i++){const o=i/N,q=o*R;let al=.5*(1-erf((q-r)/(b*1.414)));if(i==N)al=0;g+=`<stop offset="${o}" stop-color="#1F5FA8" stop-opacity="${al.toFixed(3)}"/>`}
+h+=`<radialGradient id="g${k}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="23.5" r="${R}">${g}</radialGradient><circle cx="${cx}" cy="23.5" r="${R}" fill="url(#g${k})"/>`})}
+if(v=='3'){const C=(x,y,D,a,c)=>{const s=D/5,r=D/2-s/2,g=Math.asin(s/2/r);const p=t=>`${r*Math.cos(t)} ${r*Math.sin(t)}`;return`<path transform="translate(${x} ${y}) rotate(${a})" d="M${p(g)}A${r} ${r} 0 1 1 ${p(-g)}" fill="none" stroke="${c||'#143A6B'}" stroke-width="${s}"/>`};
+let y=10.8;[[7.6,[0]],[4.7,[90,180,0]],[2.9,[270,0,90,180,270]]].forEach(([D,a],j)=>{const g=j==1?10.6:7.6,x0=85.5-(a.length-1)*g/2;y+=D/2;a.forEach((z,k)=>h+=C(x0+k*g,y,D,z,j==2&&k==4?'#B98A3C':0));y+=D/2+2.5})}
+art.innerHTML=h;document.title='ok'});
+</script></body></html>

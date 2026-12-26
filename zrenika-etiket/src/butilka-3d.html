@@ -6,7 +6,7 @@ const s=new T.Scene();const bg=new T.Color('#'+q.get('bg'));s.background=bg;
 // studio environment
 const e=new T.Scene();e.background=new T.Color(0xc6c8cc);const box=(x,y,z,w,h,i)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(i,i,i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);e.add(m)};
 box(-9,4,3,4,12,3.6);box(9,3,2,5,12,3.4);box(0,3,11,9,8,1.5);box(0,10,0,12,12,2);box(0,-8,0,20,20,.8);
-const env=new T.PMREMGenerator(r).fromScene(e,.03).texture;s.environment=env;s.environmentIntensity=.74;
+const env=new T.PMREMGenerator(r).fromScene(e,.04).texture;s.environment=env;s.environmentIntensity=.74;
 const cam=new T.PerspectiveCamera(12,W/H,1,2000);
 const tex=await new T.TextureLoader().loadAsync(q.get('tex'));tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=16;
 // crop 3mm bleed
