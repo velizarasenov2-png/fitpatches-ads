@@ -196,7 +196,7 @@
   "start_rejected": [
    "t2: no bite missing, cheeks not full; t1 matches the moment better"
   ],
-  "status": "video waiting approval (cut version)",
+  "status": "approved (start frame and cut video)",
   "video_file": "shots/s11-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/k/8adf961fe75b4e4471a8f1c72275ea53_1_1798303872_9071.mp4",
   "video_prompt": "Static camera inside the fridge. The cat leans toward the bread; the owl in the doorway tilts her head, glasses glinting; the cat freezes, ears swiveling back, eyes darting right; a salami slice slides off and drops; holds still for the last second. Nobody speaks, mouths and beaks stay closed.",
@@ -214,6 +214,17 @@
    "t2: rectangular table, the owl grows a hand",
    "t4: the owl stands on the chair"
   ],
+  "status": "video waiting approval (cut version)",
+  "video_file": "shots/s12-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/wan26/1798307128503-iawj8ecrqyl.mp4",
+  "video_model": "kie.ai wan/2-6-flash-image-to-video, 1080p, 5 s, no audio (30 credits)",
+  "video_prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
+  "video_note": "from the cheap-model test: Wan clip cut to 0-1.65 s (owl sits down, folds her wings) plus a 0.5 s hold; after ~1.9 s her beak opens"
+ },
+ "13": {
+  "start_file": "shots/s13-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/3f31ca25/9a4339c54c36dcbfeca24c50d483b4ad.png",
+  "start_model": "kie.ai nano-banana-3, 2K (6 credits) - cheap-model test",
   "status": "start frame waiting approval"
  }
 }
