@@ -249,7 +249,7 @@
   "start_rejected": [
    "t1: the wing wraps the bottle like a feathered hand, framing too wide"
   ],
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s16-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/v/b555096b2d798505d0dd5b2f7ea8b161_0_1798309387.mp4",
   "video_model": "gemini-omni-flash-1-2, first frame, 4 s, 720p (36 credits); audio removed",
@@ -259,6 +259,19 @@
   "start_file": "shots/s17-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/5692621f/81d71185c558a9495787fddbd2956f4f.png",
   "start_model": "nano-banana-3 2K",
+  "status": "video waiting approval",
+  "video_file": "shots/s17-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/e0359a45f9c883f8724ef9be651dfb09_0_1798309490.mp4",
+  "video_model": "gemini-omni-flash-1-2, first frame, 3 s, 720p (27 credits); audio removed",
+  "video_prompt": "Static medium shot at the owl's eye level. Beak tipped away, the owl holds the dangling bottle out a beat, then lets go; it drops into the wicker basket and bounces once; she dusts her wing tips together and settles; holds still for the last second. She is silent. Her beak stays closed. Her wings are her only arms, no hands or fingers. No speech, silent."
+ },
+ "18": {
+  "start_file": "shots/s18-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/0c154e39/60e560af2d76483d2163949baca666a8.png",
+  "start_model": "nano-banana-3 2K",
+  "start_rejected": [
+   "t1: rectangular table (the table is round in 12-13)"
+  ],
   "status": "start frame waiting approval"
  }
 }
