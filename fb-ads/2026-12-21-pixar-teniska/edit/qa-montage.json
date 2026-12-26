@@ -1,0 +1,236 @@
+[
+ {
+  "dim": "sync",
+  "checked": "I compared the timing of every cut with the voice in two ways. First, Whisper word times (words.json and shot_starts.json). Second, the real start of each line, measured from the loudness of glas-desi-1.10x.mp3 in 10 ms steps, because Whisper puts some line starts 0.1–0.7 s late. Cross-correlating the final.mp4 audio with the voice gives 0 ms offset at 0–20 s and at 95–115 s. For each of the 29 shots I made a contact sheet from final.mp4 every 0.5 s, labelled with the word being spoken, and looked at all of them (qa_sync/sheets/shot_NN.jpg). For the key actions I looked at frames every 0.125 s (s03_fine, s16_fine, s23_fine, s26_fine, s29_fine .jpg). I also measured motion inside the important areas of the picture (the flamingo's head in shot 23, the owl in shot 16, the label pops in the graphics shots 14 and 19) and brightness (the lamp in shot 03, the fridge light in shot 21). To check the sound effects against the picture, I subtracted the voice from the mix and found the transients. Then I transcribed the final mix with faster-whisper medium (bg) into qa_sync/final_words.json and matched it to words.json: 332 of 340 words match exactly, with timing within ±0.16 s (mean -0.002 s). The only differences are Whisper spelling and word-splitting variants of the same audio (\"сакъчих/са качих\", \"пилатеса/пилата са\", \"загодежа/забудежа\", \"магнезиев/магнезия в\", \"пъпа ми/пъпами\", \"9.00/9\") and punctuation tokens. No word is cut, doubled or out of order, and the voice runs to \"не е работело.\" at 119.5 s. Cuts: 27 of the 28 cuts land between 0.075 s before and 0.09 s after the measured start of their line, which nobody will notice. The cut at 29.375 overlaps only the last 65 ms of \"пропиляни\", which is negligible. The cut at 81.083 falls in the pause 0.2 s before \"Затворих\", which is fine. Most shots match their line. 02 (entering the room); 06 (suitcase leaving); 08 (belly balloons on \"поддувах като балон\"); 12 (owl sits on \"седна\"); 17 (bottle dropped into the bin while she speaks); 18 (pouch drawn out on \"бъркна… извади\"); 22 (the couple arrives on \"ги срещнах\"); 24; 25 (eyes on Desi's belly, then her own belly on \"своя\" at 98.0, towel pulled at 98.9–99.4 on \"придърпа хавлията\"); 26 (she glances at the walrus, then is turned to Desi on \"Какво пиеш?\" at 102.6); 27 (points at the arm patch on \"посочих\" at 107.1); 28 (the wing points down and holds through \"на линка под видеото\" 114.1–115.2); 29 (wink at 115.9–117.3 with the sparkle; bottle into the bin at 117.0–117.2, matching the bottle sound at about 117.1–117.3). The labels in the graphics pop at the end of their words (\"<1%\" at 57.8, \"през кожата\" at 76.7), which is fine. In shot 16 the owl shakes her head about 1.5 s after \"поклати глава\", but the movement is too small to report. The real problems are listed below.",
+  "findings": [
+   {
+    "id": "sync-21-fridge-thud",
+    "severity": "blocker",
+    "time_s": 81.3,
+    "shot": "21",
+    "problem": "The fridge-door thud plays about 1.6 s before the door closes on screen. At 81.30 the viewer hears a loud slam, but the fridge is still wide open with the cat at it. The door then swings shut at 82.46–82.96 with no sound. This lands on the key line \"Затворих го\", and the slam is about as loud as the voice, so it will be noticed on a phone.",
+    "evidence": "In mix.py the effect starts at 81.14 - 1.18 + 0.15 = 80.11 s, and the thud inside fridge_close.mp3 is at 1.18 s (its loudness peak), so the thud plays at 81.29. With the voice subtracted, the mix shows the thud at 81.30, -9.9 dB (the voice peaks are about -10 dB). Fridge-light brightness in video_only.mp4 (left area, x 0-400, y 700-1500) stays at 100-104 from 81.08 to 82.42 (door open). It then falls 101→49.5 between 82.46 and 83.00, so the door closes at about 82.96. Frames on sheets/shot_21.jpg: 81.58 and 82.08 door wide open, 82.58 still lit, 83.08 closed. The voice says \"Затворих\" at 81.28 and \"след това,\" ends at 82.52, so a door closing at 82.9 still fits the sentence.",
+    "fix": "In mix.py, change the fridge line to add(S + '/sfx/fridge_close.mp3', 82.92 - 1.18, None, 5.7), i.e. start at 81.74 (or cut['21'] + 1.84 - 1.18). The thud then lands when the fridge light goes out (82.92-82.96). No change to the picture is needed."
+   },
+   {
+    "id": "sync-23-looks-early",
+    "severity": "minor",
+    "time_s": 90.9,
+    "shot": "23",
+    "problem": "In \"Тогава тя се надига. Поглежда Пламен. Поглежда мен.\" both head turns come about 0.45 s before their words. The flamingo looks at the walrus while the voice is still on \"се надига\". She then turns away to the cat during the word \"Пламен\", so on the name she is looking at the wrong character. This is the line that narrates exact actions.",
+    "evidence": "Motion in the flamingo-head area of video_only.mp4 (x 450-1080, y 450-1150, every frame): the prop-up plus the turn to the walrus peaks at 89.1–89.6, and the turn to Desi runs 90.6–91.4 with its peak at 91.00. Voice: \"надига\" 89.54–90.06, \"Поглежда Пламен\" 90.18–91.14, \"поглежда мен\" 91.26–91.94. In s23_fine.jpg the head faces the walrus already at 89.75–89.88, and the beak points left toward Desi at 90.88–91.12 while \"Пламен,\" is spoken. Plan: speed 0.857, length 3.5 s from a 3.0 s source.",
+    "fix": "Hold the first frame of shot 23 for 0.45 s before the clip starts. In montage.py, add PRE = {'23': 0.45}. In the frame loop use want = int(max(0.0, t - PRE.get(sid, 0.0)) * r * sfps + 1e-6), keep r at 0.857 for '23' (don't recalculate it from the shorter length), and let the last ~0.39 s of the source fall off (it is the still settle). Every action moves +0.45 s: prop-up at 89.55–90.05 on \"надига\", look at the walrus at about 90.25 on \"Поглежда Пламен\", snap to Desi peaking at about 91.45 on \"поглежда мен\". The first 0.3 s of the source is almost still anyway, and the Ken Burns zoom 1.00→1.05 keeps the hold alive."
+   },
+   {
+    "id": "sync-03-switch-punch",
+    "severity": "minor",
+    "time_s": 9.72,
+    "shot": "03",
+    "problem": "On \"светнах всички лампи\" the lamps come on at 9.72–10.0 (on \"лампи\"), but the punch-in and the light-switch click both fire at 8.84, two frames after the cut. The punch reads as a jolt right after the cut instead of hitting the light. The click comes 0.9 s before any light, and it is masked by the voice anyway. So the visible key action gets no accent.",
+    "evidence": "Brightness in the ceiling-lamp area (x 700-1080, y 0-500): flat at 71.5–71.9 from 8.79 to 9.67, then 72.2→78.2 at 9.71–9.83 (lamp comes on). The bedside lamps brighten up to 10.8 (s03_fine.jpg: 9.67 lamp off, 9.79 lamp lit). The whole-frame brightness rise at 8.875–9.04 is the punch zoom (FX['03'] punch at 8.84, 0.08). The switch transient in the voice-subtracted mix is at 8.85–8.90 and only -36 dB, while the voice there is -10.7 dB. switch.mp3 peaks at 0.02 s and is placed at 8.82.",
+    "fix": "In montage.py set FX['03'] = ('punch', 1.00, 1.02, 9.72, 0.08), so the punch hits when the ceiling lamp lights, inside \"лампи\" (9.62–10.12). In mix.py move the switch to add(S + '/sfx/switch.mp3', 9.70, None, 18.0) (click at 9.72). Raising its gain so it is heard over the voice is up to whoever owns the sound effects."
+   }
+  ],
+  "verdicts": [
+   {
+    "id": "sync-21-fridge-thud",
+    "real": true,
+    "severity": "blocker",
+    "reason": "Confirmed. The door thud plays about 1.65 s before the door closes on screen. Measured: in fridge_close.mp3 the thud peaks at 1.16-1.24 s (-18 dB), with a lower swing sound at 0.96-1.12 s. mix.py starts the file at 81.14 - 1.18 + 0.15 = 80.11, so the thud lands at 81.27-81.35. In final.mp4 the 20 ms window at 81.28 reads -9.8 dB while the voice alone reads -30.2 dB there (the voice is silent from 81.10 to 81.26). Voice peaks in this line are about -7.5 to -9 dB, so full-band the thud is as loud as the voice. About 84% of the thud's energy is below 150 Hz, so on a phone speaker it is softer: with a 300 Hz high-pass it is -22 dB against about -9 to -15 dB for the voice. It still stands out as a knock right at the start of \"Затворих\", and on earbuds it is a clear slam. Picture: fridge-area brightness (x 0-350, y 700-1500) stays at 109-112 from 81.08 to 82.42, then drops from 109.9 at 82.46 to 53.0 at 83.00 and stays flat. Frames in /tmp/claude-0/s/214608072725/scratchpad/edit/qa_sync_verify/s21_sheet.jpg and s21_fine.jpg show the door wide open from 81.08 to 82.33, swinging from 82.46 to 82.92, a thin sliver at 82.96 and fully shut at 83.00. So the slam is heard while the door is open, and the real close at about 82.96 has no sound. Fix (mix.py): add(S + '/sfx/fridge_close.mp3', 82.96 - 1.20, None, 5.7), which starts it at 81.76 (the reviewer's 81.74 is within a frame). The swing sound then plays at 82.72-82.88 while the door moves, and the thud peaks at about 82.96 as the light goes out. In the voice this falls in the quiet 'щ' part of \"защото\" (82.80-83.00, about -30 dB), so it won't fight a loud syllable. Optional: pass dur=2.5 with fout=0.3 so the quiet tail (about -46 dB) does not run past the cut to the beach at 84.29. No picture change is needed."
+   },
+   {
+    "id": "sync-23-looks-early",
+    "real": true,
+    "severity": "minor",
+    "reason": "Partly confirmed, but overstated. Voice timing checked on the envelope of glas-desi-1.10x.mp3: \"надига\" ends about 89.94, \"Поглежда\" starts 90.16, \"Пламен\" runs about 90.62-91.04, there is silence 91.06-91.24, and \"поглежда мен\" runs 91.26-91.90. Motion in the head area (frame difference over x 560-1000, y 520-1060): the prop-up runs 89.13-89.63 with its peak at 89.33, and the snap to Desi runs 90.6-91.4 with its peak at 91.00. In the tight crop (/tmp/claude-0/s/214608072725/scratchpad/edit/qa_sync_verify/s23_head.jpg) the head faces up-left toward the walrus from 89.67 to about 90.75. It swings down toward the camera's left (Desi) from 90.83 to 91.04 and is settled on Desi from 91.08. So she IS on the walrus during \"Поглежда Пла-\". The reviewer's \"on the name she is looking at the wrong character\" is wrong for most of the name. The real issue is smaller: the snap to Desi lands on the last syllable \"-мен\" of \"Пламен\", about 0.25 s (peak) to 0.6 s (onset) before \"поглежда мен\". It therefore reads as turning away on his name rather than on \"поглежда мен\". The prop-up also peaks on \"тя се\" rather than \"надига\". An attentive viewer may sense it, but it is polish, not a blocker. The reviewer's fix works and is safe. In montage.py add PRE = {'23': 0.45} and use want = int(max(0.0, t - PRE.get(sid, 0.0)) * r * sfps + 1e-6), keeping r = 0.857. Result: the prop-up peaks at about 89.78 on \"надига\", the walrus look starts at about 90.12 on \"Поглежда\", and the snap runs about 91.28-91.49 on \"поглежда мен\". The first ~0.15 s of the source is nearly still (frame difference 0-0.5), so the 0.45 s hold is invisible under the 1.00->1.05 Ken Burns. The dropped source tail (originally 91.80-92.25) is the settled pose, which the shifted settle still covers."
+   },
+   {
+    "id": "sync-03-switch-punch",
+    "real": false,
+    "severity": "none",
+    "reason": "Not a viewer-visible sync error; this is a different creative choice. The measurements are right: the ceiling lamp lights at 9.71-9.88 (ceiling-area brightness 72.9 -> 80.5) and the bedside lamps fade up from 10.0 onward. The punch is the whole-frame change at 8.875-9.04 (frame difference 3-6.7 against a 0.5 baseline). But frames in /tmp/claude-0/s/214608072725/scratchpad/edit/qa_sync_verify/s03_cut.jpg and s03_sheet.jpg show the cat's paw ON the wall switch from the cut at 8.79 until about 9.13, then pulled back by 9.29-9.63. The lamp only comes on after her paw is down, a delay inside the source clip. So the punch and click at 8.84 land on the visible press and on the spoken verb \"светнах\" (the voice actually starts at about 8.71, not Whisper's 8.84). That matches the owner's design of punch-ins on key words in shot 03. A push-in 2 frames after a cut reads as an ordinary impact zoom, not a glitch. Moving the click to 9.72 would put it where her paw is already at her side. Audio: the click shows only as -21 to -23 dB in a 30 ms dip of the voice (voice alone -29 to -34 dB at 8.83-8.85), between speech at -10 to -15 dB, so it is effectively masked. No wrong sound is heard, and moving it would not change that without a gain increase. Moving the punch to 9.72 is optional taste, not a fix."
+   }
+  ]
+ },
+ {
+  "dim": "visual",
+  "checked": "I measured every frame of video_only.mp4, which is the same picture as final.mp4 (stream copy, 2888 frames at 24 fps). For each frame I recorded the mean absolute difference from the previous frame at full resolution, the mean brightness and RGB, and the Laplacian sharpness of the centre. Results are in /tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual/metrics_vo.json. I ran the same frame-difference check on the source clips s08–s14, s19 and s22–s26 to separate freezes and repeated frames baked into the sources from ones the edit adds. I rebuilt montage.py's speed and frame-index logic to find exactly which output frames repeat in the slowed shots. I viewed contact sheets at /tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual/: all 28 cuts (2 frames before, 3 after: cuts_1–7.jpg), every punch-in (frames tp-4 to tp+10: punch_8.84/27.96/65.36/94.52/105.82.jpg), 5 positions across every shot (overview_1–4.jpg), the shot tails (tails_08_09.jpg, tails_10_11.jpg, shot09.jpg, shot11.jpg, shot03.jpg, shot01.jpg, graphics.jpg), and full-size frames for crop and sharpness (sharp_grid.jpg, s01_first_vs_src.jpg, ends_16_18_24.jpg, ends_13_05.jpg). What is clean: no flash, black or glitch frames at any cut; no brightness or colour jump between neighbouring shots of the same location; the punch-ins in 07, 16, 24 and 27 keep heads, beaks, the bottle and the arm patch inside the frame; the 720p shots (15–29) are not visibly softer than their neighbours. I did not report the owner-decided items: the shot 08 tail freeze, the shot 24 freeze, the shot 26 tusk and the shot 27 line.",
+  "findings": [
+   {
+    "id": "V1",
+    "severity": "blocker",
+    "time_s": 37.21,
+    "shot": "09",
+    "problem": "The owl freezes mid-air with its wings spread for 1.33 s (37.21–38.54), during 'Казва се Ингрид'. Until then she has been flapping, and nothing in the picture moves until the cut to shot 10. On a phone it looks like the video stalled. Source s09 frames 92–120 are identical copies of one frame (a 1.2 s frozen tail), and the 0.903 slow-down stretches that tail to 1.33 s.",
+    "evidence": "In metrics_vo.json the frame difference is 1.96–2.10 per frame up to f892, then halves at f893 (37.21 s) to 1.04. After that the only change is the Ken Burns zoom (FX['09'] lin 1.07→1.00, smoothstep), which fades to 0.02 at f924. In the source s09 the frame difference is 0.0 from frame 92 to frame 120. In shot09.jpg, frames f890, f893, f896, f900, f910 and f924 all show the same owl pose, wings spread above the suitcase.",
+    "fix": "Make the still read as a deliberate freeze-frame character intro. Change FX['09'] from ('lin', 1.07, 1.00) to ('punch', 1.00, 1.05, 37.20, 0.10), so the punch hits exactly when the motion stops, just before 'Казва се'. The owl sits at x≈0.40–0.80 and y≈0.30–0.42 of the frame, so a centre zoom up to about 1.15 keeps her in frame. Also make the base zoom of this shot linear instead of smoothstep (z = a + (b-a)*u) so the picture keeps creeping until the cut instead of settling dead-still."
+   },
+   {
+    "id": "V2",
+    "severity": "minor",
+    "time_s": 84.33,
+    "shot": "22 (also 07, 16, 23, 09)",
+    "problem": "In the slowed shots montage.py repeats source frames instead of interpolating, so motion visibly hitches several times a second (judder). It is worst in shot 22 (84.29–88.75), where the walrus and flamingo walk toward camera during a camera move and the whole image stops dead 2.5 times per second. Also visible in 07 (lateral dolly, 23.17–29.38) and 16 (owl turning the bottle, 62.63–67.58).",
+    "evidence": "I rebuilt montage.py's index logic (want=int(t*r*sfps)) and compared the frame difference at the repeated output frames with the other frames, using metrics_vo.json. Shot 22, r=0.897: 11 repeats, difference 0.45 vs 5.55 on the other frames (for example f2033=0.1, f2043=0.4, f2053=0.6 between values of 4–7). Shot 07, r=0.815: 28 repeats (4.5 per second), 0.12 vs 1.74. Shot 16, r=0.807: 23 repeats (4.6 per second), 0.67 vs 1.75. Shot 23, r=0.857: 12 repeats (3.4 per second). Shot 09, r=0.903: 13 repeats.",
+    "fix": "In montage.py, when r < 1, blend neighbouring source frames instead of repeating one. Keep the current and next decoded frames and write cv2.addWeighted(f_k, 1-a, f_k1, a, 0) with pos=t*r*sfps, k=int(pos), a=pos-k. Alternatively, pre-render each slowed clip with ffmpeg -vf \"setpts=PTS/r,minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc\" and feed that clip at speed 1.0."
+   },
+   {
+    "id": "V3",
+    "severity": "minor",
+    "time_s": 38.58,
+    "shot": "10",
+    "problem": "The crane-down in shot 10 stutters: source s10 repeats a frame every 4–5 frames (about 19 fps in effect), so the camera move jerks about 5 times per second from 38.54 to 41.0. The shot then holds still for 0.58 s (41.0–41.58) before the cut.",
+    "evidence": "Source s10 frame differences show 0.0 at frames 6, 11, 15, 19, 24, 28, 32, 37 and so on between values of 1.5–3.1, and 0.0 from frame 61 to frame 74. In the edit (metrics_vo.json, f926–f998) the repeated frames measure 0.3–0.9 against 2.2–3.7 for moving frames, then everything below 0.6 from f985 to the cut.",
+    "fix": "Pre-process the clip in montage.py: ffmpeg -i s10-video.mp4 -vf \"mpdecimate,setpts=N/(19.5*TB),minterpolate=fps=24:mi_mode=mci,tpad=stop_mode=clone:stop_duration=0.6\" s10_fix.mp4, and use s10_fix.mp4 for '10'. Check that the result is still at least 3.08 s long so the script does not slow it down."
+   },
+   {
+    "id": "V4",
+    "severity": "minor",
+    "time_s": 45.83,
+    "shot": "11",
+    "problem": "The cat and the owl in the background stop moving 1.17 s before the cut (45.83–47.00), during 'парчета салам'. The Ken Burns zoom eases out to zero at the same time, so the last half second is a dead still frame.",
+    "evidence": "Frame difference is 1.55–1.79 at f1095–f1099, then drops at f1100 (45.83 s) to 0.63 and fades to 0.02 at f1127 (metrics_vo.json). Source s11 frames 101–138 are identical. In shot11.jpg, f1099 and f1127 show the same pose.",
+    "fix": "For '11', use a constant-rate zoom instead of smoothstep (z = a + (b-a)*u, for example 1.00→1.06) so the frame keeps moving to the cut. Or add a small accent where the motion stops: FX['11'] = ('punch', 1.00, 1.03, 45.83, 0.06)."
+   },
+   {
+    "id": "V5",
+    "severity": "minor",
+    "time_s": 8.84,
+    "shot": "03",
+    "problem": "The 8 % punch-in fires 0.05 s after the hard cut from 02 to 03 and finishes within 4 frames, so the cut is immediately followed by a second jump that looks like a double cut. Nothing in the picture motivates it: the ceiling lamp only switches on about 0.95 s later.",
+    "evidence": "In punch_8.84.jpg the cut is at f211 (8.79) and the zoom jumps across f212–f216. The frame difference spikes to 6.1–6.7 at f214–f215, against about 0.9 nearby. In shot03.jpg and the lamp-region brightness, the ceiling lamp lights at f234–f235 (9.75–9.79 s), going from 76 to 85 and then rising to 109 by 10.88 s.",
+    "fix": "Change FX['03'] to ('punch', 1.00, 1.02, 9.77, 0.08) so the punch lands when the lamp visibly lights. Or drop the punch and use ('lin', 1.00, 1.06), since the cut already lands on 'светнах'. If the punch moves, the switch click in mix.py (now at 8.82) could move to about 9.75 to match."
+   },
+   {
+    "id": "V6",
+    "severity": "minor",
+    "time_s": 0,
+    "shot": "01",
+    "problem": "On the opening frame, which is the hook and the thumbnail, the 1.14 start zoom cuts off half of the narrator cat's left ear at the left edge and her feet at the bottom. Both come back into frame only as the zoom eases out during the first second.",
+    "evidence": "s01_first_vs_src.jpg compares edit frame 0 with source frame 0. At z=1.14 the visible area is 6.1–93.9 % of the source; the ear tip sits at about 7 % and the feet at about 95 %.",
+    "fix": "Change FX['01'] to ('ease_out', 1.08, 1.02). At 1.08 the visible area is 3.7–96.3 %, which keeps the ear and feet in while the shot still opens with a zoom-out."
+   }
+  ],
+  "verdicts": [
+   {
+    "id": "V1",
+    "real": true,
+    "severity": "blocker",
+    "reason": "Confirmed. Source s09 is dead still from frame 92 to the end; my diffs are 0.00–0.02 there, against 0.9–2.1 before. At speed 0.903 the freeze starts at edit frame f893 (37.21 s) and lasts to the cut at f925 (38.54 s), which is 1.33 s. The Ken Burns zoom ('lin' 1.07→1.00 with smoothstep) only changes by about 0.7 % in that window: edit diffs drop from 1.46 at f892 to 0.62 at f893 and fade to 0.01 at f924. In /tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual_verify/v1_s09.jpg, frames f893, f905, f915 and f924 all show the owl hanging mid-air with her wings spread over the suitcase, during 'Казва се Ингрид' (37.52–38.38). At f870 and f885 she is still flapping. A bird stopping dead in flight reads as a stalled video. Slowing the clip further cannot help: only 92 frames (3.83 s) move, and the slot is 5.58 s. The fix should follow the shot 24 approach the owner already accepted. A fast punch alone still leaves about 1.1 s of dead frame after the 0.18 s snap, so the push should run until the cut. Change FX['09'] to ('punch', 1.00, 1.03, 37.20, 0.10). In zoom_at, read the punch duration from f[5] when the tuple has one (default 0.18), and give '09' a value of 1.3, so the push-in carries from 37.20 to the cut. I simulated the 1.15 centre zoom on source frame 100 (/tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual_verify/v1_fix_sim.jpg): the owl stays in frame, her right wing tip reaches about 91 % of the width, and the cat's tail clips at the left edge. Do not go above 1.15. The reviewer's owl y-range of 0.30–0.42 is wrong (she is at about 0.42–0.62), but that does not change the fix."
+   },
+   {
+    "id": "V2",
+    "real": true,
+    "severity": "minor",
+    "reason": "Real, but only visible in shots 22 and 23. In 07, 10 and 16 I could not see it. I measured the motion with optical flow on edit frames scaled to 540 px wide, quoted in 1080-px pixels per frame. Shot 07's dolly moves 0.4–0.5 px/frame (median) and shot 16 about 0.1 (90th percentile 3–4 on the bottle). At that speed a repeated frame cannot be seen on a phone. Shot 22 (84.29–88.75) is a crane and push with the walrus and flamingo walking in, at 1.1 px/frame median and 3–4 px/frame on the characters. It drops to 0.0–0.1 on the 11 repeated frames (f2033, 2043, 2053, 2062, 2072, 2082, 2091, 2101, 2111, 2121), so there is a faint stutter about 2.5 times per second. In shot 23, the flamingo's head and hair flip moves up to 8 px/frame around 89.1–89.4 s and stalls for single frames in the middle of the move (f2138/f2145 by my flow). See /tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual_verify/v2_s22.jpg and v2_s23.jpg in the same folder. Severity is minor polish. The reviewer's fix of blending every output frame (addWeighted on every frame) would soften and ghost the fast flamingo hair and the walrus legs. Only blend where a frame would repeat: in montage.py, when int(t*r*sfps) equals the previous index, write 0.5*cur + 0.5*next instead of cur. Apply this only to '22' and '23', and check the blended frames on the walking legs and hair."
+   },
+   {
+    "id": "V3",
+    "real": false,
+    "severity": "none",
+    "reason": "The source s10 does repeat a frame every 4–5 frames and freezes from frame 61. But the crane in the edit moves only 0.2–0.5 px/frame (median) and up to 1.9 px/frame (90th percentile), by optical flow on f926–f985, so the missing steps are sub-pixel to 1–2 px and invisible on a phone. The end hold is 0.54 s (f986–f998, 41.08–41.62 s), not 0.58 s. In /tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual_verify/v3_s10.jpg it shows the cat at the stove and the owl in a natural pose at the end of a slow move, under 'готвя.' It does not read as a stall. The proposed ffmpeg fix also fails its own length check. After mpdecimate about 47 unique frames remain, so 47/19.5 = 2.41 s plus 0.6 s of tpad gives 3.01 s, which is less than the 3.08 s slot. montage.py would then slow the clip again and repeat frames, and tpad adds back the same freeze."
+   },
+   {
+    "id": "V4",
+    "real": false,
+    "severity": "none",
+    "reason": "The 1.17 s hold is real (source s11 frames 101–138 are still; in the edit it runs f1100–f1127, 45.83–47.00 s), but it does not look like a defect. In the full-size crop /tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual_verify/v4_crop.jpg, at f1099/f1100 the cat has just been caught: crumbs on her muzzle, bread with one bite missing in both paws, and a side-eye at the owl, who is standing. Nothing is mid-air or mid-gesture. A held 'caught' reaction under 'няколко парчета салам' reads as a deliberate comic beat, not a stalled video. It is not the same case as V1, where the owl freezes in flight."
+   },
+   {
+    "id": "V5",
+    "real": false,
+    "severity": "none",
+    "reason": "The timing is as described: cut at f211 (8.79 s), punch over f213–f216 (diffs 2.5, 5.7, 6.4, 4.8), lamp lights at f234–f235 (9.75–9.79 s), visible in /tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual_verify/v5_lamp.jpg. But the punch lands on 'светнах' (8.84), which is the owner-listed punch word for shot 03. It is synced with the switch click at 8.82 and with the cat's paw on the wall switch, which is on it from f211 to about f225 and off by f230 (v5_s03.jpg and v5_lamp.jpg). The picture content carries straight through the 4-frame scale change, so it reads as one punch-in cut, not a second cut. The reviewer's suggestion to move the click to about 9.75 is wrong, because by then the paw has left the switch."
+   },
+   {
+    "id": "V6",
+    "real": false,
+    "severity": "none",
+    "reason": "I checked frame 0 of final.mp4 at full size (/tmp/claude-0/s/214608072725/scratchpad/edit/qa_visual_verify/v6_f0_leftbottom.jpg). The cat's left ear touches the left edge with roughly 80 % of it visible. Her face, closed eyes, the pink patch on her upper arm and her front paws are all fully in frame, and the hind toes are visible at the bottom right (v6_final.jpg). By f12 (0.5 s) the zoom-out has revealed the whole ear. A slightly clipped ear tip for a fraction of a second during a reveal zoom is not something a viewer notices. Meta's 4:5 Feed crop also trims the top and bottom of 9:16 video, so the feet argument does not matter. No change needed."
+   }
+  ]
+ },
+ {
+  "dim": "audio",
+  "checked": "I did not change any project file. All work is in /tmp/claude-0/s/214608072725/scratchpad/edit/qa_audio.\n\n**Overall loudness.** I ran ffmpeg ebur128 (with peak=true), astats and volumedetect on the audio of final.mp4:\n- Integrated loudness is -14.2 LUFS.\n- True peak is -1.3 dBTP and the sample peak is -1.38 dBFS, so there is no clipping.\n- LRA is 3.2 LU. Audio and video both start at 0.\n\n**Rebuilding the mix to measure each sound.** stems2.py runs the exact filter graph from mix.py without loudnorm and uses amix weights to export each input as its own stem. Passing the full rebuilt mix through the same loudnorm gives audio that matches final.mp4 at lag 0, with a residual of -50 dB. So the stem measurements are faithful.\n\n**Voice against ambience and effects.**\n- I compared momentary and short-term loudness (ebur128 every 100 ms) for the voice-only stem, each effect stem and the final.\n- Loudnorm's gain stays between -0.7 and +0.3 dB. The only limiter dips are at the fridge (-2.8 dB) and the bottle (-0.6 dB).\n- Every ambience bed sits 17-21 dB under the voice. Per shot, the final's short-term loudness is at most 0.2 dB above the voice alone, except shot 21 (+0.9) and shot 29 (+0.8).\n- For masking I used 20 ms envelopes and an FFT energy comparison in 4 bands at every place an effect overlaps a word, checked against the Whisper word times.\n- Whisper's word starts can be off by about 0.1 s. For example, \"Затворих\" actually starts at 81.28, not 81.14.\n\n**Clicks and the end of the video.** A second-difference click detector found nothing beyond normal plosives. The fade-ins and fade-outs at bed starts and stops are clean, except at the very end (see the last finding).\n\n**Picture checks.** I tracked per-frame luma with cv2 and looked at these contact sheets:\n- frames/sheet_s03.jpg, sheet_s03_lamp.jpg and sheet_s03_paw.jpg (light switch)\n- frames/sheet_s06.jpg (suitcase)\n- frames/sheet_s21.jpg and sheet_s21_close.jpg (fridge)\n- frames/sheet_s29.jpg and sheet_s29_bin.jpg (wink and bottle)\n\nAll sheets are in /tmp/claude-0/s/214608072725/scratchpad/edit/qa_audio/frames.\n\n**Testing the fixes.** I tried the proposed fixes in my folder before suggesting them: premix_fix.wav, stems3/premix.wav and stems3/suitcase_fix_*.wav.\n\n**What passes:**\n- **Whooshes:** each one peaks right at its cut (13.18 / 54.10 / 74.40 / 84.28 against cuts at 13.21 / 54.13 / 74.42 / 84.29). Where they overlap the first word, they sit 8-14 dB under the voice in the 1-4 kHz speech band.\n- **Sparkle:** it starts at 116.04 and peaks at 116.18, which is when the wink starts (one eye closed by 116.17). It is audible but stays under the voice.\n- **Bottle timing:** the bottle goes into the bin between 117.04 and 117.12, and the sound peaks at 117.117, so the timing is right.",
+  "findings": [
+   {
+    "id": "fridge-slam-early-and-masks-word",
+    "severity": "blocker",
+    "time_s": 81.29,
+    "shot": "21",
+    "problem": "The fridge door thud plays 1.65 s before the door closes on screen. It is louder than the voice and covers the start of \"Затворих\", and it makes loudnorm's limiter pull the whole mix down by up to 2.8 dB during that word.",
+    "evidence": "**Sound:** the slam's sample peak is at 81.29 s (start 80.11 + 1.183 s into fridge_close.mp3). Its 20 ms RMS is -10 / -15 / -17 dBFS at 81.28-81.32, while the voice is -33 / -25 / -19 at the same moments. The voice really starts at 81.28: it is -91 dB from 81.12 to 81.26. Over 81.26-81.36 the slam is +10.6, +3.8 and +17.7 dB above the voice in the 100-300 Hz, 300 Hz-1 kHz and 1-4 kHz bands. Loudnorm's gain falls to -2.8 dB at 81.3 and is still -2.1 / -1.8 / -0.9 dB through 81.6.\n\n**Picture** (frames/sheet_s21.jpg and frames/sheet_s21_close.jpg): at 81.29 the door is wide open and the cold light is on her. Brightness on the left half drops from 78 to 55.9 between 82.46 and 83.00. Frame 82.958 still shows a thin sliver of light, and at 83.000 the door is shut.",
+    "fix": "In mix.py, change the fridge line to: add(S + '/sfx/fridge_close.mp3', 81.76, None, 0.0). The slam then peaks at 82.94, inside the silence between \"защото\" and \"просто\" (voice -54 to -66 dB at 82.90-83.00). I tested this: the slam peak is -16 dBFS (20 ms RMS), its tail is -31 to -33 dB against \"просто\" at -16, the limiter dip is gone (loudnorm gain stays at -0.1 to 0.0 dB over 80.5-84), and integrated loudness stays -14.2 LUFS."
+   },
+   {
+    "id": "light-switch-before-lamps",
+    "severity": "minor",
+    "time_s": 8.82,
+    "shot": "03",
+    "problem": "The switch click comes on the word \"светнах\" at the cut, but the lamps only light up on screen 0.93 s later, with no sound.",
+    "evidence": "The click starts at 8.82 and peaks at 8.82-8.84. In frames/sheet_s03_paw.jpg the paw rests on the switch from 8.79 to about 9.38, comes off around 9.42 and is lowered by 9.75. In frames/sheet_s03_lamp.jpg the ceiling lamp turns on between 9.71 and 9.79: the brightest pixels in the lamp area jump 91 → 174 → 205. The room's average luma then rises from 86 to 113 between 9.75 and 11.7.",
+    "fix": "Move the click to just before the lamps light: add(S + '/sfx/switch.mp3', 9.70, None, 18.0). It then falls inside \"лампи\" at about 11 dB under the vowel, which is audible but does not mask the word. Alternatively, put it at 9.38, the last moment the paw touches the switch. That is a compromise, still 0.37 s before the light."
+   },
+   {
+    "id": "bottle-masks-vsichko",
+    "severity": "minor",
+    "time_s": 117.1,
+    "shot": "29",
+    "problem": "The bottle-in-the-bin clunk is in sync with the picture, but it lands on the start of \"всичко\" in the call-to-action line and is louder than the voice there. It also triggers a small limiter dip.",
+    "evidence": "**Picture** (frames/sheet_s29_bin.jpg): the bottle reaches the bin rim at 117.04 and is inside by 117.12. The clunk's sample peak is at 117.117, so the timing is correct.\n\n**Sound:** \"всичко\" runs 117.04-117.52. At 117.10-117.12 the clunk is -15 / -16 dBFS (20 ms RMS) while the voice is -20 / -18. Over 117.08-117.16 the clunk is +49 / +41 / +31.5 dB above the voice in the three bands below 4 kHz, and about equal (-1.1 dB) in the 4-10 kHz band where the \"вс\" sound is. Loudnorm's gain falls to -0.6 dB at 117.2-117.5.",
+    "fix": "Lower the bottle by about 4.5 dB in mix.py: add(S + '/sfx/bottle_bin.mp3', cut['29'] + 1.70 - 0.45, None, -1.0). I tested this: the limiter dip is gone (loudnorm gain 0.0 to +0.1 dB over 116.5-118), and the clunk is still clearly audible at about the voice's level instead of above it. The timing stays the same."
+   },
+   {
+    "id": "suitcase-inaudible",
+    "severity": "minor",
+    "time_s": 20.13,
+    "shot": "06",
+    "problem": "The suitcase rolling sound is placed correctly, but it is too quiet to hear on a phone. The first 1.3 s of the file is almost silent, and the rest is mostly low rumble about 19 dB under the voice.",
+    "evidence": "In shot 06 the walrus rolls the suitcase from 20.1 to 23.2 (frames/sheet_s06.jpg). The suitcase stem's momentary loudness is -50.5 to -32.0 LUFS against the voice's -10.6 to -17. The median difference is -19.3 dB, and 20.2-21.4 sits 35-49 dB under. In 21.6-23.1 it is 25-38 dB under the voice above 300 Hz, the range phone speakers actually play. The suitcase.mp3 file itself is about -56 dB for 0-1.25 s and gets loudest at 6-9 s (-33 to -36 dB).",
+    "fix": "Start the sound from the loud part of the file. Pre-cut it with `ffmpeg -ss 6.0 -t 3.6 -i sfx/suitcase.mp3 sfx/suitcase_roll.wav`, then use add(S + '/sfx/suitcase_roll.wav', cut['06'], end['06'] - cut['06'] + 0.3, 4.0, 0.2, 0.6). I tested this: it sits at a median of 12.4 dB under the voice and comes within 4.7 dB only during a pause, so it is audible without masking anything."
+   },
+   {
+    "id": "end-ambience-truncated",
+    "severity": "minor",
+    "time_s": 119.71,
+    "shot": "29",
+    "problem": "The beach ambience stops abruptly at 119.71, with a faint tick, and is followed by 0.62 s of complete silence over the last picture. The planned 0.25 s fade at 120.08-120.33 never plays, because amix ends when the voice ends.",
+    "evidence": "In final.mp4 the last non-silent sample is at 119.715. The beach bed is at -38 to -41 dBFS (20 ms RMS) right up to that point, and its last sample (-0.0098) is followed directly by zero. From 119.74 to 120.33 the audio is digital silence. mix.py uses `amix=...:duration=first`, and the first input is the voice, which decodes to 119.711 s.",
+    "fix": "In mix.py's filter graph, change `duration=first` to `duration=longest`. The apad and atrim that follow already hold the length at TOTAL. I tested this (stems3/premix.wav): the audio is identical up to 119.6, and the bed then continues to its fade, from -40 dB at 120.0 to -63.5 dB at 120.30."
+   }
+  ],
+  "verdicts": [
+   {
+    "id": "fridge-slam-early-and-masks-word",
+    "real": true,
+    "severity": "blocker",
+    "reason": "The sync problem is confirmed. The 'masks the word' part is overstated. PICTURE (qa_audio_verify/sheet_s21.jpg, and per-frame brightness of the fridge-light area in fr21full/): at 81.29 the door is wide open and the cat is reaching inside. The door swings shut over 82.46-83.00 (left-band luma 101 -> 77 at 82.75 -> 58.5 at 82.917 -> 53.2 at 83.000, then flat). SOUND (my own stems from mixes/stem_fridge.wav and stem_voice.wav, rendered with a copy of mix.py): fridge_close.mp3 peaks at 1.183 s in the file, so in the mix it peaks at 81.293 (start 80.110). Its 20 ms RMS is -7.4 / -11.7 / -13.8 dBFS at 81.28-81.32, against the voice onset at -30 / -22 / -16. That is as loud as the voice's loudest syllables, and it plays 1.65 s before the door closes on screen, while the actual close is silent. Its pre-roll rumble (-28 to -32 dBFS) also fills 81.06-81.26, right after the cut. Loudnorm pulls the mix down by about 2.3 dB over 81.2-81.3. The slam covers only the first ~40 ms of 'Затворих' (the З). Whisper still reads 'Затворих' at p=0.99 in final.mp4, so the word is intelligible. The real defect is a loud door slam on an open door, in a shot whose only action is closing that door. FIX VERIFIED (mixes/fix_all.wav): in mix.py, change the fridge line to add(S + '/sfx/fridge_close.mp3', 81.76, None, 0.0). The peak lands at 82.943, one frame before the door is fully shut at 83.000 and inside the voice gap (voice -51 to -63 dBFS at 82.92-82.98). The slam is -12.6 dBFS (20 ms RMS) and its tail is -28/-30 under 'просто' at -13. The soft pre-roll now falls during the visible door swing at 82.70-82.92. Loudnorm stays within -0.1 to -0.5 dB, integrated loudness stays -14.2 LUFS, and Whisper reads the line unchanged."
+   },
+   {
+    "id": "light-switch-before-lamps",
+    "real": true,
+    "severity": "minor",
+    "reason": "Confirmed. switch.mp3 peaks 5 ms into the file, so the click is at 8.825. It is audible: -20 dBFS against the voice at -20 / -29 in the dip before 'светнах'. Frames (qa_audio_verify/sheet_s03.jpg, 24 fps): the paw already rests on the switch at the cut (8.79), stays until about 9.375 and is off by 9.42. The ceiling lamp lights in the frame at 9.750: in fr03full/, the lamp-area 99.5th-percentile luma goes 90 (9.708) -> 165 (9.750) -> 195 (9.792) -> 220 (9.917). So the click comes about 0.93 s before the most visible event in the shot. This is noticeable as a lag but not jarring, hence minor. FIX: add(S + '/sfx/switch.mp3', 9.74, None, 18.0). I prefer 9.74 over the reviewer's 9.70 because the lamp turns on in the 9.750 frame, and at 9.74 the click's tail falls into the 'п' closure of 'лампи' (voice -19.6 / -35.5 at 9.76-9.78), so the click is audible without covering the vowel. Tested in mixes/fix_all.wav: Whisper still reads 'светнах всички лампи' (p 0.78 / 0.99 / 0.98, the same as now). The reviewer's 9.70 also works, one frame earlier."
+   },
+   {
+    "id": "bottle-masks-vsichko",
+    "real": false,
+    "severity": "none",
+    "reason": "The timing is correct, as the reviewer also says. In the crop sheet qa_audio_verify/sheet_s29.jpg the bottle reaches the rim at about 117.04 and is inside by about 117.12, and the clunk peaks at 117.117. The clunk is louder than the voice only for about 40 ms: -12.0 / -13.4 dBFS against -16.8 / -15.4 at 117.10-117.12, over the 'вс' onset. By 117.14 it has dropped to -28 / -22, and during the vowel at 117.18-117.22 it is 20-24 dB under the voice (-31 / -33 vs -11 / -9). Whisper reads 'всичко' at p=0.99 in the current final.mp4, the same as with the proposed -4.5 dB. Phone speakers also cut most of the clunk's low end, which reduces it further. The loudnorm change (about -0.6 dB) is inaudible. No viewer-facing problem, so no change is needed."
+   },
+   {
+    "id": "suitcase-inaudible",
+    "real": false,
+    "severity": "none",
+    "reason": "The measurement is accurate, but it does not describe a defect a viewer would notice. In my stem render (mixes/stem_suitcase.wav), the suitcase sits at -46 to -50 dBFS over 20.2-21.2, under a voice at -11 to -17, and at -34 to -38 over 21.4-23.1. The file itself is about -55 dB for its first 0.5 s and loudest around 6-9 s. The effect is therefore essentially unheard, and the shot plays as if no effect had been added. That is fine in a voiceover ad where sound effects were optional ('може да сложиш'), and nothing sounds wrong or out of sync. The only part that is clearly audible is a -36 dBFS low rumble in the 22.9-23.0 pause, which is harmless. If the owner wants the roll heard, the reviewer's pre-cut (atrim from 6.0 s, +4 dB) is safe. I rendered it in mixes/stem_suit_fix.wav: -26 to -33 dBFS, 10-20 dB under the voice, with no masking. This is optional polish, not a fix."
+   },
+   {
+    "id": "end-ambience-truncated",
+    "real": true,
+    "severity": "minor",
+    "reason": "Confirmed. In final.mp4 the beach bed runs at -35 to -37 dBFS (40 ms RMS) after 'работело' ends (about 119.5). It is cut hard at about 119.76 in the mp4 timeline (119.71 in the mix timeline; the AAC offset accounts for the difference), followed by digital silence (-180 dB) to 120.32 while shot 29 is still on screen. In my beds-only stem the bed also drops from -36.5 to -180 between 119.68 and 119.72. The cause is amix=...:duration=first in mix.py: the first input is the voice, which decodes to 119.711 s, so the planned 0.25 s fade never plays. This is minor because the bed is quiet and it happens in the last 0.6 s, but the sudden drop to dead silence before the loop is audible in a quiet room. FIX VERIFIED (mixes/fix_all.wav): change duration=first to duration=longest. apad/atrim still hold the length at 120.333. The bed continues at -36 to -38 dBFS to 120.08 and fades to -53 dBFS by 120.28. Everything before 119.68 is identical, and integrated loudness and true peak are unchanged (-14.2 LUFS, -1.5 dBTP)."
+   }
+  ]
+ }
+]
