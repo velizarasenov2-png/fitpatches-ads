@@ -86,7 +86,7 @@ out('templates/product.json',[('main',main),('pains',pains),('cause',cause()),('
 L='shopify://products/zrenika'
 hero=sec('zr-hero',{'image':I('zrenika-ezero.jpg'),'heading':'Грижа за очите. <em>Всеки ден.</em>','text':'Лутеин, зеаксантин, черна боровинка, цинк и витамини C и E в една капсула. Цинкът допринася за поддържането на нормално зрение.','button':'Виж пакетите','product':'zrenika'})
 out('templates/index.json',[('hero',hero),('pains',pains),('cause',cause(L)),('formula',formula),('timeline',time),('faq',faq),('guarantee',guar(L))])
-out('templates/page.thank-you.json',[('main',sec('zr-thanks',{'heading':'Благодарим ти <em>за поръчката!</em>','text':'Приехме я и вече я приготвяме. Твоята Zrenika пристига за 1–3 работни дни.','button':'Към началото'},[
+out('templates/page.zrenika-blagodarim.json',[('main',sec('zr-thanks',{'heading':'Благодарим ти <em>за поръчката!</em>','text':'Приехме я и вече я приготвяме. Твоята Zrenika пристига за 1–3 работни дни.','button':'Към началото'},[
  ('step',{'icon':'bag','title':'Изпращаме до 24 часа','text':'В работни дни, с Еконт или Спиди.'}),
  ('step',{'icon':'clock','title':'Дръж телефона си наблизо','text':'Куриерът може да ти звънне преди доставката.'}),
  ('step',{'icon':'pill','title':'Когато пристигне','text':'Започни с 1 капсула на ден, с вода.'})]))])

@@ -128,5 +128,5 @@
   paint({packs:0,price:0,old:0,gifts:0,total:0});
   if(Number(root.dataset.count)){ refresh(); }
   window.zrCart={open:open,close:close,has:function(id){ return !!BY[id]; },add:function(id){ open(); set(BY[id].packs); }};
-  if(location.hash==='#kolichka'){ open(); }
+  if(/[?&#]kolichka/.test(location.href)){ open(); }
 })();
