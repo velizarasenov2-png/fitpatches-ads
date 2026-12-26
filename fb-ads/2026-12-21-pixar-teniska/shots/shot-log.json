@@ -214,7 +214,7 @@
    "t2: rectangular table, the owl grows a hand",
    "t4: the owl stands on the chair"
   ],
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s12-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/k/d5fe13c81cf9f485cfde87b0fd8b67b4_1_1798308501_9770.mp4",
   "video_model": "kie.ai kling-2.6/image-to-video, 5 s, no sound (63 credits)",
@@ -225,6 +225,17 @@
   "start_file": "shots/s13-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/3f31ca25/9a4339c54c36dcbfeca24c50d483b4ad.png",
   "start_model": "kie.ai nano-banana-3, 2K (6 credits) - cheap-model test",
+  "status": "video waiting approval",
+  "video_file": "shots/s13-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/ad6a970675580aaf3e8cbae573d1cf6e_0_1798309002.mp4",
+  "video_model": "kie.ai google/gemini-omni-flash-1-2, first frame, 5 s, 1080p (50 credits); audio removed",
+  "video_prompt": "Very slow push-in at the seated cat's eye level, ending on her whole head with both ears in frame. First the cat slides one paw onto her round belly and rests it there; her eyes glisten, ears sink sideways, whiskers droop; holds still for the last second. She is silent. Her mouth stays closed the whole time. Round cat paws with no fingers. Nothing else moves. No speech, no dialogue, silent.",
+  "video_note": "compared with Kling 2.6 on the same frame (tests/s13-test-kling26.mp4): Kling made her look content with closed eyes; Omni Flash gives the push-in, sinking ears and tears"
+ },
+ "15": {
+  "start_file": "shots/s15-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/058ff928/e9472b491c4aaaf24ba271a7317f46e7.png",
+  "start_model": "nano-banana-3 2K",
   "status": "start frame waiting approval"
  }
 }
