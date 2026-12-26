@@ -180,7 +180,7 @@
    "t2: the cat is small and far away, less food in view"
   ],
   "start_note": "the lamp over the table is on (bible: off) - minor",
-  "status": "video waiting approval (cut version)",
+  "status": "approved (start frame and cut video)",
   "video_file": "shots/s10-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/k/8f6531dab669074d81a8f3cbe6f87a3d_1_1798223975_4061.mp4",
   "video_prompt": "Slow crane down from above the counters to the cat's eye level. The cat stirs the pot, then her ears swivel to the owl in the doorway; she freezes with the spoon raised, a sheepish closed-mouth smile, ears flattening; the owl stands still. Final second held. Everyone is silent.",
@@ -195,6 +195,24 @@
   "start_url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798223906968-vewzgf7o7c.png",
   "start_rejected": [
    "t2: no bite missing, cheeks not full; t1 matches the moment better"
+  ],
+  "status": "video waiting approval (cut version)",
+  "video_file": "shots/s11-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/k/8adf961fe75b4e4471a8f1c72275ea53_1_1798303872_9071.mp4",
+  "video_prompt": "Static camera inside the fridge. The cat leans toward the bread; the owl in the doorway tilts her head, glasses glinting; the cat freezes, ears swiveling back, eyes darting right; a salami slice slides off and drops; holds still for the last second. Nobody speaks, mouths and beaks stay closed.",
+  "video_negative": "mouth opening, chewing with open mouth, talking, owl walking in, owl arms, hands, fingers, thumb, camera moving, talking, lip movement, open mouth, open beak, laughing, text, subtitles, letters, extra limbs, human hands, fingers, morphing, distorted face, sliding feet, characters leaving the frame, camera shake, flicker",
+  "video_note": "t1 cut to 0-4.2 s (salami slides off, the owl steps up behind her, she freezes, eyes darting) plus a 1.6 s hold; after 4.2 s her mouth opens a little",
+  "video_rejected": [
+   "t2: the cat throws the bread at the camera, mouth open"
+  ]
+ },
+ "12": {
+  "start_file": "shots/s12-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/feaaa059/07ea79358a55fd8e0d1b77d1cff46946.png",
+  "start_rejected": [
+   "t1: different kitchen (square window, modern stove) and a second lamp",
+   "t2: rectangular table, the owl grows a hand",
+   "t4: the owl stands on the chair"
   ],
   "status": "start frame waiting approval"
  }
