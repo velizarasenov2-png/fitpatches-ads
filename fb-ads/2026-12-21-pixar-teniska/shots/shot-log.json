@@ -259,7 +259,7 @@
   "start_file": "shots/s17-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/5692621f/81d71185c558a9495787fddbd2956f4f.png",
   "start_model": "nano-banana-3 2K",
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s17-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/v/e0359a45f9c883f8724ef9be651dfb09_0_1798309490.mp4",
   "video_model": "gemini-omni-flash-1-2, first frame, 3 s, 720p (27 credits); audio removed",
@@ -272,6 +272,16 @@
   "start_rejected": [
    "t1: rectangular table (the table is round in 12-13)"
   ],
+  "status": "video waiting approval",
+  "video_file": "shots/s18-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/2f98df847bff4b52016ae81a7b33cbb9_0_1798312581.mp4",
+  "video_model": "gemini-omni-flash-1-2, first frame, 4 s, 720p (36 credits); audio removed",
+  "video_prompt": "Slow push-in at the seated eye level. The owl draws the white pouch out of her handbag and holds it at chest height, facing the camera; the cat's ears lift, eyes widen; the pouch stays perfectly still; holds still for the last second. Nobody speaks, mouths and beaks stay closed. The pouch stays plain white with a pink circle and no letters. Beaks and mouths stay closed. Wings are the owl's only arms, no hands. No speech, silent."
+ },
+ "20": {
+  "start_file": "shots/s20-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/105c74ab/0ab9493719dd3010f79c15a2e38e7604.png",
+  "start_model": "nano-banana-3 edit of the approved shot 11 frame (same framing)",
   "status": "start frame waiting approval"
  }
 }
