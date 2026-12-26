@@ -56,7 +56,7 @@
                       <span class="zr-opt__img">{%- if b.settings.image -%}<img src="{{ b.settings.image | image_url: width: 160 }}" width="76" height="76" alt="">{%- endif -%}</span>
                       <span><b>{{ v.title }}</b>
                         <small>{{ b.settings.note }}</small>
-                        {%- if b.settings.packs > 1 -%}<small>{%- assign per = v.price | divided_by: b.settings.packs -%}{%- render 'zr-price', amount: per -%} за опаковка</small>{%- endif -%}
+                        {%- if b.settings.packs > 1 -%}<small>{%- assign per = v.price | divided_by: b.settings.packs -%}{%- render 'zr-price', amount: per -%}&nbsp;за опаковка</small>{%- endif -%}
                       </span>
                       <span class="zr-opt__pr"><b>{%- render 'zr-price', amount: v.price -%}</b>{%- if v.compare_at_price > v.price -%}<s>{%- render 'zr-price', amount: v.compare_at_price -%}</s>{%- endif -%}</span>
                     </span>
