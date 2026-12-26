@@ -1,0 +1,187 @@
+{
+ "made": [
+  {
+   "id": "23",
+   "start_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s23-start-t1e2.png",
+   "start_url": "https://tempfile.aiquickdraw.com/aaf47658/70e823c90258372f0c76d7f0a400c13b.png",
+   "video_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s23-omni-f2.mp4",
+   "video_url": "https://tempfile.aiquickdraw.com/v/3c9b80d5231f1552e78b50e5f3e909e0_0_1798315891.mp4",
+   "model": "google/gemini-omni-flash-1-2 (720p, 3 s, start frame = 2 Nano Banana 3 edits of the owner-approved s23-start-t1)",
+   "remaining_issues": [
+    "Minor: the walrus's pupils drift slightly from looking right of center to centered at about 0.8-1.5 s. His eyes stay wide open with no blink in any of the 72 frames, and his head and body do not move.",
+    "Minor: while the flamingo looks back up at the walrus (about 0.75-1.5 s), her eyes are half-lidded rather than wide. After that she snaps left wide-eyed and holds.",
+    "Minor: after the two edits, the walrus's belly skin in the start frame has a slightly crisper, crinkled texture. It is barely visible at 720p.",
+    "The file still has the model's audio track, which must be stripped in assembly as usual. Length is 3.03 s, so cut at 3.0 s."
+   ],
+   "notes": "Start frame, 2 edits on the approved s23-start-t1. These are the most allowed.\n- Edit 1 (s23-start-t1e1.png): opened the walrus's eyes into a wide, frozen stare to the left and removed the pink spot on his forehead under the sunglasses. The flippers became paddles, but each still had a small thumb-like nub.\n- Edit 2 (s23-start-t1e2.png): removed both nubs. The walrus sheet was passed as the flipper reference.\n- Checked at full size and in zoomed crops: both flippers are now single smooth paddles with no digits, nubs or thumb. Two tusks, mustache, gold chain, sunglasses on his head and striped trunks are all unchanged. The flamingo, the beach and the framing are identical to the approved frame. No text.\n\nVideo take f1 (s23-omni-f1.mp4) was rejected. It had good flamingo action, but stepping through every frame showed the walrus's eyes going blank white in frames 33-36 (about 1.4 s, a blink). His face also shifted slightly after that.\n\nVideo take f2 (s23-omni-f2.mp4) is delivered. I checked all 72 frames of the walrus's eye area:\n- The eyes stay wide open in every frame, with no blink or narrowing, and his head, flippers and body stay still.\n- Zoomed crops at 0, 0.75, 1.5, 2.25 and 3.0 s show smooth paddle flippers with no digits throughout, two tusks and no pink forehead spot.\n- The flamingo props herself up on her wing tips, turns her head up and back toward the walrus behind her, then whips left toward the cat with her crest flying and holds wide-eyed, staring left, to the end.\n- The towel stays on her lap, her wings are her only arms, and her beak stays closed; the walrus's mouth stays closed too.\n- Nothing appears or vanishes, the camera is static, and there is no text.\n- The walrus's face sits about 28-30% down the frame and the flamingo's about 40-45%.\n\nExtra frames (0.3/25/50/75%/end) and contact sheets are in /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/qa/s23f/.\n\nNote for the owner: the start frame now differs from the approved one only in the walrus's wide eyes, paddle flippers and clean forehead.",
+   "credits_estimate": 66,
+   "cut_at_seconds": 3
+  },
+  {
+   "id": "s24",
+   "start_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24-start-t1e2.png",
+   "start_url": "https://tempfile.aiquickdraw.com/3cc68bbc/4122d11bafb1f41003856ace6235234e.png",
+   "video_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24-omni-f1.mp4",
+   "video_url": "https://tempfile.aiquickdraw.com/v/30492cd9e2963482fc6f65ebdbc84cf3_0_1798315843.mp4",
+   "model": "google/gemini-omni-flash-1-2 (start frame: nano-banana-3 edit)",
+   "remaining_issues": [
+    "VIDEO REJECTED, budget used up (Omni f1 + Kling t5). Best take is Omni f1, and it still fails checklist item 3 and the action brief.",
+    "Omni f1 (/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24-omni-f1.mp4, 4.03 s, 720x1280, has an audio stream that must be stripped): from about 1.5 s the walrus lifts both flippers off his belly and folds them across it like crossed arms. They end as fist-like hands with 3-4 knuckle lobes, visible to the end (frames t3.02 and t3.93).",
+    "Omni f1: the walrus's eyes close from about 1.75 s to 2.25 s and stay heavy-lidded under the glasses afterwards, so the frozen wide-eyed stare is lost. He barely sinks lower; his head drops only a few pixels. The sunglasses do land on his nose at about 2.25 s (that part works). The flamingo stays on-model with a mild smug tilt.",
+    "Kling 2.6 t5 (/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24-k26-t5.mp4, 5 s, 1080x1920): the flippers stay paddle-like for about 2 s. Then the walrus slides almost entirely down and out of frame: by 4 s only his head is visible at the bottom edge, flat on the sunbed. The camera reframes (more bay revealed, the flamingo shifts left), and the sunglasses never land on his nose (they end on the side of his head). The flamingo's eyes close fully in several frames. Unusable even trimmed to 4 s.",
+    "START FRAME (/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24-start-t1e2.png, 2nd and last allowed edit): much better than t1e1. The four thick fingers are gone and both flippers are broad smooth paddles flat on his belly. At full zoom, though, the lower flipper's tip still has 3 fused rounded lobes with shallow grooves between them, and the upper one has one groove splitting its tip in two. A strict zoomed check could still call these fused digits. Everything else is unchanged and on-model: two tusks, mustache, gold chain, striped trunks, sunglasses on his head, wide eyes, flamingo as before.",
+    "The alternative frame try /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24-start-t1e2b.png (https://tempfile.aiquickdraw.com/9c8dc8d5/b91f6179306412e0d1c0ce49c6a9ecf3.png) has the same issue, with slightly more finger-like lobes, so e2 was chosen."
+   ],
+   "notes": "Shot 24 does not pass yet. I stopped because the budget is used up: 2 frame edits and 2 video tries. Per CLAUDE.md, after a failed second attempt the owner should be asked before spending more.\n\nWhat was done:\n1) Second (last allowed) edit of s24-start-t1e1.png with nano-banana-3, using the walrus sheet as the flipper reference. Prompt and result: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24_start_e2.json. A re-try from e1 with stronger wording is in s24_start_e2b.json and kept the same lobed tip. The flipper comparison of e1, e2 and e2b is at /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/qa/s24_flipper_compare.jpg.\n2) Omni 4 s video, tag f1, from e2: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24_omni_f1.json. Even with the prompt saying the flippers stay flat and still, Omni animated them into crossed fists.\n3) Kling 2.6, take 5, per the fix plan: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s24_video26.json. It overshot the slide and reframed the shot.\n\nQA files: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/qa/s24f1/ and /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/qa/s24k5/. Each holds full-size frames at 0.3 s, 25%, 50%, 75% and the end, a strip.jpg, a walrus_zoom.jpg, and walrus_4fps.jpg (a 4 fps contact sheet of the walrus area).\n\nCredits: 2 images at 6 each (12) + Omni 4 s at 9/s (36) + Kling (63) = about 111.\n\nSuggested next step if the owner approves more credits: make a NEW start frame instead of a third edit, with the walrus's flippers hidden from the start. For example, put them down at his sides out of view behind his belly and the sunbed edge, or frame his belly below the bottom of the shot, showing only his head, shoulders, chain and the top of the belly. Then Omni has no flipper to turn into a hand. For the slide, Omni needs a concrete amount (e.g. \"his head sinks by about half its height\"). Kling should not be used for this action because it overshoots.",
+   "credits_estimate": 111
+  },
+  {
+   "id": "25",
+   "start_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s25-start-f1.png",
+   "start_url": "https://tempfile.aiquickdraw.com/627a2d4d/1102918c0d230ad46510201e962eb5c0.png",
+   "video_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s25-k26-t5.mp4",
+   "video_url": "https://tempfile.aiquickdraw.com/k/edc449039ad7b6840cb9734634902193_1_1798315922_9706.mp4",
+   "model": "start: nano-banana-3 (2K, new frame, not an edit); video: kling-2.6/image-to-video take 5 (5 s, 1080x1920, no audio). Omni take f1 also made: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s25-omni-f1.mp4 (rejected)",
+   "remaining_issues": [
+    "VIDEO (Kling t5) about 1.5-2.1 s: the flamingo lifts the towel and holds it spread in front of her chest like a banner for about half a second before she hugs it. This is the same problem the reviewer flagged, only shorter.",
+    "VIDEO (Kling t5) about 1.0-2.1 s: her black wing-tip feathers wrap around the towel edge like dark clawed fingers, with 3-4 separate finger-like tips per wing. This is borderline for checklist item 3 (no fingers).",
+    "VIDEO (Kling t5) 2.5-5 s: the towel is no longer a flat towel. She hugs it against her belly as a round white bundle that looks like a pillow or egg, with one corner hanging below. Her belly is covered, but the towel has changed shape.",
+    "VIDEO (Kling t5): her crest never flops over one eye. It stays hanging down her back the whole time, so the punchline beat is still missing.",
+    "VIDEO (Kling t5): her eyes drop toward her own body at about 0.8-1.6 s, but they never clearly drop to the cat's belly first. From 2.5 s she turns her head and looks off screen right, away from the cat. This reads as embarrassment but is not in the brief.",
+    "VIDEO (Kling t5): the cat fully closes her eyes from about 1 s on. Otherwise she stays perfectly still and on-model: slim, red swimsuit in place, one patch on her upper arm, gold hoops, mouth closed.",
+    "START FRAME: the cat's face centre is about 44-45% down, at the edge of the checklist's 25-45% range and below the 35-40% the plan asked for. The flamingo's head is about 27% down and both bellies and the patch are 50-58% down. The bottom 35% holds only the cat's legs, the sunbed, the straw bag and sand, and sky plus umbrella now take only about the top quarter. I kept this frame and did not spend a second frame try on it."
+   ],
+   "notes": "The video budget is used up: 2 video tries, both rejected by the checklist. Owner rule: when the second attempt fails, stop and ask the owner instead of running more. So no third take was made. The owner should decide: accept Kling t5 as is, trim it, or try a different approach (for example a shorter beat, or dropping the crest flop).\n\nSTART FRAME (s25-start-f1.png): a new frame, not an edit, made in one try. References were A.image_input('25') (cat sheet, flamingo sheet, beach location sheet) plus the approved shot 27 frame as the cat and beach reference. Shots 22 and 25 were not attached. The prompt rewrote the shot and safe-zone blocks for a close 35mm two-shot, camera beside the cat's sunbed at chest height tilting down. The earrings were set to small gold hoops to match shot 27. Prompt: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s25_prompt_f1.txt\n\nFull-size and zoomed QA passed on:\n- Fully rendered CG in the film's style.\n- Cat: slim grey tabby, gold hoops on both ears, red two-piece in place, one plain pink patch on the outer upper arm, plain belly, round paws with no thumbs, closed half smile, lids lowered.\n- Flamingo: salmon pink, long black crest down her back, plain black two-piece, gold navel ring, bare pink legs, white towel loose on her lap. Her wings rest on the towel as feather tips, with no hands.\n- No text anywhere; beach continuity matches (turquoise bay, straw umbrella, white-cushioned wooden sunbeds, pines, headland).\n\nVIDEO TRY 1 (Omni f1, shots/s25-omni-f1.mp4, 5.03 s): rejected and worse than Kling.\n- Around 2 s she lifts the towel spread in front of her like a banner, gripping it with finger-like black wing tips.\n- She then drops it back on her lap and crosses her wings over her belly, so the towel never covers her belly.\n- From 3 s her head morphs: the crest turns into a hair curtain over a flattened, faceless head with the beak pointing into her chest.\n\nVIDEO TRY 2 (Kling 2.6 t5, the one returned, 5.04 s, 1080x1920, silent):\n- The camera is static and the framing matches the start frame. Nobody enters or leaves, and the patch stays on the cat's arm.\n- The flamingo's head and beak stay on-model, and her belly ends up covered by the towel held against her.\n- Remaining problems are in remaining_issues.\n\nQA frames: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/qa/s25v2/ (t0.3, t1.26, t2.52, t3.78, t4.94, strip.jpg, zstrip.jpg, z_*.png) and /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/qa/s25v1/ for the Omni take.\n\nCredits spent: 6 (Nano Banana 3) + 45 (Omni 5 s) + 63 (Kling 2.6) = 114.",
+   "credits_estimate": 114,
+   "cut_at_seconds": 5
+  },
+  {
+   "id": "26",
+   "start_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s26-start-t1e1.png",
+   "start_url": "https://tempfile.aiquickdraw.com/fa4a84c8/fb2db4d289bf3bf596c5a04f0d7e6c15.png",
+   "video_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s26-omni-f1.mp4",
+   "video_url": "https://tempfile.aiquickdraw.com/v/f62c1b3d12cb4a0e61d6b315a37b8b00_0_1798315552.mp4",
+   "model": "google/gemini-omni-flash-1-2 (720p, 5 s, take f1). Fallback tried: kling-2.6/image-to-video take 5",
+   "remaining_issues": [
+    "FAILED QA, NOT APPROVED. Both allowed video tries are used up. Per the owner's rule, stop and ask before spending more.",
+    "Omni f1 (returned as the closer of the two): the walrus's far tusk, on screen right behind the mustache, shrinks to a stub at 1.25 s. It is gone from about 1.5 s to the end, so the same tusk morph as before (crops: qa/s26f1/walrus_zoom.jpg, walrus_zoom2.jpg).",
+    "Omni f1: the flamingo never turns to the cat. Her beak keeps pointing toward the walrus (screen right), and her eyes close from about 3 s to the end.",
+    "Omni f1: the whisper wing is again a big flat upright fan. It is her screen-right wing, raised on the walrus side of her face from about 2 s, so it reads as a screen and not as a small wing tip cupped beside the beak. Her other wing lies over the towel, and the towel stays in place.",
+    "Kling 2.6 t5 (shots/s26-k26-t5.mp4): the walrus is perfect, with both tusks, sunglasses and stillness kept through the whole clip. The flamingo fails hard: her head snaps to face the camera by 0.3 s and her crest smears like hair at about 1 s. She spreads both wings wide in a big dance-like pose, and from about 3 s to the end her beak is OPEN in a smile, which breaks the silent rule. There is no whisper gesture."
+   ],
+   "notes": "The start frame is unchanged: shots/s26-start-t1e1.png, already edited once. It was checked at full size and is on-model. Both video tries failed QA.\n\nTry 1, Omni f1: 45 credits. The prompt locked the walrus as a still statue with both tusks visible, and asked for a cupped wing tip and a gentle push-in. The prompt is in s26_f1_prompt.txt. The push-in stayed subtle and the cat, towel, beach and framing are fine. But the far tusk dropped out from about 1.25 to 1.5 s, which triggered the Kling fallback.\n\nTry 2, Kling 2.6 take 5: 63 credits. The prompt is in s26_k5_prompt.txt. It fixed the walrus but overacted the flamingo: the beak opens and both wings spread wide.\n\nTotal spent: 108 credits. Duration is 5.03 s for both takes. The Omni file still has an audio track, which gets removed at assembly. QA frames (0.3 s, 1 to 4 s, 25%, 50%, 75%, last 0.1 s) and zoom crops are in /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/qa/s26f1 and /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/qa/s26k5.\n\nSuggested next step, which needs the owner's OK: make the second and last allowed edit of the start frame. It would turn the walrus a bit more toward the camera so that both tusks sit clearly apart on either side of the mustache, since the far tusk hidden behind the mustache is what the models drop. The same edit could turn the flamingo's head toward the cat already. Then run one Omni take that asks only for a small lift of the wing tip into a cup beside her beak, plus the push-in. Alternatively, keep the Kling walrus look and try a calmer Kling prompt.",
+   "credits_estimate": 108
+  },
+  {
+   "id": "28",
+   "start_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s28-start-f2.png",
+   "start_url": "https://tempfile.aiquickdraw.com/beefadeb/a0943564b2f758ed0bc7ae2b8b2b3b45.png",
+   "video_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s28-omni-f1.mp4",
+   "video_url": "https://tempfile.aiquickdraw.com/v/0a08b1d26b41d9c3b5dc11fd58ef4e51_0_1798316290.mp4",
+   "model": "google/gemini-omni-flash-1-2",
+   "remaining_issues": [
+    "NOT A CRISP POINT: in the best take (Omni f1) she sweeps the raised wing out to the left and lowers it. It ends with the open primaries hanging down onto the table top to the LEFT of the pouch, and she holds that until the end. It reads as an open wing lowered and resting at the table, not a deliberate wing tip pointing straight down past the table edge toward the bottom of the frame. The wing never goes over the pouch and never touches it, and the hold is still.",
+    "She blinks or half-closes her eyes at about 0.9 s, even though the prompt asked for no blinking. Her lids stay heavier than in the start frame for most of the shot.",
+    "At about 0.6 s the outstretched wing tip briefly leaves the left edge of the frame, with motion blur at about 0.9 s.",
+    "FRAMING STILL TOO WIDE: the new start frame is only a little closer than the rejected one. Her head is about 31% of the frame width (was about 25%) and her eyes are about 41% down (target about 35%). The pouch sits at about 63-66% down, on the line of the bottom 35% zone. The push-in edit (f2) did not change the framing at all, and I could not upload a locally cropped frame because kie's file-upload host rejects the session's proxy credential (401).",
+    "Start frame f2: the raised wing shows a long tapered primary plus one short feather on top (it reads as the bird's alula). A strict reviewer may read it as a pointing finger and thumb. It is made only of feathers, with no skin and no nails.",
+    "The Omni output has an audio stream, which has to be stripped in assembly as usual.",
+    "Kling take 5 (rejected): a crisp single-tip point, but aimed straight at the pouch, touching it. Her eyes close for about a second, then the wing pulls back, so there is no held point at the end."
+   ],
+   "notes": "Used all of the budget: 2 frame tries and 2 video tries. I stopped here as instructed, and the shot still fails the main requirement (a clear point down).\n\nFRAME\n- f1 (new Nano Banana 3 generation): prompt in shots/s28_prompt_f1.txt. Refs were the owl sheet, the kitchen location sheet and approved shot 18 (0c154e39…png). Result: https://tempfile.aiquickdraw.com/9d9190e2/c1ddd42b3118f4d04c7a23327fa581bb.png. Kitchen continuity matches s18 (cabinets, round window, clock with no numbers, arched doorway, round table, fabric lamp). The owl is on-model: glasses, green dress, brown belt, handbag on the chair. The wing is raised at chest height, but its fanned feathers looked hand-like.\n- f2 (edit of f1, the only edit, so 1 edit deep): asked for a push-in plus closed wing-tip feathers. The wing changed to one long tapered tip; the framing did not change. Chosen as the start frame for both videos.\n\nVIDEOS\n- Kling 2.6, take 5 (shots/s28-k26-t5.mp4, 63 credits): rejected because the point lands on the pouch and is not held.\n- Omni 5 s, tag f1 (shots/s28-omni-f1.mp4, 720x1280, 5.03 s, 45 credits): best take. The gesture is a sweep and lower of the wing with a still hold. It never goes over the pouch, the pouch never moves, and there are no hands, fingers or text. The beak stays closed and the tusk/limb count is fine. The problems are in remaining_issues.\n\nQA frames are in qa/s28k5/ and qa/s28of1/: 0.3 s, 25%, 50%, 75% and end-0.1 s, plus wing and face zooms and mid-motion frames.\n\nSUGGESTED NEXT STEP (needs the owner's OK, because both video tries are used up)\nMake a start frame with the wing already in the final pointing-down pose, tip held just past the table's left front edge. Then animate only a short emphatic dip and hold, or use the frame as an end frame. Alternatively, accept Omni f1 with the down-arrow graphic added in the edit to carry the 'link below' meaning.\nFraming can only get closer through a new kie-hosted image, since local crops can't be uploaded, or by cropping the final video in assembly. A crop cuts into the wing tips at about x=100/720, so it is only marginal.\n\nCredits spent: 2 × 6 (Nano Banana 3) + 63 (Kling) + 45 (Omni) = 120.",
+   "credits_estimate": 120,
+   "cut_at_seconds": 5
+  },
+  {
+   "id": "29",
+   "start_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s29-start-f2.png",
+   "start_url": "https://tempfile.aiquickdraw.com/a22a625e/ddefa0a2728451d296c61619efac8f34.png",
+   "video_path": "/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s29-omni-f1.mp4",
+   "video_url": "https://tempfile.aiquickdraw.com/v/8878ad7a7117dbc2191c49b086847052_0_1798315871.mp4",
+   "model": "start frame: nano-banana-3 (2K, 9:16, new generation, not an edit); video: google/gemini-omni-flash-1-2 (start frame, 720p, 5 s)",
+   "credits_estimate": 57,
+   "cut_at_seconds": 5,
+   "remaining_issues": [
+    "The framing is closer but still a little low. The cat's face centre is about 45% down (the plan asked for 35-40%) and the patch is about 60% down (the plan asked for about 50%). Both are still above the bottom 35%. The top third of the frame is umbrella, pines and sky, and the flamingo's head sits there at about 25% down. Cropping cannot fix this: zooming in pushes the flamingo's head to the top edge.",
+    "The nod is very small. The head dips and tilts by only about 4-8 px out of 1280 during the wink, at about 0.8-1.4 s. The wink itself is clear: one eye closes fully at about 0.5-2.0 s while the other is half closed, so it reads as a sly squint-wink.",
+    "The right side of the wooden bin touches the right edge of the frame. At about 1.0-1.3 s the flamingo's wing tip holding the bottle reaches the right edge for a moment.",
+    "The mp4 still has an audio track, so the sound has to be removed at assembly."
+   ],
+   "notes": "Frame try 1 (/tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s29-start-f1.png, https://tempfile.aiquickdraw.com/0262cc78/ddd43b3e2d68c6ccc25359cf05c01478.png) was rejected. It is almost a copy of shot 27 with the flamingo added: same full-body pose and same camera, the cat is not closer, and the bin is cut by the right edge. Frame try 2 (s29-start-f2.png) was chosen and used for the video. Both tries used A.image_input('29') plus the approved shot 27 frame as the cat reference. The prompts are in /tmp/claude-0/s/214608072725/scratchpad/s29fix/prompt_f1.txt and prompt_f2.txt. The motion prompt is in /tmp/claude-0/s/214608072725/scratchpad/s29fix/motion_f1.txt.\n\nQA of frame f2 at full size, with zoomed crops of the patch, face and flamingo:\n- Patch: one small plain pink circle on the outer side of the cat's RIGHT upper arm (left of frame), the same arm as in shots 25 and 27. It faces the camera, is not edge-on, has no text, and the belly is plain.\n- Cat: slim grey tabby, small gold hoop earrings, red two-piece in place, closed-mouth smile, eyes on the lens.\n- Flamingo: salmon-pink, long black crest, black two-piece top, white towel, bare pink legs, beak closed, head turned to screen right. Her wings are her only arms, and the wing-tip feathers pinch the amber bottle, which has a blank label.\n- Beach matches the approved shots (turquoise bay, straw umbrellas, white sunbeds, pines). No text or logos anywhere.\n\nQA of video f1 (5.03 s, 720x1280, 24 fps): I checked full-size frames at 0.3 s, 1.26 s, 2.52 s, 3.78 s and 4.93 s, a 4 fps crop of the face and patch, 12 fps zooms of the drop, zooms of the wing tip, and tracked the nose position.\n- The cat winks once and her mouth stays closed throughout.\n- The patch stays single, flat, facing the camera and unchanged in every frame.\n- The flamingo glances around and releases the bottle over the bin at about 1.4 s. It falls straight into the open top at about 1.7-1.8 s and does not reappear.\n- No hands or fingers on any animal, no morphing, nobody leaves or enters the frame, and the end is still.\n\nBudget used: 2 of 2 frame tries and 1 of 2 video tries. I did not run a second video because the first meets the brief apart from the very small nod."
+  }
+ ],
+ "verdict": {
+  "shots": [
+   {
+    "id": "23",
+    "pass": true,
+    "cut_at_seconds": 3,
+    "problems": [
+     "Minor, not blocking: the walrus's pupils sit near the centre of his eyes for the whole clip, so he reads as staring roughly at the camera rather than clearly left toward the cat. His eyes stay wide open in every frame (8 fps sheet checked from 0 to 3.0 s), his head and body stay still, both tusks are present throughout, and both front flippers are smooth paddles with no digits (zooms at 0.3, 1.51 and 2.93 s).",
+     "Minor, not blocking: his hind feet, at the bottom left of the walrus, have human-like toes. This comes unchanged from the owner-approved s23-start-t1 and matches the approved shot 22, so I did not count it as a regression.",
+     "Minor, not blocking: the flamingo's eyes close briefly during both fast head turns, at about 0.4-0.5 s and about 1.75 s, as motion-blur blinks. Her beak stays closed, her wings are her only arms, and the towel stays on her lap. She looks back and up at the walrus from about 0.5 s to 1.5 s, then turns left wide-eyed from about 1.9 s and holds to the end.",
+     "Assembly: the file is 3.03 s and has an audio track. Cut at 3.0 s and strip the audio."
+    ]
+   },
+   {
+    "id": "s24",
+    "pass": false,
+    "problems": [
+     "Checklist item 3, flippers turn into hands: from about 1.5 s the walrus lifts both front flippers off his belly. From about 1.9 s to the end (4.0 s) they fold across his belly as fist-like hands with 3-4 separate knuckle digits each (zoom grid at 2.02, 3.02 and 3.93 s).",
+     "The brief is broken: the walrus's eyes close at about 1.75-2.25 s and stay heavy-lidded behind the sunglasses until the end, so the frozen wide-eyed stare is lost. He barely slides lower; only his head drops a few pixels. The sunglasses do land on his nose at about 2.25 s.",
+     "Start frame s24-start-t1e2: at full zoom, the tip of the lower flipper still has 3 fused rounded lobes with grooves between them, and the upper one has a split tip. A strict check reads these as fused digits.",
+     "Flamingo: her head tilt and half-lidded smug look are fine, but the feather brow barely arches. She blinks once at about 0.5 s.",
+     "No trim fixes this: the sunglasses only slip after about 2.2 s, and the flippers have already become hands by then."
+    ]
+   },
+   {
+    "id": "25",
+    "pass": false,
+    "problems": [
+     "Checklist item 3, finger-like wing tips: from about 1.25 s to 2.0 s the flamingo lifts the towel and holds it spread in front of her chest like a banner. She grips it with black wing tips that read as dark 4-fingered clawed hands, one on each side (crop at 1.5 s). From about 0 to 1.0 s her wing tips resting on the towel also look like clawed fingers.",
+     "The towel changes shape: from about 2.25 s to the end she hugs it as a round white egg- or pillow-shaped bundle, not a flat towel pulled over her belly.",
+     "The brief is not met: her crest never flops over one eye. Her eyes do not clearly drop to the cat's belly first. At about 1.0 s her head foreshortens oddly as she looks down. From about 2.25 s to 4.0 s her eyes are closed and her head is turned away to screen right.",
+     "The cat closes her eyes fully from about 1.0 s to the end. The brief asks for lowered lids, so this is a mild deviation. Otherwise she is still and on-model: one patch on her upper arm, gold hoop earrings, red two-piece.",
+     "Framing: the cat's face is about 44-46% down, at the edge of the allowed range.",
+     "No trim fixes this: the towel action, which is the whole beat, contains the defects."
+    ]
+   },
+   {
+    "id": "26",
+    "pass": false,
+    "problems": [
+     "Checklist items 2 and 3, tusk morph: the walrus's far tusk, on screen right behind his mustache, is a small stub from about 0 to 1.0 s and is gone from about 1.25-1.5 s to the end (4 fps head sheet). From then on only one tusk is visible.",
+     "The brief is not met: the flamingo never turns from the walrus to the cat. Her beak keeps pointing screen right toward the walrus, there is no question-mark neck curve, and her eyes close from about 3.25 s to the end.",
+     "The whisper wing is a large, flat, upright fan raised on the walrus side of her face from about 1.5 s. It does not read as a small wing tip cupped beside her beak. At about 1.25 s, as it lifts, its dark tip shows claw-like, finger-like ends.",
+     "Continuity, minor: the cat's right upper arm faces the camera in this over-the-shoulder view, but her pink patch is not visible on it, although shots 25 and 29 show it on that arm.",
+     "No trim fixes this: the tusk drops out before the main action."
+    ]
+   },
+   {
+    "id": "28",
+    "pass": false,
+    "problems": [
+     "The brief is not met: there is no clear, deliberate point straight down. From about 0.3 s to 1.0 s the owl sweeps the raised wing out to the left, then lowers it. From about 1.25 s to the end its open primaries rest on the table top to the left of the pouch. It reads as a wing resting on the table, not a wing tip pointing past the table edge toward the bottom of the frame.",
+     "She closes her eyes fully at about 0.75 s, and her lids stay heavier than in the start frame for the rest of the shot. This weakens the knowing look into the lens.",
+     "At about 0.5-0.75 s the outstretched wing tip runs off the left edge of the frame, with motion blur.",
+     "Start frame s28-start-f2: the raised wing tip reads as a pointing hand, with one long tapered feather like an index finger, a short feather like a thumb and curled feathers like folded fingers. It points up and left, not down.",
+     "Framing: the pouch sits at about 63-66% down, on the edge of the bottom 35%. Her eyes are about 41% down.",
+     "Kitchen continuity is fine: the round wooden table, window, clock, arched doorway and fabric lamp shade (only its underside visible at the top) match. The owl is on-model: glasses, green dress, brown belt, handbag, wings only, beak closed, no text.",
+     "No trim fixes this: the final pose itself is wrong."
+    ]
+   },
+   {
+    "id": "29",
+    "pass": false,
+    "problems": [
+     "The wink is not clean; the closed eye swaps sides mid-wink (12 fps eye crops). At about 0.6-0.9 s the screen-right eye closes while the screen-left eye stays open. At about 0.9-1.0 s the screen-left eye closes and the screen-right eye reopens halfway. She holds that until about 1.9 s, and both eyes are open again by about 2.0 s. It reads as an eye-switching squint, not one slow sly wink.",
+     "The nod is barely perceptible: the head dips only a few pixels at about 0.8-1.4 s.",
+     "Minor: in the start frame and up to about 1.3 s, the flamingo's black primaries curl around the bottle cap like fingers. They are feathers, but the grip is borderline.",
+     "Minor framing: the cat's face is about 44-45% down, at the edge of the allowed range. The patch is about 60% down, just above the bottom 35%. The right edge of the bin touches the frame edge.",
+     "What works: the flamingo releases the bottle at about 1.4 s and it drops straight into the open top of the bin by about 1.7 s with no reappearance. There is one patch facing the camera on her upper arm in every frame. The bottle label is blank, there is no text, and mouths and beaks stay closed.",
+     "Assembly: the file is 5.03 s and has an audio track. Cut at 5.0 s and strip the audio if it is accepted. No trim fixes the wink."
+    ]
+   }
+  ]
+ }
+}

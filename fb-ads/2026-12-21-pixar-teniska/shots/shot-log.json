@@ -311,30 +311,39 @@
  },
  "23": {
   "start_file": "shots/s23-start.jpg",
-  "start_url": "https://tempfile.aiquickdraw.com/3dd059be/73e11eeb8e04f113828edd7c11db1251.png",
-  "start_model": "nano-banana-3 2K",
-  "status": "needs fix",
-  "candidate_start": "https://tempfile.aiquickdraw.com/3dd059be/73e11eeb8e04f113828edd7c11db1251.png",
-  "candidate_video": "https://tempfile.aiquickdraw.com/v/ebdf4f46e36c3b71a1612615f5ec4939_0_1798313825.mp4",
-  "qa": "independent check: FAIL - Brief broken (walrus must stay frozen and staring): from 0.6 to 1.4 s he slowly closes his eyes, fully shut around 0.75-1.375 s (8 fps head crop), then reopens them. It reads as dozing off, not frozen on the cat. | Items 2/3: the walrus's screen-left flipper resting on his belly has 3-4 thick finger-like digits, like a hand gripping his belly. It is visible through the whole clip (zoom at 2.9 s) and comes from the start frame, so it is not smooth paddle flippers. | Item 2, minor: the start frame has a faint pale-pink spot on the walrus's forehead just under the sunglasses (crop of the full-size start frame)."
+  "start_url": "https://tempfile.aiquickdraw.com/aaf47658/70e823c90258372f0c76d7f0a400c13b.png",
+  "video_file": "shots/s23-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/3c9b80d5231f1552e78b50e5f3e909e0_0_1798315891.mp4",
+  "video_model": "google/gemini-omni-flash-1-2 (720p, 3 s, start frame = 2 Nano Banana 3 edits of the owner-approved s23-start-t1)",
+  "qa": "PASS - Minor, not blocking: the walrus's pupils sit near the centre of his eyes for the whole clip, so he reads as staring roughly at the camera rather than clearly left toward the cat. His eyes stay wide open in every frame (8 fps sheet checked from 0 to 3.0 s), his head and body stay still, both tusks are present throughout, and both front flippers are smooth paddles with no digits (zooms at 0.3, 1.51 and 2.93 s). | Minor, not blocking: his hind feet, at the bottom left of the walrus, have human-like toes. This comes unchanged from the owner-approved s23-start-t1 and matches the approved shot 22, so I did not count it as a regression. | Minor, not blocking: the flamingo's eyes close briefly during both fast head turns, at about 0.4-0.5 s and about 1.75 s, as motion-blur blinks. Her beak stays closed, her wings are her only arms, and the towel stays on her lap. She looks back and up at the walrus from about 0.5 s to 1.5 s, then turns left wide-eyed from about 1.9 s and holds to the end.",
+  "status": "waiting approval"
  },
  "24": {
-  "candidate_start": "https://tempfile.aiquickdraw.com/fdc0f019/61621242b92c7a39962155b60b87a581.png",
-  "candidate_video": "https://tempfile.aiquickdraw.com/v/e95dab3e2e5d5140928b203c26c5939a_0_1798313972.mp4",
-  "qa": "independent check: FAIL - Items 2/3, clear fail: the walrus's flippers are hands with 4 thick fingers each. On the screen-left flipper the finger lobes are already in the start frame. From about 1.5 to 2.0 s the screen-right flipper lifts and flexes its fingers. At 3.5 s (zoom) both flippers clearly show 4 separate fingers spread on his belly, and this holds to the end (3.93 s frame). | Brief, weak: 'walrus slides lower' is barely visible. The flamingo's smug head tilt and feather-brow arch are very subtle (head crops at 6 fps), with a blink at 0.67-0.83 s. | Passes otherwise: the sunglasses slide down onto his nose at 1.6-2.0 s without duplicating and stay there. Beaks and mouths are closed, there is no text, the camera is static and the beach matches. The forehead pink spot is gone. Duration is 4.03 s against the 4 s target.",
-  "status": "needs fix"
+  "start_file": "shots/s24-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/3cc68bbc/4122d11bafb1f41003856ace6235234e.png",
+  "video_file": "shots/s24-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/30492cd9e2963482fc6f65ebdbc84cf3_0_1798315843.mp4",
+  "video_model": "google/gemini-omni-flash-1-2 (start frame: nano-banana-3 edit)",
+  "qa": "FAIL - Checklist item 3, flippers turn into hands: from about 1.5 s the walrus lifts both front flippers off his belly. From about 1.9 s to the end (4.0 s) they fold across his belly as fist-like hands with 3-4 separate knuckle digits each (zoom grid at 2.02, 3.02 and 3.93 s). | The brief is broken: the walrus's eyes close at about 1.75-2.25 s and stay heavy-lidded behind the sunglasses until the end, so the frozen wide-eyed stare is lost. He barely slides lower; only his head drops a few pixels. The sunglasses do land on his nose at about 2.25 s. | Start frame s24-start-t1e2: at full zoom, the tip of the lower flipper still has 3 fused rounded lobes with grooves between them, and the upper one has a split tip. A strict check reads these as fused digits.",
+  "status": "waiting owner decision (failed strict QA after 2 tries)"
  },
  "25": {
-  "candidate_start": "https://tempfile.aiquickdraw.com/d0e24994/c5ce12f25b81a0b98a22e782323fe0af.png",
-  "candidate_video": "https://tempfile.aiquickdraw.com/v/7a05880764bdd2205d6a3f7e0b5dd68e_0_1798313972.mp4",
-  "qa": "independent check: FAIL - Item 7, every frame: the cat's face sits about 62% down the frame, her patch about 70% and her uncovered belly about 73%. The product and the belly gag fall in the bottom-35% caption zone, while the top 40% is just sky and pine branches. The flamingo's towel action at 2.2-3.0 s also reaches down to about 70%. | Brief: the crest never flops over her eye. It stays down her back the whole clip. | 2.2-2.8 s: instead of snatching the towel over her belly, the flamingo faces the camera and holds it up spread like a banner. In the zoom at 2.6 s her wing tips grip the corners like black claws with finger-like feathers, which is borderline for wings only, no fingers.",
-  "status": "needs fix"
+  "start_file": "shots/s25-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/627a2d4d/1102918c0d230ad46510201e962eb5c0.png",
+  "video_file": "shots/s25-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/k/edc449039ad7b6840cb9734634902193_1_1798315922_9706.mp4",
+  "video_model": "start: nano-banana-3 (2K, new frame, not an edit); video: kling-2.6/image-to-video take 5 (5 s, 1080x1920, no audio). Omni take f1 also made: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s25-omni-f1.mp4 (rejected)",
+  "qa": "FAIL - Checklist item 3, finger-like wing tips: from about 1.25 s to 2.0 s the flamingo lifts the towel and holds it spread in front of her chest like a banner. She grips it with black wing tips that read as dark 4-fingered clawed hands, one on each side (crop at 1.5 s). From about 0 to 1.0 s her wing tips resting on the towel also look like clawed fingers. | The towel changes shape: from about 2.25 s to the end she hugs it as a round white egg- or pillow-shaped bundle, not a flat towel pulled over her belly. | The brief is not met: her crest never flops over one eye. Her eyes do not clearly drop to the cat's belly first. At about 1.0 s her head foreshortens oddly as she looks down. From about 2.25 s to 4.0 s her eyes are closed and her head is turned away to screen right.",
+  "status": "waiting owner decision (failed strict QA after 2 tries)"
  },
  "26": {
-  "candidate_start": "https://tempfile.aiquickdraw.com/fa4a84c8/fb2db4d289bf3bf596c5a04f0d7e6c15.png",
-  "candidate_video": "https://tempfile.aiquickdraw.com/v/38f02dde3725b941bd254fbcc878e563_0_1798313971.mp4",
-  "qa": "independent check: FAIL - Items 2/3/6, morph: the walrus loses a tusk. Mouth zooms at 0.0, 0.5, 1.0, 2.5 and 4.9 s show two tusks at 0.0 s. The screen-right tusk fades out between 0.5 and 1.0 s, and from about 1.0 s to the end he has only one tusk (also clear in the full-size zoom at 3.0 s). | Item 2: the start frame has clear pink blotches on the walrus's crown, which the checklist forbids (plain brown, no pink spots). They fade during the video, which is also an inconsistency. | Brief, partial: the 'whisper' wing ends raised upright beside her neck on the walrus's side from about 2.0 s to the end, like a screen, not cupped beside her beak. At 1.4-1.8 s the rising wing tip spreads like a feathered palm, which is borderline.",
-  "status": "needs fix"
+  "start_file": "shots/s26-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/fa4a84c8/fb2db4d289bf3bf596c5a04f0d7e6c15.png",
+  "video_file": "shots/s26-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/f62c1b3d12cb4a0e61d6b315a37b8b00_0_1798315552.mp4",
+  "video_model": "google/gemini-omni-flash-1-2 (720p, 5 s, take f1). Fallback tried: kling-2.6/image-to-video take 5",
+  "qa": "FAIL - Checklist items 2 and 3, tusk morph: the walrus's far tusk, on screen right behind his mustache, is a small stub from about 0 to 1.0 s and is gone from about 1.25-1.5 s to the end (4 fps head sheet). From then on only one tusk is visible. | The brief is not met: the flamingo never turns from the walrus to the cat. Her beak keeps pointing screen right toward the walrus, there is no question-mark neck curve, and her eyes close from about 3.25 s to the end. | The whisper wing is a large, flat, upright fan raised on the walrus side of her face from about 1.5 s. It does not read as a small wing tip cupped beside her beak. At about 1.25 s, as it lifts, its dark tip shows claw-like, finger-like ends.",
+  "status": "waiting owner decision (failed strict QA after 2 tries)"
  },
  "27": {
   "start_file": "shots/s27-start.jpg",
@@ -346,16 +355,22 @@
   "status": "waiting approval"
  },
  "28": {
-  "candidate_start": "https://tempfile.aiquickdraw.com/b6036a26/ee8a1a22e77e9f8340575481dea71f15.png",
-  "candidate_video": "https://tempfile.aiquickdraw.com/v/3f8c537c5694c4b2f3c9428f0e7ab607_0_1798314010.mp4",
-  "qa": "independent check: FAIL - Item 6 and brief, the required action is missing: there is no downward point. At about 1.0-2.3 s she swings her screen-right wing forward and lays it flat on the front edge of the table, to the right of the pouch. From about 2.5 s to the end both wings just rest on the table. It reads as 'leans on the table', not 'points down to the link below the video', which is the beat of this shot. | Minor: the framing is wide. The owl's head is only about 25% of the frame width and her face about 47% down. The pouch is about 62% down, just above the caption zone. | Minor: she looks through her glasses, not over them. The wing tips on the table show splayed primary feathers that read a little like fingers.",
-  "status": "needs fix"
+  "start_file": "shots/s28-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/beefadeb/a0943564b2f758ed0bc7ae2b8b2b3b45.png",
+  "video_file": "shots/s28-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/0a08b1d26b41d9c3b5dc11fd58ef4e51_0_1798316290.mp4",
+  "video_model": "google/gemini-omni-flash-1-2",
+  "qa": "FAIL - The brief is not met: there is no clear, deliberate point straight down. From about 0.3 s to 1.0 s the owl sweeps the raised wing out to the left, then lowers it. From about 1.25 s to the end its open primaries rest on the table top to the left of the pouch. It reads as a wing resting on the table, not a wing tip pointing past the table edge toward the bottom of the frame. | She closes her eyes fully at about 0.75 s, and her lids stay heavier than in the start frame for the rest of the shot. This weakens the knowing look into the lens. | At about 0.5-0.75 s the outstretched wing tip runs off the left edge of the frame, with motion blur.",
+  "status": "waiting owner decision (failed strict QA after 2 tries)"
  },
  "29": {
-  "candidate_start": "https://tempfile.aiquickdraw.com/f06140f2/09939e278e3e018340f1fa8898f21b87.png",
-  "candidate_video": "https://tempfile.aiquickdraw.com/v/fe7bf9267a7178659714388167542b67_0_1798313933.mp4",
-  "qa": "independent check: FAIL - Brief and product moment: the patch is barely visible. It is seen edge-on as a thin pink sliver at the far edge of the cat's screen-right upper arm through the whole clip (zooms at 0.3, 2.0 and 4.9 s). At phone size it practically disappears in the final shot. | Continuity: here the patch is on her LEFT upper arm (screen right while she faces the camera). In shots 25 and 27 it is on her RIGHT upper arm (screen left while facing the camera). | Item 7, every frame: the cat's face is about 59% down the frame and the patch about 65%, at the edge of the bottom-35% caption zone. The top 45% is sky, pines and empty beach.",
-  "status": "needs fix"
+  "start_file": "shots/s29-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/a22a625e/ddefa0a2728451d296c61619efac8f34.png",
+  "video_file": "shots/s29-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/8878ad7a7117dbc2191c49b086847052_0_1798315871.mp4",
+  "video_model": "start frame: nano-banana-3 (2K, 9:16, new generation, not an edit); video: google/gemini-omni-flash-1-2 (start frame, 720p, 5 s)",
+  "qa": "FAIL - The wink is not clean; the closed eye swaps sides mid-wink (12 fps eye crops). At about 0.6-0.9 s the screen-right eye closes while the screen-left eye stays open. At about 0.9-1.0 s the screen-left eye closes and the screen-right eye reopens halfway. She holds that until about 1.9 s, and both eyes are open again by about 2.0 s. It reads as an eye-switching squint, not one slow sly wink. | The nod is barely perceptible: the head dips only a few pixels at about 0.8-1.4 s. | Minor: in the start frame and up to about 1.3 s, the flamingo's black primaries curl around the bottle cap like fingers. They are feathers, but the grip is borderline.",
+  "status": "waiting owner decision (failed strict QA after 2 tries)"
  },
  "14": {
   "video_file": "shots/s14-video.mp4",
