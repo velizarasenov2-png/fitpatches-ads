@@ -1,0 +1,38 @@
+{
+ "start": "https://tempfile.aiquickdraw.com/feaaa059/07ea79358a55fd8e0d1b77d1cff46946.png",
+ "prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
+ "jobs": {
+  "hailuo23": {
+   "model": "hailuo/2-3-image-to-video-standard",
+   "input": {
+    "prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
+    "image_url": "https://tempfile.aiquickdraw.com/feaaa059/07ea79358a55fd8e0d1b77d1cff46946.png",
+    "duration": "6",
+    "resolution": "1080P"
+   }
+  },
+  "kling26": {
+   "model": "kling-2.6/image-to-video",
+   "input": {
+    "prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/feaaa059/07ea79358a55fd8e0d1b77d1cff46946.png"
+    ],
+    "sound": false,
+    "duration": "5"
+   }
+  }
+ },
+ "res": [
+  [
+   "hailuo23",
+   "shots/s12-hailuo23.mp4",
+   "https://tempfile.aiquickdraw.com/hailuo23/1798308441188-cgg0ki8yxfj.mp4"
+  ],
+  [
+   "kling26",
+   "shots/s12-kling26.mp4",
+   "https://tempfile.aiquickdraw.com/k/d5fe13c81cf9f485cfde87b0fd8b67b4_1_1798308501_9770.mp4"
+  ]
+ ]
+}

@@ -214,12 +214,12 @@
    "t2: rectangular table, the owl grows a hand",
    "t4: the owl stands on the chair"
   ],
-  "status": "video waiting approval (cut version)",
+  "status": "video waiting approval",
   "video_file": "shots/s12-video.mp4",
-  "video_url": "https://tempfile.aiquickdraw.com/wan26/1798307128503-iawj8ecrqyl.mp4",
-  "video_model": "kie.ai wan/2-6-flash-image-to-video, 1080p, 5 s, no audio (30 credits)",
+  "video_url": "https://tempfile.aiquickdraw.com/k/d5fe13c81cf9f485cfde87b0fd8b67b4_1_1798308501_9770.mp4",
+  "video_model": "kie.ai kling-2.6/image-to-video, 5 s, no sound (63 credits)",
   "video_prompt": "Static top-down shot. The owl plops onto the small chair; the cushion bulges out around her, her feathers puff out, then settle; she folds her wing tips on the table and leans toward the cat; holds still for the last second. Nobody speaks, mouths and beaks stay closed. No arms or hands on the owl: her wings are her only arms. The cat's paws are round cat paws. No text.",
-  "video_note": "from the cheap-model test: Wan clip cut to 0-1.65 s (owl sits down, folds her wings) plus a 0.5 s hold; after ~1.9 s her beak opens"
+  "video_note": "model test on this shot: Wan 2.6 Flash (beak opens, clock hands spin), Grok Imagine (owl bends oddly), Veo 3.1 Lite (chaotic flapping), Hailuo 2.3 (owl sits on the table) all rejected; Kling 2.6 clean"
  },
  "13": {
   "start_file": "shots/s13-start.jpg",
