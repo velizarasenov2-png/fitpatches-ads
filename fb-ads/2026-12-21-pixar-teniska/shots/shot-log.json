@@ -292,7 +292,7 @@
   "start_file": "shots/s21-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/fe6ba283/e4d8145a96f8ac9a6d277cc68981be05.png",
   "start_model": "nano-banana-3 2K",
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s21-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/v/f5b53df22319974a47aa2bfd7045c5b0_0_1798313099.mp4",
   "video_model": "gemini-omni-flash-1-2, first frame, 3 s, 720p (27 credits); audio removed",
@@ -303,6 +303,16 @@
   "start_url": "https://tempfile.aiquickdraw.com/8e5b5e0b/71da0045fa35e4975e4419c017a3375b.png",
   "start_model": "nano-banana-3 2K + 1 edit",
   "start_note": "edit 1: the flamingo was in black leggings (now bare legs, black swimsuit) and the walrus had a pink spot on his shoulder (removed)",
+  "status": "video waiting approval",
+  "video_file": "shots/s22-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/9c4bc7374b1ba91e8f95f87a6a4e5147_0_1798313396.mp4",
+  "video_model": "gemini-omni-flash-1-2, first frame, 4 s, 720p (36 credits); audio removed",
+  "video_prompt": "Slow crane down from the pines to the reclining cat's eye level. The walrus and the flamingo stroll screen left to the sunbeds beside her, his belly jiggling a beat late, and stop; the cat lies still; holds still for the last second. Nobody speaks, mouths and beaks stay closed. The walrus has smooth paddle flippers with no fingers, the flamingo's wings are her only arms. The pink patch stays on the cat's upper arm. Mouths and beaks closed. No text. No speech, silent."
+ },
+ "23": {
+  "start_file": "shots/s23-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/3dd059be/73e11eeb8e04f113828edd7c11db1251.png",
+  "start_model": "nano-banana-3 2K",
   "status": "start frame waiting approval"
  }
 }
