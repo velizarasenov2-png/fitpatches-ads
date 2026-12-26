@@ -356,5 +356,15 @@
   "candidate_video": "https://tempfile.aiquickdraw.com/v/fe7bf9267a7178659714388167542b67_0_1798313933.mp4",
   "qa": "independent check: FAIL - Brief and product moment: the patch is barely visible. It is seen edge-on as a thin pink sliver at the far edge of the cat's screen-right upper arm through the whole clip (zooms at 0.3, 2.0 and 4.9 s). At phone size it practically disappears in the final shot. | Continuity: here the patch is on her LEFT upper arm (screen right while she faces the camera). In shots 25 and 27 it is on her RIGHT upper arm (screen left while facing the camera). | Item 7, every frame: the cat's face is about 59% down the frame and the patch about 65%, at the edge of the bottom-35% caption zone. The top 45% is sky, pines and empty beach.",
   "status": "needs fix"
+ },
+ "14": {
+  "video_file": "shots/s14-video.mp4",
+  "source": "graphics/graphics.py (Pillow + ffmpeg, no credits)",
+  "status": "waiting approval"
+ },
+ "19": {
+  "video_file": "shots/s19-video.mp4",
+  "source": "graphics/graphics.py (Pillow + ffmpeg, no credits)",
+  "status": "waiting approval"
  }
 }
