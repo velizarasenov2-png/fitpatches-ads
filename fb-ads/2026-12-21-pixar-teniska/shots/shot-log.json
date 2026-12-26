@@ -325,25 +325,30 @@
   "video_url": "https://tempfile.aiquickdraw.com/v/30492cd9e2963482fc6f65ebdbc84cf3_0_1798315843.mp4",
   "video_model": "google/gemini-omni-flash-1-2 (start frame: nano-banana-3 edit)",
   "qa": "FAIL - Checklist item 3, flippers turn into hands: from about 1.5 s the walrus lifts both front flippers off his belly. From about 1.9 s to the end (4.0 s) they fold across his belly as fist-like hands with 3-4 separate knuckle digits each (zoom grid at 2.02, 3.02 and 3.93 s). | The brief is broken: the walrus's eyes close at about 1.75-2.25 s and stay heavy-lidded behind the sunglasses until the end, so the frozen wide-eyed stare is lost. He barely slides lower; only his head drops a few pixels. The sunglasses do land on his nose at about 2.25 s. | Start frame s24-start-t1e2: at full zoom, the tip of the lower flipper still has 3 fused rounded lobes with grooves between them, and the upper one has a split tip. A strict check reads these as fused digits.",
-  "status": "waiting owner decision (failed strict QA after 2 tries)"
+  "status": "waiting approval",
+  "video_note": "montage fix: first 1.4 s of Omni f1 (the flamingo smug look, before the walrus flippers turn into fists) plus a 2.6 s hold; owner: only the important movement matters"
  },
  "25": {
   "start_file": "shots/s25-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/627a2d4d/1102918c0d230ad46510201e962eb5c0.png",
   "video_file": "shots/s25-video.mp4",
-  "video_url": "https://tempfile.aiquickdraw.com/k/edc449039ad7b6840cb9734634902193_1_1798315922_9706.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/3f96d7e93e3ab96a5d9deb5e8a85f759_0_1798317264.mp4",
   "video_model": "start: nano-banana-3 (2K, new frame, not an edit); video: kling-2.6/image-to-video take 5 (5 s, 1080x1920, no audio). Omni take f1 also made: /tmp/claude-0/s/214608072725/scratchpad/pixar/gen/shots/s25-omni-f1.mp4 (rejected)",
   "qa": "FAIL - Checklist item 3, finger-like wing tips: from about 1.25 s to 2.0 s the flamingo lifts the towel and holds it spread in front of her chest like a banner. She grips it with black wing tips that read as dark 4-fingered clawed hands, one on each side (crop at 1.5 s). From about 0 to 1.0 s her wing tips resting on the towel also look like clawed fingers. | The towel changes shape: from about 2.25 s to the end she hugs it as a round white egg- or pillow-shaped bundle, not a flat towel pulled over her belly. | The brief is not met: her crest never flops over one eye. Her eyes do not clearly drop to the cat's belly first. At about 1.0 s her head foreshortens oddly as she looks down. From about 2.25 s to 4.0 s her eyes are closed and her head is turned away to screen right.",
-  "status": "waiting owner decision (failed strict QA after 2 tries)"
+  "status": "waiting approval",
+  "video_prompt": "Static camera. The cat lies completely still on her sunbed, eyes softly lowered. The flamingo sitting on the next sunbed first looks at the cat's flat belly, then looks down at her own belly, then grabs the white towel lying on her lap with both wing tips and pulls it up flat over her own belly, holding it pressed there to the end. The towel stays a flat towel. Mouths and beaks stay closed. No hands or fingers on any animal. No text. No speech, silent.",
+  "video_note": "g1: flamingo looks at the cat belly, then her own, then pulls the towel over her belly"
  },
  "26": {
   "start_file": "shots/s26-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/fa4a84c8/fb2db4d289bf3bf596c5a04f0d7e6c15.png",
   "video_file": "shots/s26-video.mp4",
-  "video_url": "https://tempfile.aiquickdraw.com/v/f62c1b3d12cb4a0e61d6b315a37b8b00_0_1798315552.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/8db011f7545070e15bb4cb61dd185531_0_1798317451.mp4",
   "video_model": "google/gemini-omni-flash-1-2 (720p, 5 s, take f1). Fallback tried: kling-2.6/image-to-video take 5",
   "qa": "FAIL - Checklist items 2 and 3, tusk morph: the walrus's far tusk, on screen right behind his mustache, is a small stub from about 0 to 1.0 s and is gone from about 1.25-1.5 s to the end (4 fps head sheet). From then on only one tusk is visible. | The brief is not met: the flamingo never turns from the walrus to the cat. Her beak keeps pointing screen right toward the walrus, there is no question-mark neck curve, and her eyes close from about 3.25 s to the end. | The whisper wing is a large, flat, upright fan raised on the walrus side of her face from about 1.5 s. It does not read as a small wing tip cupped beside her beak. At about 1.25 s, as it lifts, its dark tip shows claw-like, finger-like ends.",
-  "status": "waiting owner decision (failed strict QA after 2 tries)"
+  "status": "waiting approval",
+  "video_prompt": "Slow push-in over the cat's shoulder. The flamingo turns her head away from the walrus and toward the cat, then leans her long neck and head in close toward the cat, secretive, as if about to ask her something in confidence, and holds that lean. The walrus in the background does not move at all; his face, both tusks and his body stay exactly the same. Mouths and beaks stay closed. No hands or fingers on any animal. No text. No speech, silent.",
+  "video_note": "g1: flamingo turns from the walrus to the cat and leans in; the walrus far tusk is a short stub from ~3 s (background, small)"
  },
  "27": {
   "start_file": "shots/s27-start.jpg",
@@ -356,12 +361,14 @@
  },
  "28": {
   "start_file": "shots/s28-start.jpg",
-  "start_url": "https://tempfile.aiquickdraw.com/beefadeb/a0943564b2f758ed0bc7ae2b8b2b3b45.png",
+  "start_url": "https://tempfile.aiquickdraw.com/5155b21c/46fd82032b1e3957e81db391b5b9a935.png",
   "video_file": "shots/s28-video.mp4",
-  "video_url": "https://tempfile.aiquickdraw.com/v/0a08b1d26b41d9c3b5dc11fd58ef4e51_0_1798316290.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/102f0f5249d859122ee6c2c931f4fc73_0_1798317337.mp4",
   "video_model": "google/gemini-omni-flash-1-2",
   "qa": "FAIL - The brief is not met: there is no clear, deliberate point straight down. From about 0.3 s to 1.0 s the owl sweeps the raised wing out to the left, then lowers it. From about 1.25 s to the end its open primaries rest on the table top to the left of the pouch. It reads as a wing resting on the table, not a wing tip pointing past the table edge toward the bottom of the frame. | She closes her eyes fully at about 0.75 s, and her lids stay heavier than in the start frame for the rest of the shot. This weakens the knowing look into the lens. | At about 0.5-0.75 s the outstretched wing tip runs off the left edge of the frame, with motion blur.",
-  "status": "waiting owner decision (failed strict QA after 2 tries)"
+  "status": "waiting approval",
+  "video_prompt": "Static camera. The owl keeps looking straight into the lens over her glasses with a calm knowing look and her eyes stay open. Her extended wing, held as one smooth feathered wing tip, makes two short emphatic taps pointing straight down toward the bottom edge of the frame, beside the pouch, then holds pointing down. She gives one small knowing nod. Her other wing stays folded. The pouch does not move. Beak stays closed. No hands or fingers. No text. No speech, silent.",
+  "video_note": "g1: start frame edited so the wing points down beside the pouch; she taps down and holds, looking into the lens"
  },
  "29": {
   "start_file": "shots/s29-start.jpg",
