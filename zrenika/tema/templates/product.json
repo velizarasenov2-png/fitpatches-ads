@@ -130,8 +130,6 @@
         "heading": "Спри умората и паренето в очите, приемайки тази формула, която отново те кара <em>да гледаш света с лекота</em>",
         "bundle_heading": "Купи повече, спести повече",
         "button": "Добави в количката",
-        "quick_button": "Бърза поръчка",
-        "quick_text": "Попълваш име, телефон и адрес за доставка в една форма. Плащаш при получаване.",
         "stick_text": "Zrenika, грижа за очите",
         "stick_button": "Пакети",
         "g_image": "shopify://shop_images/zrenika-icon-shtit.png",
@@ -302,11 +300,100 @@
     },
     "reviews": {
       "type": "zr-reviews",
-      "settings": {
-        "eyebrow": "Реални хора. Спокойна оценка.",
-        "heading": "Изпробвано в ежедневието <em>за очите</em>"
+      "blocks": {
+        "b1": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/zrenika-hora-1.jpg"
+          }
+        },
+        "b2": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/zrenika-hora-2.jpg"
+          }
+        },
+        "b3": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/zrenika-hora-3.jpg"
+          }
+        },
+        "b4": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/zrenika-hora-4.jpg"
+          }
+        },
+        "b5": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/zrenika-hora-5.jpg"
+          }
+        },
+        "b6": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/zrenika-hora-6.jpg"
+          }
+        },
+        "b7": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/zrenika-hora-7.jpg"
+          }
+        },
+        "b8": {
+          "type": "card",
+          "settings": {
+            "icon": "monitor",
+            "title": "Осем часа пред екрана.",
+            "text": "После още два на телефона. Вечер очите парят, все едно си рязал лук."
+          }
+        },
+        "b9": {
+          "type": "card",
+          "settings": {
+            "icon": "sun",
+            "title": "Дълъг път срещу слънцето.",
+            "text": "Присвиваш очи от километър на километър и слизаш от колата с тежки клепачи."
+          }
+        },
+        "b10": {
+          "type": "card",
+          "settings": {
+            "icon": "list",
+            "title": "Дребният шрифт.",
+            "text": "Държиш листовката на една ръка разстояние и пак търсиш по-силна лампа."
+          }
+        },
+        "b11": {
+          "type": "card",
+          "settings": {
+            "icon": "moon",
+            "title": "Книгата остава на нощното.",
+            "text": "Искаше ти се още една глава, но очите се предадоха на втората страница."
+          }
+        }
       },
-      "disabled": true
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+      ],
+      "settings": {
+        "eyebrow": "За кого е Zrenika",
+        "heading": "Направена за ежедневието <em>на очите.</em>",
+        "strip_label": "Хора с опаковка Zrenika"
+      }
     },
     "formula": {
       "type": "zr-formula",
@@ -518,7 +605,7 @@
         "eyebrow": "Честното сравнение",
         "heading": "Защо Zrenika спрямо това, <em>което вече познаваш</em>",
         "us": "Zrenika",
-        "them": "Само лутеин"
+        "them": "Другите"
       }
     },
     "trust": {

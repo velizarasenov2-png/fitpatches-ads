@@ -65,7 +65,16 @@
     var target=document.getElementById('offers'); if(!target||!('IntersectionObserver' in window)){ return; }
     new IntersectionObserver(function(es){ var e=es[0]; el.classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0); }).observe(target);
   }
-  var map={gallery:gallery,buy:buy,tabs:tabs,stick:stick};
+  function cards(root){
+    var row=root.querySelector('[data-row]'), nav=root.querySelector('.zr-revs__nav'); if(!row||!nav){ return; }
+    function fit(){ nav.hidden=row.scrollWidth<=row.clientWidth+2; }
+    fit(); window.addEventListener('resize',fit);
+    nav.querySelectorAll('button').forEach(function(b){ b.addEventListener('click',function(){
+      var step=row.firstElementChild.offsetWidth+16, max=row.scrollWidth-row.clientWidth, x=row.scrollLeft+Number(b.dataset.dir)*step;
+      if(Number(b.dataset.dir)>0&&row.scrollLeft>=max-2){ x=0; } if(Number(b.dataset.dir)<0&&row.scrollLeft<=2){ x=max; }
+      row.scrollTo({left:x}); }); });
+  }
+  var map={cards:cards,gallery:gallery,buy:buy,tabs:tabs,stick:stick};
   function init(scope){ scope.querySelectorAll('[data-zr]').forEach(function(el){ if(!el.zr){ el.zr=1; map[el.dataset.zr](el); } }); }
   // „Завърши поръчката“ във формата на middleware.bg светва, щом всичко задължително е попълнено
   function paint(){
