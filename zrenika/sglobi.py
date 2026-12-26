@@ -76,12 +76,12 @@ def guar(link=''):
     s={'image':I('zrenika-icon-shtit.png'),'eyebrow':'Покупка без риск','heading':'14 дни право на връщане','text':RET+' Без излишни усложнения.','button':'Виж пакетите'}
     if link: s['link']=link
     return sec('zr-guarantee',s,[('perk',{'image':I('zrenika-icon-dostavka.png'),'text':'Бърза доставка'}),('perk',{'image':I('zrenika-icon-kapsuli.png'),'text':'Ясен състав'}),('perk',{'image':I('zrenika-icon-nalojen.png'),'text':'Наложен платеж'})])
-revs=sec('zr-reviews',{'eyebrow':'За кого е Zrenika','heading':'Направена за ежедневието <em>на очите.</em>','strip_label':'Хора с опаковка Zrenika'},
+revs=sec('zr-reviews',{'eyebrow':'Ясно и без изненади','heading':'Направена за ежедневието <em>на очите.</em>','strip_label':'Хора с опаковка Zrenika'},
  [('photo',{'image':I(f'zrenika-hora-{n}.jpg')}) for n in range(1,8)]+[
- ('card',{'icon':'monitor','title':'Осем часа пред екрана.','text':'После още два на телефона. Вечер очите парят, все едно си рязал лук.'}),
- ('card',{'icon':'sun','title':'Дълъг път срещу слънцето.','text':'Присвиваш очи от километър на километър и слизаш от колата с тежки клепачи.'}),
- ('card',{'icon':'list','title':'Дребният шрифт.','text':'Държиш листовката на една ръка разстояние и пак търсиш по-силна лампа.'}),
- ('card',{'icon':'moon','title':'Книгата остава на нощното.','text':'Искаше ти се още една глава, но очите се предадоха на втората страница.'})])
+ ('card',{'icon':'doc','title':'Без гръмки обещания.','text':'Количеството на всяка от шестте съставки е написано на етикета. Виждаш точно какво пиеш.','name':'Състав','note':'Пише на етикета'}),
+ ('card',{'icon':'pill','title':'1 капсула на ден.','text':'Не редиш пет шишенца на масата сутрин. Една капсула с вода и си готов.','name':'Прием','note':'30 капсули за 30 дни'}),
+ ('card',{'icon':'undo','title':'Размислиш ли, връщаш.','text':'Изпращаш неотворената опаковка обратно и си получаваш парите.','name':'Връщане','note':'14 дни от получаването'}),
+ ('card',{'icon':'shield','title':'Първо пакетът, после парите.','text':'Поръчваш сега, а плащаш, когато куриерът ти го подаде на вратата.','name':'Плащане','note':'Наложен платеж'})])
 out('templates/product.json',[('main',main),('pains',pains),('cause',cause()),('care',care),('reviews',revs),('formula',formula),('timeline',time),('compare',cmp),('trust',trust),('faq',faq),('guarantee',guar())])
 L='shopify://products/zrenika'
 hero=sec('zr-hero',{'image':I('zrenika-ezero.jpg'),'heading':'Грижа за очите. <em>Всеки ден.</em>','text':'Лутеин, зеаксантин, черна боровинка, цинк и витамини C и E в една капсула. Цинкът допринася за поддържането на нормално зрение.','button':'Виж пакетите','product':'zrenika'})

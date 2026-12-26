@@ -1,8 +1,22 @@
 {%- assign photos = section.blocks | where: 'type', 'photo' -%}
-{%- assign count = section.blocks.size | minus: photos.size -%}
+{%- assign reviews = section.blocks | where: 'type', 'review' -%}
+{%- comment -%} With at least one real review the cards step aside and the rating is worked out from the reviews. {%- endcomment -%}
+{%- assign shown = section.blocks | where: 'type', 'card' -%}
+{%- assign eyebrow = section.settings.eyebrow -%}
+{%- assign heading = section.settings.heading -%}
+{%- if reviews.size > 0 -%}
+  {%- assign shown = reviews -%}
+  {%- assign eyebrow = section.settings.eyebrow_reviews -%}
+  {%- assign heading = section.settings.heading_reviews -%}
+  {%- assign sum = 0.0 -%}
+  {%- for b in reviews -%}{%- assign sum = sum | plus: b.settings.rating -%}{%- endfor -%}
+  {%- assign average = sum | divided_by: reviews.size | round: 2 -%}
+{%- endif -%}
+{%- assign count = shown.size -%}
 <section class="zr zr-sec zr-life">
   <div class="zr-in zr-life__h">
-    <p class="zr-eye">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2>
+    <p class="zr-eye zr-pill">{{ eyebrow }}</p><h2>{{ heading }}</h2>
+    {%- if reviews.size > 0 -%}<p class="zr-rate">{%- render 'zr-stars', rating: average -%}<b>{{ average | append: '' | replace: '.', ',' }}</b> · {{ reviews.size }} {% if reviews.size == 1 %}отзив{% else %}отзива{% endif %}</p>{%- endif -%}
   </div>
   {%- if photos.size > 0 -%}
     <div class="zr-strip" tabindex="0" role="group" aria-label="{{ section.settings.strip_label | escape }}">
@@ -15,12 +29,23 @@
   {%- if count > 0 -%}
     <div class="zr-in" data-zr="cards">
       <ul class="zr-revs" role="list" data-row tabindex="0">
-        {%- for b in section.blocks -%}
-          {%- if b.type == 'review' -%}
-            <li {{ b.shopify_attributes }}><h3>{{ b.settings.title }}</h3><p>{{ b.settings.text }}</p>{%- if b.settings.name != blank -%}<p class="zr-revs__n">{{ b.settings.name }}</p>{%- endif -%}</li>
-          {%- elsif b.type == 'card' -%}
-            <li {{ b.shopify_attributes }}>{%- render 'zr-icon', name: b.settings.icon -%}<h3>{{ b.settings.title }}</h3><p>{{ b.settings.text }}</p></li>
-          {%- endif -%}
+        {%- for b in shown -%}
+          <li {{ b.shopify_attributes }}>
+            {%- if b.type == 'review' -%}
+              <p class="zr-rate">{%- assign r = b.settings.rating | append: '' | replace: '.', ',' -%}<b>{{ r }}{% unless r contains ',' %},0{% endunless %}</b>{%- render 'zr-stars', rating: b.settings.rating -%}</p>
+              <blockquote><h3>„{{ b.settings.title }}</h3><p>{{ b.settings.text }}“</p></blockquote>
+            {%- else -%}
+              {%- render 'zr-icon', name: b.settings.icon -%}<h3>{{ b.settings.title }}</h3><p>{{ b.settings.text }}</p>
+            {%- endif -%}
+            <div class="zr-revs__f">
+              {%- if b.settings.name != blank -%}<p class="zr-revs__n">{{ b.settings.name }}</p>{%- endif -%}
+              {%- if b.type == 'card' and b.settings.note != blank -%}
+                <p class="zr-revs__v"><i>{%- render 'zr-icon', name: 'check', size: 11, stroke: 3.4 -%}</i>{{ b.settings.note }}</p>
+              {%- elsif b.type == 'review' and b.settings.verified -%}
+                <p class="zr-revs__v"><i>{%- render 'zr-icon', name: 'check', size: 11, stroke: 3.4 -%}</i>Верифициран купувач</p>
+              {%- endif -%}
+            </div>
+          </li>
         {%- endfor -%}
       </ul>
       {%- if count > 1 -%}
@@ -30,5 +55,5 @@
   {%- endif -%}
 </section>
 {% schema %}
-{"name":"Zrenika: хора и отзиви","class":"section","settings":[{"type":"text","id":"eyebrow","label":"Малък ред"},{"type":"inline_richtext","id":"heading","label":"Заглавие"},{"type":"text","id":"strip_label","label":"Описание на лентата (за екранни четци)","default":"Хора с опаковка Zrenika"}],"blocks":[{"type":"photo","name":"Снимка в лентата","settings":[{"type":"image_picker","id":"image","label":"Снимка"}]},{"type":"review","name":"Отзив от клиент","settings":[{"type":"text","id":"title","label":"Първо изречение"},{"type":"textarea","id":"text","label":"Текст","info":"Само истински отзиви от клиенти"},{"type":"text","id":"name","label":"Име"}]},{"type":"card","name":"Карта с икона","settings":[{"type":"select","id":"icon","label":"Икона","default":"eye","options":[{"value":"eye","label":"Око"},{"value":"monitor","label":"Екран"},{"value":"sun","label":"Слънце"},{"value":"moon","label":"Луна"},{"value":"clock","label":"Час"},{"value":"list","label":"Списък"},{"value":"doc","label":"Етикет"},{"value":"droplet","label":"Капка"}]},{"type":"text","id":"title","label":"Заглавие"},{"type":"textarea","id":"text","label":"Текст"}]}],"presets":[{"name":"Zrenika: хора и отзиви"}]}
+{"name": "Zrenika: хора и отзиви", "class": "section", "settings": [{"type": "text", "id": "eyebrow", "label": "Малък ред"}, {"type": "inline_richtext", "id": "heading", "label": "Заглавие"}, {"type": "text", "id": "eyebrow_reviews", "label": "Малък ред, когато има отзиви", "default": "Отзиви от клиенти"}, {"type": "inline_richtext", "id": "heading_reviews", "label": "Заглавие, когато има отзиви", "default": "Изпробвано в ежедневието за очите."}, {"type": "text", "id": "strip_label", "label": "Описание на лентата (за екранни четци)", "default": "Хора с опаковка Zrenika"}], "blocks": [{"type": "photo", "name": "Снимка в лентата", "settings": [{"type": "image_picker", "id": "image", "label": "Снимка"}]}, {"type": "review", "name": "Отзив от клиент", "settings": [{"type": "range", "id": "rating", "label": "Оценка от клиента", "min": 1, "max": 5, "step": 0.1, "default": 5}, {"type": "text", "id": "title", "label": "Първо изречение"}, {"type": "textarea", "id": "text", "label": "Текст", "info": "Само истински отзиви от клиенти"}, {"type": "text", "id": "name", "label": "Име"}, {"type": "checkbox", "id": "verified", "label": "Верифициран купувач", "info": "Включи само ако има поръчка от този човек", "default": false}]}, {"type": "card", "name": "Карта с икона", "settings": [{"type": "select", "id": "icon", "label": "Икона", "default": "eye", "options": [{"value": "eye", "label": "Око"}, {"value": "monitor", "label": "Екран"}, {"value": "sun", "label": "Слънце"}, {"value": "moon", "label": "Луна"}, {"value": "clock", "label": "Час"}, {"value": "list", "label": "Списък"}, {"value": "doc", "label": "Етикет"}, {"value": "droplet", "label": "Капка"}]}, {"type": "text", "id": "title", "label": "Заглавие"}, {"type": "textarea", "id": "text", "label": "Текст"}, {"type": "text", "id": "name", "label": "Удебелен ред долу"}, {"type": "text", "id": "note", "label": "Ред с отметка"}]}], "presets": [{"name": "Zrenika: хора и отзиви"}]}
 {% endschema %}
