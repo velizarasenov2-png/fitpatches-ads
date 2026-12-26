@@ -1,0 +1,30 @@
+{%- comment -%}
+  Плъзгаща количка. Всички шишета се показват като един ред: „+“ / „−“ сменят броя, а количката се пренарежда
+  с реалните варианти (3 шишета = вариантът с 3, 4 = 3 + 1). Middleware.bg слага своя бутон след линка към /checkout.
+  product, s (настройките на секцията)
+{%- endcomment -%}
+<div class="zr zr-dr" id="zrDrawer" aria-hidden="true" data-count="{{ cart.item_count }}">
+  <div class="zr-dr__ov" data-close></div>
+  <aside class="zr-dr__panel" role="dialog" aria-modal="true" aria-labelledby="zrDrawerT">
+    <div class="zr-dr__head"><p class="zr-dr__t" id="zrDrawerT" data-title aria-live="polite">Количка</p><button class="zr-dr__x" type="button" data-close aria-label="Затвори количката">{%- render 'zr-icon', name: 'x', size: 30, stroke: 2.4 -%}</button></div>
+    <div class="zr-dr__bar" data-bar hidden><p data-bar-txt aria-live="polite"></p><div class="zr-dr__track"><span class="zr-dr__fill" data-fill></span><span data-marks></span></div></div>
+    <div class="zr-dr__body" data-items></div>
+    <div class="zr-dr__foot">
+      <p class="zr-dr__row zr-dr__row--save" data-saverow hidden><span>Отстъпка</span><b data-save></b></p>
+      <p class="zr-dr__row"><span>Общо</span><b data-total></b></p>
+      <p class="zr-msg" data-err role="status"></p>
+      <a class="zr-dr__go" href="/checkout">{{ s.cart_button | default: 'Преминаване към плащане' }}</a>
+      <ul class="zr-dr__badges" role="list"><li>{%- render 'zr-icon', name: 'bag', size: 22 -%}Наложен платеж</li><li>{%- render 'zr-icon', name: 'undo', size: 22 -%}14 дни връщане</li></ul>
+    </div>
+  </aside>
+</div>
+<script type="application/json" id="zrDrawerData">
+{"name":{{ product.title | json }},"tiers":[
+{%- for v in product.variants -%}
+  {%- assign n = v.title | split: ' ' | first | plus: 0 -%}
+  {%- assign gift = 0 -%}{%- if n == 3 -%}{%- assign gift = s.gift_3 -%}{%- elsif n == 5 -%}{%- assign gift = s.gift_5 -%}{%- endif -%}
+  {%- assign pic = s.image_1 -%}{%- if n == 3 -%}{%- assign pic = s.image_3 -%}{%- elsif n == 5 -%}{%- assign pic = s.image_5 -%}{%- endif -%}
+  {"id":{{ v.id }},"packs":{{ n }},"gift":{{ gift | default: 0 }},"price":{{ v.price }},"old":{{ v.compare_at_price | default: v.price }},"img":"{% if pic != blank %}{{ pic | image_url: width: 240 }}{% endif %}"}{%- unless forloop.last -%},{%- endunless -%}
+{%- endfor -%}]}
+</script>
+<script src="{{ 'zr-cart.js' | asset_url }}" defer></script>

@@ -1,9 +1,25 @@
 {%- comment -%}
   Поръчка с наложен платеж през middleware.bg. Скриптът е отделен за всеки магазин:
-  линкът се слага в Настройки на темата > Zrenika: поръчка (Middleware). Празно = нормално плащане в Shopify.
+  линкът се слага в секцията „Zrenika: горе“ (поле „Скрипт от Middleware“) и идва тук като url. Празно = нормално плащане в Shopify.
   Скриптът сам поема бутона „Към плащане“ в количката и отваря формата си.
 {%- endcomment -%}
-{%- if settings.mw_url contains 'co.middleware.bg/' -%}
-  {%- assign mw = settings.mw_url | split: 'co.middleware.bg' | last | split: '"' | first | split: "'" | first | split: '>' | first | strip -%}
+{%- if url contains 'co.middleware.bg/' -%}
+  {%- assign mw = url | split: 'co.middleware.bg' | last | split: '"' | first | split: "'" | first | split: '>' | first | strip -%}
   <script src="https://co.middleware.bg{{ mw | escape }}" defer></script>
+  <script>
+  // след поръчка middleware.bg праща към страницата на Shopify с номера; сменяме я с /pages/thank-you
+  (function(){
+    function fix(d){
+      if(typeof d!=='string'||d.indexOf('order_status_url')<0){ return d; }
+      try{ var o=JSON.parse(d); if(!o||!o.order_status_url){ return d; }
+        var v=new URLSearchParams(location.search).get('preview_theme_id');
+        o.order_status_url='/pages/thank-you?ok=1'+(v?'&preview_theme_id='+encodeURIComponent(v):''); return JSON.stringify(o); }catch(e){ return d; }
+    }
+    function hook(){ [window.jQuery,window.$].forEach(function(q){
+      if(!q||!q.ajaxPrefilter||q.zrThanks){ return; } q.zrThanks=true;
+      q.ajaxPrefilter(function(s){ if(String(s.url||'').indexOf('/shopify/co/co.php')<0){ return; } var f=s.dataFilter; s.dataFilter=function(d,t){ return fix(f?f(d,t):d); }; });
+    }); }
+    hook(); setInterval(hook,500);
+  })();
+  </script>
 {%- endif -%}

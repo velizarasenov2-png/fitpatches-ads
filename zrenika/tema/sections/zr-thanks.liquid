@@ -1,0 +1,10 @@
+<section class="zr zr-sec zr-ty"><div class="zr-ty__in">
+  <span class="zr-ty__ok">{%- render 'zr-icon', name: 'check', size: 38, stroke: 2.6 -%}</span>
+  <h1>{{ section.settings.heading }}</h1>
+  <p class="zr-ty__txt">{{ section.settings.text }}</p>
+  {%- if section.blocks.size > 0 -%}<ul role="list">{%- for b in section.blocks -%}<li {{ b.shopify_attributes }}>{%- render 'zr-icon', name: b.settings.icon, size: 26 -%}<p><b>{{ b.settings.title }}</b>{{ b.settings.text }}</p></li>{%- endfor -%}</ul>{%- endif -%}
+  {%- if section.settings.button != blank -%}<a class="zr-btn zr-btn--auto" href="{{ routes.root_url }}">{{ section.settings.button }}</a>{%- endif -%}
+</div></section>
+{% schema %}
+{"name":"Zrenika: благодарим","class":"section","settings":[{"type":"inline_richtext","id":"heading","label":"Заглавие","default":"Благодарим ти за поръчката!"},{"type":"inline_richtext","id":"text","label":"Текст"},{"type":"text","id":"button","label":"Бутон"}],"blocks":[{"type":"step","name":"Ред","settings":[{"type":"select","id":"icon","label":"Икона","default":"clock","options":[{"value":"clock","label":"Час"},{"value":"bag","label":"Пакет"},{"value":"pill","label":"Капсула"},{"value":"shield","label":"Щит"},{"value":"check","label":"Отметка"}]},{"type":"text","id":"title","label":"Удебелено"},{"type":"text","id":"text","label":"Текст"}]}],"presets":[{"name":"Zrenika: благодарим"}]}
+{% endschema %}
