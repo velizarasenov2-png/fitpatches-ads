@@ -225,7 +225,7 @@
   "start_file": "shots/s13-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/3f31ca25/9a4339c54c36dcbfeca24c50d483b4ad.png",
   "start_model": "kie.ai nano-banana-3, 2K (6 credits) - cheap-model test",
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s13-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/v/ad6a970675580aaf3e8cbae573d1cf6e_0_1798309002.mp4",
   "video_model": "kie.ai google/gemini-omni-flash-1-2, first frame, 5 s, 1080p (50 credits); audio removed",
@@ -236,6 +236,19 @@
   "start_file": "shots/s15-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/058ff928/e9472b491c4aaaf24ba271a7317f46e7.png",
   "start_model": "nano-banana-3 2K",
+  "status": "video waiting approval",
+  "video_file": "shots/s15-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/e0bf7f25c643be5e29a7108e8dfea523_0_1798309145.mp4",
+  "video_model": "gemini-omni-flash-1-2, first frame, 4 s, 720p (36 credits); audio removed",
+  "video_prompt": "Static camera inside the wall cabinet. On her toes, the cat presses the yellow-cap bottle between both paws, draws it out and drops onto her heels; her ears turn first, then she turns toward screen right and holds the bottle out; holds still for the last second. She is silent. Her mouth stays closed. Round cat paws, no fingers. The bottle label stays blank. No speech, silent."
+ },
+ "16": {
+  "start_file": "shots/s16-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/3d7b98b0/ad91524a7047050142cd391c555c7404.png",
+  "start_model": "nano-banana-3 2K",
+  "start_rejected": [
+   "t1: the wing wraps the bottle like a feathered hand, framing too wide"
+  ],
   "status": "start frame waiting approval"
  }
 }
