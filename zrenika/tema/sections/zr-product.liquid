@@ -67,6 +67,10 @@
               {%- endif -%}{%- endfor -%}
             </fieldset>
             <button class="zr-btn" type="submit">{{ section.settings.button }}</button>
+            {%- if section.settings.quick_button != blank -%}
+              <button class="zr-btn zr-btn--line" type="button" data-quick>{{ section.settings.quick_button }}</button>
+              {%- if section.settings.quick_text != blank -%}<p class="zr-quick">{{ section.settings.quick_text }}</p>{%- endif -%}
+            {%- endif -%}
             <p class="zr-msg" data-msg role="status"></p>
           </form>
           </div>
@@ -108,6 +112,8 @@
 {"type":"inline_richtext","id":"heading","label":"Заглавие (H1)"},
 {"type":"text","id":"bundle_heading","label":"Заглавие над пакетите","default":"Купи повече, спести повече"},
 {"type":"text","id":"button","label":"Бутон","default":"Добави в количката"},
+{"type":"text","id":"quick_button","label":"Бърза поръчка: бутон","info":"Празно = скрит"},
+{"type":"text","id":"quick_text","label":"Бърза поръчка: текст"},
 {"type":"text","id":"stick_text","label":"Мобилна лента: текст","default":"Zrenika"},
 {"type":"text","id":"stick_button","label":"Мобилна лента: бутон","default":"Пакети"},
 {"type":"header","content":"Карта под бутона"},

@@ -14,6 +14,23 @@
     var form=root.querySelector('form'), price=root.querySelector('[data-price]'), msg=root.querySelector('[data-msg]');
     if(!form){ return; }
     form.addEventListener('change',function(e){ if(e.target.name==='id' && price){ price.innerHTML=e.target.closest('[data-opt]').querySelector('template').innerHTML; } });
+    var quick=form.querySelector('[data-quick]');
+    if(quick){ quick.addEventListener('click',function(){
+      if(quick.getAttribute('aria-disabled')==='true'){ return; }
+      var id=new FormData(form).get('id'), H={'Content-Type':'application/json','Accept':'application/json'};
+      quick.setAttribute('aria-disabled','true'); msg.textContent='';
+      fetch('/cart/clear.js',{method:'POST',headers:H})
+      .then(function(){ return fetch(form.dataset.add,{method:'POST',headers:H,body:JSON.stringify({items:[{id:Number(id),quantity:1}],sections:'cart-drawer,cart-icon-bubble',sections_url:location.pathname})}); })
+      .then(function(r){ return r.json().then(function(d){ if(!r.ok){ throw new Error(d.description||d.message||''); } return d; }); })
+      .then(function(d){
+        quick.removeAttribute('aria-disabled');
+        if(!window.mw_key){ location.href=form.dataset.cart; return; }
+        refresh(d.sections||{});
+        // middleware.bg отваря формата си при клик върху бутон с name="checkout"
+        var go=document.createElement('button'); go.type='button'; go.name='checkout'; go.hidden=true; document.body.appendChild(go); go.click(); go.remove();
+      })
+      .catch(function(err){ quick.removeAttribute('aria-disabled'); msg.textContent=(err&&err.message)||form.dataset.err; });
+    }); }
     form.addEventListener('submit',function(e){
       e.preventDefault();
       var btn=form.querySelector('[type=submit]'); if(btn.getAttribute('aria-disabled')==='true'){ return; }
@@ -29,6 +46,13 @@
       .catch(function(err){ btn.removeAttribute('aria-disabled'); msg.textContent=(err&&err.message)||form.dataset.err; });
     });
   }
+  function refresh(s){
+    [['cart-drawer','#CartDrawer'],['cart-icon-bubble','#cart-icon-bubble']].forEach(function(x){
+      var to=document.querySelector(x[1]); if(!to||!s[x[0]]){ return; }
+      var doc=new DOMParser().parseFromString(s[x[0]],'text/html'), from=doc.querySelector(x[1])||doc.querySelector('.shopify-section'); if(from){ to.innerHTML=from.innerHTML; }
+    });
+    var d=document.querySelector('cart-drawer'); if(d){ d.classList.remove('is-empty'); }
+  }
   function tabs(root){
     var bs=[].slice.call(root.querySelectorAll('[role=tab]'));
     function sel(i,f){ bs.forEach(function(b,k){ var on=k===i; b.setAttribute('aria-selected',on?'true':'false'); b.tabIndex=on?0:-1; document.getElementById(b.getAttribute('aria-controls')).hidden=!on; }); if(f){ bs[i].focus(); } }
@@ -43,6 +67,14 @@
   }
   var map={gallery:gallery,buy:buy,tabs:tabs,stick:stick};
   function init(scope){ scope.querySelectorAll('[data-zr]').forEach(function(el){ if(!el.zr){ el.zr=1; map[el.dataset.zr](el); } }); }
+  // „Завърши поръчката“ във формата на middleware.bg светва, щом всичко задължително е попълнено
+  function paint(){
+    var m=document.getElementById('mw-modal'), go=m&&m.querySelector('.mw-complete-button'); if(!go){ return; }
+    var req=[].slice.call(m.querySelectorAll('input[required],select[required],textarea[required]')), ph=m.querySelector('#mw-phone');
+    var ok=req.length>0&&req.every(function(f){ return (f.value||'').trim(); })&&(!ph||ph.value.replace(/\D/g,'').length>=9);
+    go.classList.toggle('zr-ready',ok);
+  }
+  if(document.querySelector('script[src*="co.middleware.bg"]')){ setInterval(paint,500); }
   init(document);
   document.addEventListener('shopify:section:load',function(e){ init(e.target); });
 })();

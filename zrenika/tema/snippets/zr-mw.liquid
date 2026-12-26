@@ -1,0 +1,9 @@
+{%- comment -%}
+  Поръчка с наложен платеж през middleware.bg. Скриптът е отделен за всеки магазин:
+  линкът се слага в Настройки на темата > Zrenika: поръчка (Middleware). Празно = нормално плащане в Shopify.
+  Скриптът сам поема бутона „Към плащане“ в количката и отваря формата си.
+{%- endcomment -%}
+{%- if settings.mw_url contains 'co.middleware.bg/' -%}
+  {%- assign mw = settings.mw_url | split: 'co.middleware.bg' | last | split: '"' | first | split: "'" | first | split: '>' | first | strip -%}
+  <script src="https://co.middleware.bg{{ mw | escape }}" defer></script>
+{%- endif -%}
