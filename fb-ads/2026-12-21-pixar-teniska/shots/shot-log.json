@@ -272,7 +272,7 @@
   "start_rejected": [
    "t1: rectangular table (the table is round in 12-13)"
   ],
-  "status": "video waiting approval",
+  "status": "approved (start frame and video)",
   "video_file": "shots/s18-video.mp4",
   "video_url": "https://tempfile.aiquickdraw.com/v/2f98df847bff4b52016ae81a7b33cbb9_0_1798312581.mp4",
   "video_model": "gemini-omni-flash-1-2, first frame, 4 s, 720p (36 credits); audio removed",
@@ -282,6 +282,16 @@
   "start_file": "shots/s20-start.jpg",
   "start_url": "https://tempfile.aiquickdraw.com/105c74ab/0ab9493719dd3010f79c15a2e38e7604.png",
   "start_model": "nano-banana-3 edit of the approved shot 11 frame (same framing)",
+  "status": "video waiting approval",
+  "video_file": "shots/s20-video.mp4",
+  "video_url": "https://tempfile.aiquickdraw.com/v/e64f691a175d45887b10fb2f7d870c3a_0_1798312874.mp4",
+  "video_model": "gemini-omni-flash-1-2, first frame, 3 s, 720p (27 credits); audio removed",
+  "video_prompt": "Static camera inside the fridge. With one paw the cat pulls the door fully open, its dark edge sliding out of frame left; cold light brightens on her face; she lowers the paw and calmly looks over the shelves; holds still for the last second. She is silent. Her mouth stays closed. Round cat paws, no fingers. No speech, silent."
+ },
+ "21": {
+  "start_file": "shots/s21-start.jpg",
+  "start_url": "https://tempfile.aiquickdraw.com/fe6ba283/e4d8145a96f8ac9a6d277cc68981be05.png",
+  "start_model": "nano-banana-3 2K",
   "status": "start frame waiting approval"
  }
 }
