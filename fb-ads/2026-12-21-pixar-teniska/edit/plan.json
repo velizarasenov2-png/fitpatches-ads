@@ -102,7 +102,7 @@
    "clip_len": 4.208333,
    "speed": 1.0,
    "held_s": 0.0,
-   "fx": "lin"
+   "fx": "punchlin"
   },
   {
    "id": "09",
