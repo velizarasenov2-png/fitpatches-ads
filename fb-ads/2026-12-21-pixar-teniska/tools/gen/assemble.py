@@ -1,8 +1,11 @@
 import json,re,sys
 sys.path.insert(0,'.')
 import kie
-S='/tmp/claude-0/s/214608072725/scratchpad/pixar/'
-B='/home/user/fitpatches-ads/fb-ads/2026-12-21-pixar-teniska/'
+import os
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+S=str(HERE.parent)+os.sep
+B=str(HERE.parents[1])+os.sep
 STYLE=json.load(open(S+'v4/result_fixed.json'))['style'].strip()
 bible=json.load(open(S+'v6/bible_fixed.json'))
 refs=json.load(open(B+'ref/refs.json'))
@@ -20,13 +23,13 @@ def fill(text):
     left=re.findall(r'\{[A-Z_]+\}',text)
     assert not left,left
     return text
-LOCSHEET='loc/urls.json'
+LOCSHEET=str(HERE/'loc'/'urls.json')
 def loc_url(key):
     try: u=json.load(open(LOCSHEET))
     except FileNotFoundError: u={}
     return u.get(key)
 def make_loc_sheet(key,time,hue,accent,surface,animals):
-    T=open('loc_tmpl.txt').read()
+    T=open(HERE/'loc_tmpl.txt').read()
     d=LOC[key]['descriptor'].rstrip('.')
     p=(T.replace('[LOCATION DESCRIPTOR]',d).replace('[time of day]',time).replace('[hue]',hue).replace('[color]',accent)
         .replace('the main surface where the action happens',surface).replace('[the animals who use it]',animals))

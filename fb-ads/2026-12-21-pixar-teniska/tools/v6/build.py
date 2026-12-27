@@ -1,6 +1,9 @@
 import json,re
-S='/tmp/claude-0/s/214608072725/scratchpad/pixar/'
-B='/home/user/fitpatches-ads/fb-ads/2026-12-21-pixar-teniska/'
+import os
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+S=str(HERE.parent)+os.sep
+B=str(HERE.parents[1])+os.sep
 REP=[('on the fur beside her navel','on the outer side of her upper arm just below the shoulder'),
  ("on the fur beside the cat's navel","on the outer side of the cat's upper arm just below the shoulder"),
  ("beside the cat's navel","on the cat's upper arm"),("beside her navel","on her upper arm"),("beside Desi's navel","on Desi's upper arm"),

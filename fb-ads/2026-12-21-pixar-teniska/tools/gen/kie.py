@@ -1,6 +1,7 @@
-import json,sys,time,subprocess,urllib.request
+import json,sys,time,subprocess,urllib.request,os
 API='https://api.kie.ai/api/v1/jobs'
-H={'Authorization':'Bearer dummy','Content-Type':'application/json'}
+# Locally set KIE_API_KEY in the environment; in the Claude cloud the proxy injects it ('dummy').
+H={'Authorization':'Bearer '+os.environ.get('KIE_API_KEY','dummy'),'Content-Type':'application/json'}
 def req(url,data=None):
     r=urllib.request.Request(url,data=json.dumps(data).encode() if data is not None else None,headers=H,method='POST' if data is not None else 'GET')
     return json.loads(urllib.request.urlopen(r,timeout=60).read())

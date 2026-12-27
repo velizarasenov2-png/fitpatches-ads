@@ -1,15 +1,19 @@
 import json, subprocess, math, sys
+import os
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+B = os.environ.get('PIXAR_DIR') or str(next(p for p in [HERE, *HERE.parents] if (p / 'shots').is_dir() and (p / 'audio').is_dir()))
+OUT = os.environ.get('PIXAR_OUT') or os.path.join(B, 'edit', 'out')
+os.makedirs(OUT, exist_ok=True)
 import numpy as np, cv2
 
-S = '/tmp/claude-0/s/214608072725/scratchpad'
-B = '/home/user/fitpatches-ads/fb-ads/2026-12-21-pixar-teniska'
 VOICE = B + '/audio/glas-desi-1.10x-v2.mp3'
 FPS = 24
 OW, OH = 1080, 1920
 LEAD = 0.06          # cut this much before the first word of the line
 TAIL = 0.6           # hold after the last word
 
-starts = json.load(open(S + '/edit/shot_starts.json'))
+starts = json.load(open(os.path.join(B, 'edit', 'shot_starts.json')))
 ids = sorted(starts, key=lambda k: starts[k])
 vdur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', VOICE],
                             capture_output=True, text=True).stdout)
@@ -68,7 +72,7 @@ plan = []
 enc = subprocess.Popen(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24',
                         '-s', f'{OW}x{OH}', '-r', str(FPS), '-i', '-', '-vf', 'unsharp=5:5:0.35',
                         '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p',
-                        S + '/edit/video_only.mp4'], stdin=subprocess.PIPE)
+                        os.path.join(OUT, 'video_only.mp4')], stdin=subprocess.PIPE)
 
 for k, sid in enumerate(ids):
     clip = f'{B}/shots/s{sid}-video.mp4'
@@ -114,5 +118,5 @@ for k, sid in enumerate(ids):
     print(sid, f'start {n0/FPS:6.2f} len {L:5.2f} clip {D:4.2f} speed {r:.2f} hold {held:.2f}', flush=True)
 
 enc.stdin.close(); enc.wait()
-json.dump({'cuts': [c / FPS for c in cuts], 'plan': plan, 'total': total / FPS}, open(S + '/edit/plan.json', 'w'), indent=1)
+json.dump({'cuts': [c / FPS for c in cuts], 'plan': plan, 'total': total / FPS}, open(os.path.join(OUT, 'plan.json'), 'w'), indent=1)
 print('total', total / FPS)

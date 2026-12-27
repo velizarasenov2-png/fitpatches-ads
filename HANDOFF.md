@@ -1,48 +1,45 @@
 # HANDOFF: FitPatches реклами, видео „Бях с тениска“ (Pixar животни, 2:00)
 
-Този файл е за нов чат на Claude Code, който не помни нищо от досегашната работа. Тук е всичко, което сме правили, как сме го правили, правилата на собственика и точно докъде сме стигнали. Последно обновен: 2026-12-27, около 08:30 UTC. Проверен срещу файловете, git, kie.ai и Google документа и допълнен около 08:55 UTC.
+Този файл е за нов чат на Claude Code, **пуснат локално на компютъра на собственика** (в локална папка, не в облака на Claude), който не помни нищо от досегашната работа. Тук е всичко, което сме правили, как сме го правили, правилата на собственика и точно докъде сме стигнали. Последно обновен: 2026-12-27. Досегашната работа е правена в облачна сесия; разликите при локалната работа са в раздел 0.
 
 Технически имена, id-та, пътища и команди са оставени както са. Където нещо не е сигурно, е отбелязано с „(несигурно)“.
 
 ---
 
-## 0. Как да започнеш
+## 0. Как да започнеш (локално, на компютъра на собственика)
 
-1. **Репото е `/home/user/fitpatches-ads`.** Работният клон е **`claude/vigilant-noether-gc4r5l`**. Новият чат може да тръгне на `main`, затова първо:
+1. **Файловете.** Всичко е в GitHub репото `velizarasenov2-png/fitpatches-ads`, клон **`claude/vigilant-noether-gc4r5l`** (в `main` видеото го няма). Ако папката още няма файловете, изтегли само текущото състояние, без 2,3 GB история (около 390 MB, 320 файла):
    ```bash
-   cd /home/user/fitpatches-ads
-   git fetch origin claude/vigilant-noether-gc4r5l
-   git checkout claude/vigilant-noether-gc4r5l
-   git pull origin claude/vigilant-noether-gc4r5l
-   git log --oneline -5      # HEAD трябва да е commit-ът с HANDOFF.md или по-нов
+   git clone --depth 1 --branch claude/vigilant-noether-gc4r5l https://github.com/velizarasenov2-png/fitpatches-ads.git fitpatches-ads
+   cd fitpatches-ads
    ```
-   - `main` е на 68 commit-а назад и **няма видео работата**. Клонът съдържа всичко от `main`, плюс още. Не мърджвай в `main` без изрично „качи го в main“ от собственика.
-   - В `main` има и 12 commit-а, които ги няма в историята на клона (`git rev-list --count HEAD..origin/main` = 12). По съдържание те вече са в клона: 10 са еднакви по patch (`git cherry`), а `502fe9d` и `16b2c5e` са изместени от по-нови версии. Ако някога се мърджва, очаквай дребни конфликти. Общата база е `ee31abc`.
-   - `.git` е около 2,3 GB. Ако трябва ново клониране: `git clone --filter=blob:none --single-branch --branch claude/vigilant-noether-gc4r5l <URL от git remote get-url origin>`.
-   - Commit и push само в този клон. Push-а го повтаряй до 4 пъти с backoff, ако се провали.
-2. **Прочети `CLAUDE.md`.** Това са постоянните правила на собственика. Те важат над всичко в този файл. Обобщението им е в раздел 3.
-3. **Прочети работния Google документ „Бях с тениска“** (id `1MAaOto27KxPzGO86psQk0tcrSG6llKL94zRs51BOBeE`). Той е голям (около 447K знака JSON), затова го чети таб по таб или с jq от записания файл, никога целия в контекста. Табовете са в раздел 4.4.
-4. **Провери баланса в kie.ai:**
+   - Нужен е вход в GitHub на компютъра (Git Credential Manager, `gh auth login` или GitHub Desktop). Ако не стане, кажи на собственика с едно изречение какво да направи.
+   - Ако папката вече е клонирана: `git pull`.
+   - Работи от корена на репото: там е `CLAUDE.md` и той се зарежда сам.
+2. **Правила и скилове.** `CLAUDE.md` е постоянният правилник на собственика (раздел 3). Скилът `pixar-animals-style` е в `.claude/skills/` и идва с репото. Plugin скиловете (`sop-kopi`, `copy-masters` и др., раздел 4.8) идват от акаунта в claude.ai, ако Claude Code е влязъл с него. Провери, че `sop-kopi` е наличен, преди да пишеш копи.
+3. **Памет за следващите локални чатове.** Направи в корена `CLAUDE.local.md` (добави го в `.gitignore`), кратко, до около 60 реда:
+   - най-важното от раздел 1 (как да общуваш), 3.2 (допълнителните правила) и 7 (докъде сме);
+   - ред: „Пълната история и всички подробности са в `HANDOFF.md`. Прочети съответния раздел, преди да работиш по видеото или рекламите.“
+   - Не импортирай целия `HANDOFF.md` с `@`, защото е дълъг. Обновявай `CLAUDE.local.md` и раздел 7 на `HANDOFF.md`, когато нещо се промени.
+4. **Ключът за kie.ai.** В облака проксито слагаше ключа само и затова навсякъде пише `Bearer dummy`. Локално го няма:
+   - собственикът взима ключа от kie.ai (страницата API Key) и го слага като променлива на средата **`KIE_API_KEY`**: Windows `setx KIE_API_KEY "<ключ>"` (после нов терминал), Mac/Linux `export KIE_API_KEY="<ключ>"` в `~/.zshrc` или `~/.bashrc`;
+   - `tools/gen/kie.py` вече го чете оттам; в curl ползвай `-H "Authorization: Bearer $KIE_API_KEY"`;
+   - никога не записвай ключа във файл, не го commit-вай и не го показвай в чата.
+5. **Конекторите** (Google Docs, Google Drive, ElevenLabs, Meta Ads, Shopify, Firecrawl, Gmail и др.) идват от акаунта в claude.ai. Локално се появяват, ако Claude Code е влязъл със същия акаунт. Провери с `/mcp`. Ако липсва нужен конектор, кажи на собственика да го включи в claude.ai → Settings → Connectors. Без Google Docs конектора документът „Бях с тениска“ не може да се чете и редактира.
+6. **Програми на компютъра:** Git, Python 3.10+, ffmpeg (с ffprobe).
+   - Windows: `winget install Git.Git Python.Python.3.12 Gyan.FFmpeg`; Mac: `brew install git python ffmpeg`.
+   - После в корена на репото:
    ```bash
-   curl -s https://api.kie.ai/api/v1/chat/credit -H "Authorization: Bearer dummy"
+   python -m venv .venv
+   # Windows: .venv\Scripts\pip ...   Mac/Linux: .venv/bin/pip ...
+   .venv/bin/pip install faster-whisper opencv-python-headless numpy pillow shapely
    ```
-   - Проксито на облачната среда `ads` слага истинския ключ. Затова в скриптовете стои `Bearer dummy`.
-   - Ако новият чат НЕ е в облачната среда `ads` (например е локален), проксито няма да сложи ключ. Тогава ключът трябва да дойде от собственика като env променлива и `kie.py` да го чете оттам. Никога не го пиши в файл и не го commit-вай.
-   - Последен проверен баланс: **6204.75 кредита** (27.12, проверено пак около 08:50 UTC).
-5. **Прегледай скиловете и конекторите** (раздел 4). Задължително е `sop-kopi` за всяко копи и `pixar-animals-style` за видеото. Прегледай и предишните сесии: `claude-code-remote` → `list_sessions` (раздел 4.9).
-6. **Скриптовете на проекта са в репото:**
-   - `fb-ads/2026-12-21-pixar-teniska/tools/gen/`: генериране (kie.ai)
-   - `fb-ads/2026-12-21-pixar-teniska/tools/v6/`: финалните промптове и библия
-   - `fb-ads/2026-12-21-pixar-teniska/edit/` (и копие в `tools/edit/`): монтаж
-   - **Внимание:** скриптовете са писани в scratchpad на стария чат. В тях са твърдо зашити пътища `/tmp/claude-0/s/214608072725/scratchpad/...`, които в новия чат няма да съществуват. Трябва да ги пренасочиш (раздел 9.3).
-   - `tools/` и `HANDOFF.md` са commit-нати в клона на 27.12. `tools/gen/kie.py` съдържа само `Bearer dummy`, проверено, без истински ключ. Проверено пак на 27.12 около 08:50: в целия `tools/` няма ключ или токен, а `kie_upload.py` ползва същия хедър от `kie.py`.
-7. **Python среда.** Системният python има Pillow и shapely, но няма cv2 и faster_whisper. ffmpeg 6.1 е инсталиран.
-   ```bash
-   python3 -m venv /tmp/fw          # или в scratchpad-а на новия чат
-   /tmp/fw/bin/pip install faster-whisper opencv-python-headless numpy pillow
-   ```
-   `edit/transcribe.py` и `edit/montage.py` се пускат с този python.
-8. **Сега чакаме собственика** да прати видеото със субтитри, за да сложим музика (раздел 7). Не започвай нищо платено, преди да го е пратил или да е казал „давай“.
+   - Добави `.venv/` в `.gitignore`. Първата транскрипция сваля модела `medium` на Whisper (около 1,5 GB).
+7. **Скриптовете са преносими** (от 27.12): сами намират папката на проекта. Монтажът пише в `fb-ads/2026-12-21-pixar-teniska/edit/out/` (в `.gitignore`). Подробно в раздел 9.3.
+8. **Разрешения.** Собственикът не иска да натиска бутони. Локално той може да пусне Claude Code в режим за автоматично приемане (Shift+Tab в терминала, или режимът на разрешенията в приложението) или да добави разрешения в `.claude/settings.json` (там вече са позволени `mcp__Google_Docs__read_doc` и `mcp__Google_Docs__update_doc`). Ако prompt-овете го дразнят, предложи му това с едно изречение. Действия навън (пускане на реклами, пращане на имейли, публикуване) пак се питат.
+9. **Облачните инструменти ги няма:** `SendUserFile`, `WrapUp`, `claude-code-remote` (списък с други чатове, среди, network secrets). Файловете са на компютъра на собственика: казвай пълния път до тях, за да ги отвори.
+10. **Git локално:** commit-вай в клона `claude/vigilant-noether-gc4r5l`. Push само ако собственикът поиска. Файлове над 100 MB не се commit-ват (раздел 6.9).
+11. **Сега чакаме собственика** да даде видеото със субтитри, за да сложим музика (раздел 7). Не пускай нищо платено, преди да го е дал или да е казал „давай“.
 
 ---
 
@@ -64,8 +61,8 @@
 - **Как приключваш всеки ход:**
   - кратко резюме: какво е готово, цена, остатък в kie;
   - **един кратък въпрос** накрая, например „Одобряваш ли видеото на 22 и снимката на 23?“;
-  - файловете ги пращай със SendUserFile (`display: render` за видео и снимки), ако го има;
-  - в стария чат имаше WrapUp tool (recap / ask / action бутони). Ако го има и при теб, ползвай го.
+  - за файловете кажи пълния път на компютъра му (локално няма SendUserFile); в облака ползвай SendUserFile с `display: render`;
+  - в облачния чат имаше WrapUp tool (recap / ask / action бутони); локално го няма.
 - **Поверителност:** никога не пращай имейла или личните данни на собственика към външни услуги.
 
 ---
@@ -170,7 +167,7 @@
 
 ## 4. Инструменти, акаунти и API
 
-### 4.1. Облачна среда
+### 4.1. Облачна среда (само за справка; локално виж раздел 0)
 - Среда **`ads`**, `env_01XWin3NFoCfX8ticjYLs1Dx`, лична. Мрежата е неограничена. Няма setup script и няма env променливи.
 - Има един network secret: „Kie.ai API key (втори профил)“. Проксито го слага в `Authorization` за host `api.kie.ai`, затова навсякъде пращаш `Authorization: Bearer dummy`.
 - Друга среда: `Default` (`env_013VUSoQAhg5LZDYtB7VSfZy`).
@@ -560,7 +557,7 @@ fb-ads/2026-12-21-pixar-teniska/
   - накъсване в забавените 22 и 23 (затова е смесването на кадри);
   - завъртанията на главата в 23 идваха рано (затова PRE).
 - **Експорт за Meta и GitHub:**
-  - Пълното качество `final.mp4` е 111,7 MB, над лимита на GitHub от 100 MB. Беше само в стария scratchpad: `/tmp/claude-0/s/214608072725/scratchpad/edit/final.mp4` (там е и `final_meta.mp4`; към 27.12 около 08:50 още ги имаше).
+  - Пълното качество `final.mp4` е около 112 MB, над лимита на GitHub от 100 MB, затова не е в репото. Прави се наново локално с `montage.py` + `mix.py` в `edit/out/` (раздел 9.3).
   - В репото е прекодирано **crf 20, maxrate 6M** → `video-2min-final.mp4`: 120,583 с, H.264 High 1080x1920, 24 fps, AAC 48 kHz, около 4,3 Mbit/s, 64 745 956 байта (около 62 MiB). Байт по байт е същият като `final_meta.mp4`. GitHub предупреждава, че е над 50 MB.
   - Точната команда не е запазена. Възстановена по x264 хедъра на файла (`crf=20`, `vbv_maxrate=6000`, `vbv_bufsize=12000` са потвърдени; `-preset` е несигурен):
     ```bash
@@ -616,7 +613,7 @@ fb-ads/2026-12-21-pixar-teniska/
 - Казахме на собственика: без текст в песента, тихо под гласа (около 15–20% в CapCut). Ако слага сам, само лицензирана музика: Meta Sound Collection, Epidemic Sound, Artlist, тракове в CapCut с маркировка за комерсиална употреба.
 
 ### 7.3. Следващи стъпки, когато прати видеото
-1. Вземи файла на собственика. Провери го: ffprobe за дължина около 120,6 с, 1080x1920, звук. Виж няколко кадъра, за да видиш къде са субтитрите.
+1. Вземи файла на собственика: ще го сложи в папката или ще даде пътя до него. Провери го: ffprobe за дължина около 120,6 с, 1080x1920, звук. Виж няколко кадъра, за да видиш къде са субтитрите.
 2. Ако още няма отговор за „една или три части“, приеми препоръката (една игрива песен) или попитай с едно изречение. Кажи цената: 12 кр на заявка (24 с `max_mode:true`; на собственика казахме „около 24“). Цитат: „за да му сложиш музика“, така че това е зеленото да генерираш, в рамките на правилото 1 опит, после 2-ри, после питай.
 3. **Suno през kie:** `POST /api/v1/jobs/createTask` с `{"model":"ai-music-api/generate","input":{...}}`. В `input`: `custom_mode: true`, `instrumental: true`, `model: "V6"`, `title`, `style` (например „quirky playful pizzicato strings, light percussion, mischievous cartoon comedy, 100 BPM, no vocals“), `negative_tags` („vocals, singing, choir“), `duration` около 125. По желание `max_mode: true` (по-стабилен стил, 2x цена). Форматът е проверен в docs.kie.ai на 27.12, но още не е пускан. Резултатът: `GET /api/v1/jobs/recordInfo?taskId=` → `data.response.data[]` (`audio_url`). Примерът в docs връща 2 трака на заявка.
 4. **Миксиране без да пипаш картината:**
@@ -624,7 +621,7 @@ fb-ads/2026-12-21-pixar-teniska/
    - неговият звук (глас + SFX) плюс музиката, около −18…−22 dB, със **sidechain ducking** под гласа (`sidechaincompress` с неговия звук като key) или с volume автоматизация по `edit/words.json`;
    - fade in/out, `loudnorm=I=-14:TP=-1.5:LRA=11`, AAC 192k/48k, `-movflags +faststart`.
    - Ако файлът стане над 100 MB, не го commit-вай в този вид: прекодирай по раздел 6.9 или пази само в scratch и прати на собственика.
-5. Прати на собственика 1–2 варианта (SendUserFile, render). Commit + push в клона с кратко съобщение. Кажи цената и остатъка в kie и задай един въпрос.
+5. Дай на собственика пътя до 1–2 варианта (в облака: SendUserFile, render). Commit в клона с кратко съобщение (push само ако поиска). Кажи цената и остатъка в kie и задай един въпрос.
 
 ### 7.4. Други отворени неща
 - `reklama.md` и `reklama-9min.md` още казват „до пъпа ми“. Нарочно не са сменяни. Смени ги само ако собственикът поиска. Ако се ползват за нова реклама, лепенката трябва да е на ръката.
@@ -657,7 +654,7 @@ fb-ads/2026-12-21-pixar-teniska/
 11. **Временните URL-и на kie** изтичат. Провери с `curl -sI`. Файловете са в репото и може да ги качиш пак.
 12. **GitHub лимит 100 MB.** Прекодирай (crf 20, maxrate 6M). Пълното качество го пази извън git.
 13. **faster-whisper:** `av.open()` дава TypeError. Декодирай с ffmpeg до numpy (както е в `edit/transcribe.py`).
-14. **Bash над 120 с** отива във фона. Пускай генерирането с nohup и проверявай периодично.
+14. **Дълги команди** (генериране, монтаж от около 4 мин) пускай във фона и проверявай периодично.
 15. **ElevenLabs „Free generations are busy“:** нищо не е таксувано. Иначе никога не повтаряй генерираща заявка „за всеки случай“, защото таксува пак.
 16. **Shopify** сочи zrenika.com, не FitPatches.
 17. **Непрекъснатост:**
@@ -674,7 +671,7 @@ fb-ads/2026-12-21-pixar-teniska/
 ## 9. Бърза справка
 
 ### 9.1. Ключови id-та
-- Репо: `/home/user/fitpatches-ads`; клон `claude/vigilant-noether-gc4r5l`; HEAD към 27.12: `31f63b8`.
+- Репо: GitHub `velizarasenov2-png/fitpatches-ads` (в облака беше в `/home/user/fitpatches-ads`); клон `claude/vigilant-noether-gc4r5l`.
 - Google документ: `1MAaOto27KxPzGO86psQk0tcrSG6llKL94zRs51BOBeE`. Табове: `t.0`, `t.7pzmqkygvw9x`, `t.5lww27zcm67l`, `t.l5htacd4x7s2`.
 - ElevenLabs: Nevena `BNpwK6whXJBFdHQaeg6y`, модел `eleven_v4`, скорост 1,10x. Flows: глас `RjYEmS5PnZ0ZpEZs3n14`, SFX `Pv6LY2IJLaU4yaWQvaHS`, реплика 27 `CCokwQy6ekq2WdvOW6uC`.
 - Meta: ad account `1593087255755205` („rbr“). Печелившата реклама: `120247270325060139`. Линк: https://listik.pages.dev/
@@ -685,42 +682,39 @@ fb-ads/2026-12-21-pixar-teniska/
 ### 9.2. Основни commit-и на видеото
 `2e6ab1b` (02, хотел, 29 кадъра) · `74f807b` (03–05) · `045ab1d`/`056a06d`/`7764cb6` (06) · `59cf447` (07) · `d81fa74` (08) · `82bd3e3` (09) · `1f1bd64` (10) · `68dbfbe` (11) · `657f57a` (тест на евтините модели) · `374023b` (12, Kling 2.6) · `7d4f020` (13, Omni) · `cdf96a7`…`b73b0d7` (15–22) · `38edcf3` (27 + QA 23–29) · `fadc04b` (графики 14/19) · `9b63620` (поправки 23–29) · `c96a502` (важните движения 24/25/26/28) · `0e1ef4c` (монтаж 2:00) · `31f63b8` (реплика 27 „на ръката ми“).
 
-### 9.3. Пренасочване на пътищата в скриптовете
-Старият scratchpad е `/tmp/claude-0/s/214608072725/scratchpad`. Новият чат има свой scratchpad. Нека `W` е работна папка в него и `P=/home/user/fitpatches-ads/fb-ads/2026-12-21-pixar-teniska`.
+### 9.3. Скриптовете (преносими)
+Нека `P=fb-ads/2026-12-21-pixar-teniska` (от корена на репото). Python е от `.venv` (раздел 0).
 
-```bash
-W=<scratchpad на новия чат>/work; P=/home/user/fitpatches-ads/fb-ads/2026-12-21-pixar-teniska
-mkdir -p $W/edit $W/pixar/v4 $W/pixar/v5 $W/pixar/v6
-cp $P/edit/shot_starts.json $P/edit/plan.json $W/edit/ && cp -r $P/edit/sfx $W/edit/
-cp $P/tools/v6/*.json $W/pixar/v6/ && cp $P/tools/v6/final_shots.json $W/pixar/v5/final_shots.json
-cp $P/tools/v4/result_fixed.json $W/pixar/v4/ && cp $P/tools/v5/bible_new.json $W/pixar/v5/
-cp -r $P/tools/gen $W/gen && cp $P/edit/*.py $W/
-sed -i "s#/tmp/claude-0/s/214608072725/scratchpad#$W#g" $W/*.py $W/gen/*.py
-```
-- `montage.py` чете `S/edit/shot_starts.json` и клиповете от `$P/shots/sNN-video.mp4`. Пише `S/edit/video_only.mp4` и `S/edit/plan.json`.
-- `mix.py` (`S=…/edit`) чете `plan.json`, `sfx/` и `video_only.mp4`. Пише `mix.m4a` и `final.mp4`.
-- `assemble.py` (`S=…/pixar/`) чете `v4/result_fixed.json`, `v6/bible_fixed.json`, `v6/prompts_fixed.json`, `v5/final_shots.json` и `$P/ref/refs.json`. Провери и променливата `B` в него.
-  - Чете и относителни пътища: `loc_tmpl.txt` и `LOCSHEET='loc/urls.json'`. В `tools/gen/` файлът е `urls.json`, без папка `loc/`. Затова, ако правиш листове на места: `mkdir -p $W/gen/loc && cp $W/gen/urls.json $W/gen/loc/urls.json`.
-- `run_*.py` се пускат от папката `gen/` (`import kie` от `.`) и пишат в `./shots/`. Избраното копирай в `$P/shots/`.
-- `tools/v6/build.py` строи текстовете за табовете на документа. Иска `v5/bible_new.json` (вече е в `tools/v5/`). Не е нужен за текущата работа.
+- **Монтаж:** `python $P/tools/edit/montage.py`, после `python $P/tools/edit/mix.py` (същите скриптове има и в `$P/edit/`).
+  - Сами намират папката на проекта (или `PIXAR_DIR=...`). Четат `$P/edit/shot_starts.json`, `$P/edit/sfx/`, `$P/shots/sNN-video.mp4`, `$P/audio/glas-desi-1.10x-v2.mp3`.
+  - Пишат в `$P/edit/out/` (или `PIXAR_OUT=...`): `video_only.mp4`, `plan.json`, `mix.m4a`, `final.mp4` (около 112 MB, пълно качество).
+  - Изпитано на 27.12: дават същото видео (120,583 с).
+- **Транскрипция:** `python $P/tools/edit/transcribe.py <audio> <out.json>`.
+- **Генериране (kie.ai):** работи се от `$P/tools/gen/` (`cd` там; `mkdir shots` при нужда), защото `run_*.py` правят `import kie` от текущата папка и пишат в `./shots/`. Избраното копирай в `$P/shots/`.
+  - `assemble.py` сам намира `tools/` и проекта: чете `tools/v4/result_fixed.json` (STYLE), `tools/v6/bible_fixed.json`, `tools/v6/prompts_fixed.json`, `tools/v5/final_shots.json`, `$P/ref/refs.json`, `tools/gen/loc/urls.json`, `tools/gen/loc_tmpl.txt`.
+  - `kie.py` чете `KIE_API_KEY` от средата.
+- `tools/v6/build.py` строи текстовете за табовете на документа от `tools/v5/`. Не е нужен за текущата работа.
+- Облачните оригинали бяха в `/tmp/claude-0/s/214608072725/scratchpad/...`; тези пътища вече не се ползват.
 
 ### 9.4. Команди
 ```bash
-# баланс в kie
-curl -s https://api.kie.ai/api/v1/chat/credit -H "Authorization: Bearer dummy"
+# баланс в kie (локално с ключа от средата)
+curl -s https://api.kie.ai/api/v1/chat/credit -H "Authorization: Bearer $KIE_API_KEY"
 # цени (без auth)
 curl -s -X POST https://api.kie.ai/client/v1/model-pricing/page -H 'Content-Type: application/json' \
   -d '{"pageNum":1,"pageSize":50,"modelDescription":"suno","interfaceType":""}'
 # статус на задача
-curl -s "https://api.kie.ai/api/v1/jobs/recordInfo?taskId=<id>" -H "Authorization: Bearer dummy"
+curl -s "https://api.kie.ai/api/v1/jobs/recordInfo?taskId=<id>" -H "Authorization: Bearer $KIE_API_KEY"
 # информация за видео
 ffprobe -v error -show_entries format=duration:stream=width,height,r_frame_rate,codec_name -of default=nw=1 file.mp4
 # кадри за QA
 ffmpeg -i v.mp4 -vf "fps=1.2,scale=360:-1" f/%02d.jpg
 # loudness
 ffmpeg -i v.mp4 -af ebur128 -f null - 2>&1 | tail -12
-# монтаж и звук (след пренасочването на пътищата)
-/tmp/fw/bin/python $W/montage.py && python3 $W/mix.py
+# монтаж и звук
+.venv/bin/python fb-ads/2026-12-21-pixar-teniska/tools/edit/montage.py && .venv/bin/python fb-ads/2026-12-21-pixar-teniska/tools/edit/mix.py
+# версия за Meta/GitHub под 100 MB
+ffmpeg -i fb-ads/2026-12-21-pixar-teniska/edit/out/final.mp4 -c:v libx264 -preset slow -crf 20 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -c:a copy -movflags +faststart final_meta.mp4
 # транскрипция с думи
-/tmp/fw/bin/python $W/transcribe.py audio.mp3 words.json
+.venv/bin/python fb-ads/2026-12-21-pixar-teniska/tools/edit/transcribe.py audio.mp3 words.json
 ```
