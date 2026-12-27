@@ -136,10 +136,12 @@
   paint({packs:0,price:0,old:0,gifts:0,total:0});
   if(Number(root.dataset.count)){ refresh(); }
   // „Поръчай сега“: количката става точно избраната оферта и формата на middleware.bg излиза веднага, без плъзгащата количка
-  function shown(){ var m=document.getElementById('mw-modal'); return !!m&&getComputedStyle(m).display!=='none'; }
-  // натиска скрития линк към плащането; ако middleware.bg още не е зареден, спира линка и пробва пак
+  function shown(){ var b=document.querySelector('#mw-modal .mw-complete-button'); return !!b&&b.getClientRects().length>0; }
+  // преди да изтегли настройките си (co.php), middleware.bg праща към плащането на Shopify; чакаме ги
+  function ready(){ return performance.getEntriesByType('resource').some(function(e){ return e.name.indexOf('/shopify/co/co.php')>0&&e.responseEnd>0&&performance.now()-e.responseEnd>150; }); }
+  // натиска скрития линк към плащането; ако middleware.bg още не слуша, спира линка и пробва пак
   function press(){ var a=$('.zr-dr__go'), missed=false, g=function(e){ e.preventDefault(); missed=true; }; a.addEventListener('click',g); a.click(); a.removeEventListener('click',g); return !missed; }
-  function form(ms){ return new Promise(function(ok){ var t=Date.now(), sent=false; (function w(){ if(shown()){ ok(true); return; } if(Date.now()-t>ms){ ok(false); return; } if(!sent){ sent=press(); } setTimeout(w,120); })(); }); }
+  function form(ms){ return new Promise(function(ok){ var t=Date.now(), last=0; (function w(){ if(shown()){ ok(true); return; } if(Date.now()-t>ms){ ok(false); return; } if(ready()&&Date.now()-last>3000&&press()){ last=Date.now(); } setTimeout(w,120); })(); }); }
   function order(id){
     var t=BY[id];
     if(window.zrPixel){ window.zrPixel('AddToCart',{content_type:'product_group',content_ids:[D.id],content_name:D.name,value:t.price/100,currency:'EUR',num_items:t.packs}); }
