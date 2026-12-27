@@ -396,3 +396,20 @@ html{scroll-behavior:smooth}
 .zr-ty__book p{margin:4px 0 14px;font-size:16px;line-height:1.45;color:var(--zr-muted)}
 .zr-ty__book .zr-btn{min-height:50px;font-size:16px;padding:12px 22px}
 @media(max-width:749px){.zr-ty__in{padding:34px 22px}.zr-ty h1{font-size:33px}.zr-ty .zr-ty__txt{font-size:17px}}
+/* лента за бисквитки (Shopify) */
+#shopify-pc__banner.shopify-pc__banner__dialog{border-radius:18px!important;background:#fff!important;color:#12294F!important;font-family:Manrope,sans-serif!important;box-shadow:0 10px 34px rgba(18,41,79,.28)!important}
+#shopify-pc__banner.shopify-pc__banner__dialog{padding:0!important}
+#shopify-pc__banner .shopify-pc__banner__wrapper{display:block!important;width:auto!important;max-width:none!important;margin:0!important;padding:18px!important}
+#shopify-pc__banner .shopify-pc__banner__body{width:auto!important;max-width:none!important;margin:0 0 14px!important;padding:0!important}
+#shopify-pc__banner h2{margin:0 0 6px!important;font:700 18px/1.3 Manrope,sans-serif!important;color:#12294F!important}
+#shopify-pc__banner p{margin:0!important;font-size:14.5px!important;line-height:1.5!important;color:#3B5378!important}
+#shopify-pc__banner p a{color:#1F5FAA!important;text-decoration:underline!important}
+#shopify-pc__banner .shopify-pc__banner__btns{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:10px!important;width:100%!important;padding:0!important;margin:0!important}
+#shopify-pc__banner .shopify-pc__banner__btns button{order:1;width:100%!important;min-width:0!important;max-width:none!important;min-height:50px!important;margin:0!important;padding:10px 14px!important;border:2px solid #1F5FAA!important;border-radius:999px!important;font:700 16px/1.2 Manrope,sans-serif!important;text-decoration:none!important}
+#shopify-pc__banner #shopify-pc__banner__btn-accept{order:0;background:#1F5FAA!important;color:#fff!important}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs{background:#fff!important;color:#1F5FAA!important}
+#shopify-pc__banner #shopify-pc__banner__btn-manage-prefs span{color:inherit!important;border:0!important;text-decoration:none!important}
+#shopify-pc__banner #shopify-pc__banner__btn-decline{display:none!important}
+#shopify-pc__prefs .shopify-pc__prefs__dialog{border-radius:18px!important;color:#12294F!important;font-family:Manrope,sans-serif!important}
+#shopify-pc__prefs .shopify-pc__prefs__header-actions button{border:2px solid #1F5FAA!important;border-radius:999px!important;background:#fff!important;color:#1F5FAA!important;font-weight:700!important}
+#shopify-pc__prefs #shopify-pc__prefs__header-accept{background:#1F5FAA!important;color:#fff!important}

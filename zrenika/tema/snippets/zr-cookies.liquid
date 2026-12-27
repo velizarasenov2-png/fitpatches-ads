@@ -1,0 +1,33 @@
+{%- comment -%}
+  Лентата за бисквитки на Shopify на български. Самата лента, изборът и записването му остават на Shopify, тук се сменят само думите.
+  В лентата има „Приемам“ и „Настройки“; „Отказвам всички“ е вътре в настройките.
+{%- endcomment -%}
+<script>
+(function(){
+  var B='shopify-pc__banner', P='shopify-pc__prefs';
+  function txt(e,t){ if(e&&e.textContent!==t){ e.textContent=t; } }
+  function id(i){ return document.getElementById(i); }
+  function first(e,t){ var n=e&&e.firstChild; if(n&&n.nodeType===3&&n.nodeValue!==t){ n.nodeValue=t; } }
+  function bg(){
+    var b=id(B), p=id(P);
+    if(b){
+      b.lang='bg'; txt(id(B+'__body-title'),'Бисквитки');
+      first(b.querySelector('.'+B+'__body p'),'Ползваме бисквитки, и с партньори като Shopify, за да е удобен сайтът, да виждаме какво работи и да ти показваме подходящи реклами. Включват се само ако ги приемеш. Повече в ');
+      txt(id(B+'__body-policy-link'),'Политика за поверителност');
+      txt(id(B+'__btn-accept'),'Приемам'); txt(b.querySelector('#'+B+'__btn-manage-prefs span'),'Настройки'); txt(id(B+'__btn-decline'),'Отказвам');
+    }
+    if(p){
+      p.lang='bg'; txt(id(P+'__header-title'),'Настройки за бисквитките'); var x=id(P+'__header-close'); if(x&&x.getAttribute('aria-label')!=='Затвори'){ x.setAttribute('aria-label','Затвори'); }
+      txt(id(P+'__header-accept'),'Приемам всички'); txt(id(P+'__header-decline'),'Отказвам всички'); txt(id(P+'__header-save'),'Запази избора ми');
+      txt(p.querySelector('.'+P+'__intro h3'),'Ти решаваш'); txt(p.querySelector('.'+P+'__intro p'),'Избери кои бисквитки да ползваме.');
+      [['essential','Задължителни','Без тях сайтът не работи, например не можеш да добавиш продукт в количката.'],
+       ['preferences','Персонализация','Помнят избора ти, за да ти е по-удобно следващия път.'],
+       ['marketing','Реклами','С тях ние и партньорите ни, включително Shopify, ти показваме подходящи реклами в други сайтове.'],
+       ['analytics','Анализ','Показват ни как се ползва сайтът, за да го подобряваме.']].forEach(function(o){
+        var g=id(P+'__'+o[0]); if(!g){ return; } first(g.querySelector('label'),o[1]); txt(g.querySelector('p'),o[2]);
+      });
+    }
+  }
+  new MutationObserver(bg).observe(document.documentElement,{childList:true,subtree:true}); bg();
+})();
+</script>

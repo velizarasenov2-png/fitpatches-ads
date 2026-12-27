@@ -5,6 +5,7 @@
 {%- assign p = section.settings.product -%}
 {%- if p == blank -%}{%- assign p = product -%}{%- endif -%}
 {%- if p != blank -%}{%- render 'zr-drawer', product: p, s: section.settings -%}{%- endif -%}
+{%- render 'zr-cookies' -%}
 {%- render 'zr-pixel', id: section.settings.pixel_id, product: product -%}
 {%- render 'zr-mw', url: section.settings.mw_url -%}
 {% schema %}
