@@ -1,5 +1,5 @@
 /* Zrenika design system. See DESIGN.md */
-:root{--zr-navy:#163A6B;--zr-ink:#12294F;--zr-blue:#1F5FAA;--zr-sky:#A9CBEA;--zr-ice:#DDEAF7;--zr-bg:#EEF3F7;--zr-line:#C9D9EA;--zr-muted:#3B5378;--zr-serif:'Source Serif 4',Georgia,serif;--zr-sans:'Manrope',system-ui,sans-serif;--font-heading-family:'Source Serif 4',Georgia,serif;--font-body-family:'Manrope',system-ui,sans-serif;--font-heading-weight:500}
+:root{--zr-navy:#163A6B;--zr-ink:#12294F;--zr-blue:#1F5FAA;--zr-sun:#FFB224;--zr-sun-2:#F79E0A;--zr-sky:#A9CBEA;--zr-ice:#DDEAF7;--zr-bg:#EEF3F7;--zr-line:#C9D9EA;--zr-muted:#3B5378;--zr-serif:'Source Serif 4',Georgia,serif;--zr-sans:'Manrope',system-ui,sans-serif;--font-heading-family:'Source Serif 4',Georgia,serif;--font-body-family:'Manrope',system-ui,sans-serif;--font-heading-weight:500}
 html{scroll-behavior:smooth}
 .zr,.zr *{box-sizing:border-box}
 .zr{font-family:var(--zr-sans);font-size:17px;line-height:1.6;letter-spacing:0;color:var(--zr-ink);-webkit-font-smoothing:antialiased}
@@ -413,3 +413,12 @@ html{scroll-behavior:smooth}
 #shopify-pc__prefs .shopify-pc__prefs__dialog{border-radius:18px!important;color:#12294F!important;font-family:Manrope,sans-serif!important}
 #shopify-pc__prefs .shopify-pc__prefs__header-actions button{border:2px solid #1F5FAA!important;border-radius:999px!important;background:#fff!important;color:#1F5FAA!important;font-weight:700!important}
 #shopify-pc__prefs #shopify-pc__prefs__header-accept{background:#1F5FAA!important;color:#fff!important}
+/* контрастен цвят (между жълто и оранжево): само за поръчка, изгода и подарък */
+.zr-btn:not(.zr-btn--line):not(.zr-btn--light),.zr-dr .zr-dr__go,.zr-dr .mw-btn-modal{background:var(--zr-sun);color:var(--zr-ink)!important;box-shadow:0 6px 18px rgba(247,158,10,.28)}
+.zr-btn:not(.zr-btn--line):not(.zr-btn--light):hover,.zr-dr .zr-dr__go:hover,.zr-dr .mw-btn-modal:hover{background:var(--zr-sun-2);color:var(--zr-ink)!important}
+.zr .zr-opt__tag,.zr .zr-buy__price .zr-pill,.zr-head__cart .cart-count-bubble{background:var(--zr-sun);color:var(--zr-ink)}
+.zr .zr-buy__price .zr-pill::before{background:var(--zr-ink);border-color:var(--zr-ink)}
+.zr .zr-opt__gift,.zr-dr .zr-dr__gift{background:#FFF1D2;color:var(--zr-ink)}
+.zr-dr__mark.on{border-color:var(--zr-sun);background:var(--zr-sun);color:var(--zr-ink)}
+.zr-dr__mark.on i{color:var(--zr-navy)}
+.zr-trust li svg{color:var(--zr-sun)}
