@@ -3,7 +3,7 @@ import numpy as np, cv2
 
 S = '/tmp/claude-0/s/214608072725/scratchpad'
 B = '/home/user/fitpatches-ads/fb-ads/2026-12-21-pixar-teniska'
-VOICE = B + '/audio/glas-desi-1.10x.mp3'
+VOICE = B + '/audio/glas-desi-1.10x-v2.mp3'
 FPS = 24
 OW, OH = 1080, 1920
 LEAD = 0.06          # cut this much before the first word of the line

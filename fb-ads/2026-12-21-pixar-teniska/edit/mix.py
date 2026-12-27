@@ -6,7 +6,7 @@ cut = {p['id']: p['start'] for p in P['plan']}
 end = {p['id']: p['start'] + p['len'] for p in P['plan']}
 TOTAL = P['total']
 
-inputs = [B + '/audio/glas-desi-1.10x.mp3']
+inputs = [B + '/audio/glas-desi-1.10x-v2.mp3']
 chains, labels = [], []
 
 def add(src, at, dur=None, gain_db=0.0, fin=0.0, fout=0.0, loop=False):
