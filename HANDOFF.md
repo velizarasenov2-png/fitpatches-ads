@@ -397,7 +397,7 @@ fb-ads/2026-12-21-pixar-teniska/
                           run_video_neg.py, шаблони, описания, durations.json, urls.json, graphics_spec.txt),
                           v6/ (build.py, prompts_fixed.json, bible_fixed.json, final_shots.json, narr.txt, tabB_final.txt), edit/
 ```
-- **Липсва в репото:** `v4/result_fixed.json` (STYLE абзацът, който `assemble.py` чете). Към 27.12 около 08:50 още беше в стария scratchpad, `/tmp/claude-0/s/214608072725/scratchpad/pixar/v4/result_fixed.json` (226 KB). Там е и `pixar/v5/bible_new.json`, който иска `tools/v6/build.py`. Ако ги няма, STYLE текстът е в `reklama.md`, раздел „Стил“, и в таба „Видео: герои, места, глас“ (H2 „Стил (STYLE)“).
+- **`v4/result_fixed.json`** (STYLE абзацът, който `assemble.py` чете) и **`v5/bible_new.json`** (за `tools/v6/build.py`) вече са копирани в `tools/v4/` и `tools/v5/` (27.12).
 
 ### 6.6. 29-те кадъра
 - Легенда:
@@ -627,7 +627,6 @@ fb-ads/2026-12-21-pixar-teniska/
 5. Прати на собственика 1–2 варианта (SendUserFile, render). Commit + push в клона с кратко съобщение. Кажи цената и остатъка в kie и задай един въпрос.
 
 ### 7.4. Други отворени неща
-- Копирай `v4/result_fixed.json` от стария scratchpad в `tools/`, ако още съществува (раздел 6.5).
 - `reklama.md` и `reklama-9min.md` още казват „до пъпа ми“. Нарочно не са сменяни. Смени ги само ако собственикът поиска. Ако се ползват за нова реклама, лепенката трябва да е на ръката.
 - `shot-log.json`: статусите на 14, 19 и 23–28 са „waiting approval“, а на 29 „waiting owner decision“. Собственикът мина към монтажа с „давай“ (мълчаливо приемане). Полето `video_model` на 25 и 26 е остаряло.
 - `kopi-2min.md`, ред 3, е остарял („кадрите още са по версията за 1:30“).
@@ -694,7 +693,7 @@ W=<scratchpad на новия чат>/work; P=/home/user/fitpatches-ads/fb-ads/2
 mkdir -p $W/edit $W/pixar/v4 $W/pixar/v5 $W/pixar/v6
 cp $P/edit/shot_starts.json $P/edit/plan.json $W/edit/ && cp -r $P/edit/sfx $W/edit/
 cp $P/tools/v6/*.json $W/pixar/v6/ && cp $P/tools/v6/final_shots.json $W/pixar/v5/final_shots.json
-# STYLE: копирай v4/result_fixed.json, ако още го има; иначе направи {"style": "<текстът от reklama.md, „Стил“>"}
+cp $P/tools/v4/result_fixed.json $W/pixar/v4/ && cp $P/tools/v5/bible_new.json $W/pixar/v5/
 cp -r $P/tools/gen $W/gen && cp $P/edit/*.py $W/
 sed -i "s#/tmp/claude-0/s/214608072725/scratchpad#$W#g" $W/*.py $W/gen/*.py
 ```
