@@ -422,3 +422,5 @@ html{scroll-behavior:smooth}
 .zr-dr__mark.on{border-color:var(--zr-sun);background:var(--zr-sun);color:var(--zr-ink)}
 .zr-dr__mark.on i{color:var(--zr-navy)}
 .zr-trust li svg{color:var(--zr-sun)}
+@media(max-width:389px){.zr-dr .zr-dr__price{display:flex;flex-direction:column;align-items:flex-end;gap:2px;line-height:1.15}}
+@media(max-width:345px){.zr-dr .zr-dr__qty button{width:32px}.zr-dr .zr-dr__price b{font-size:18px}}
