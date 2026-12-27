@@ -80,6 +80,9 @@ html{scroll-behavior:smooth}
 .zr-opt__free{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;color:var(--zr-navy)}
 .zr-opt__free svg{color:var(--zr-blue)}
 .zr-buy .zr-btn{margin-top:18px}
+.zr-btn.zr-wait{position:relative;color:transparent!important;pointer-events:none}
+.zr-btn.zr-wait::after{content:"";position:absolute;width:24px;height:24px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:zr-spin .8s linear infinite}
+@keyframes zr-spin{to{transform:rotate(360deg)}}
 .zr-btn--line{background:#fff;color:var(--zr-navy)!important;box-shadow:inset 0 0 0 2px var(--zr-blue)}
 .zr-btn--line:hover{background:var(--zr-ice)}
 .zr-buy .zr-btn--line{margin-top:12px}
