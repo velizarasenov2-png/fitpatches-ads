@@ -110,10 +110,16 @@
     if(!(e.target instanceof Element)||!e.target.closest('#zrDrawer .zr-dr__go, #zrDrawer .mw-btn-modal')){ return; }
     try{ localStorage.setItem('zrPacks',packs); }catch(x){}
   },true);
-  // поръчката изчаква обновяването: middleware.bg чете количката точно при натискането
+  // поръчката изчаква обновяването (middleware.bg чете количката точно при натискането), после и самата форма
+  var pressing=false, busy=false;
   window.addEventListener('click',function(e){
-    if(!syncing||!(e.target instanceof Element)){ return; } var b=e.target.closest('#zrDrawer .zr-dr__go, #zrDrawer .mw-btn-modal'); if(!b){ return; }
-    e.preventDefault(); e.stopImmediatePropagation(); waiting=b;
+    if(pressing||!(e.target instanceof Element)){ return; } var b=e.target.closest('#zrDrawer .zr-dr__go, #zrDrawer .mw-btn-modal'); if(!b){ return; }
+    var mw=document.querySelector('script[src*="co.middleware.bg"]'); if(!syncing&&!mw){ return; }
+    e.preventDefault(); e.stopImmediatePropagation();
+    if(syncing){ waiting=b; return; }
+    if(busy){ return; } busy=true; b.classList.add('zr-wait'); $('[data-err]').textContent='';
+    // в отделна стъпка: браузърът пропуска a.click(), докато тече друго натискане на същия бутон
+    new Promise(function(r){ setTimeout(r,0); }).then(function(){ return form(12000); }).then(function(ok){ busy=false; b.classList.remove('zr-wait'); if(!ok){ $('[data-err]').textContent='Формата не се зареди. Опитай пак.'; } });
   },true);
   items.addEventListener('click',function(e){
     var row=e.target.closest('.zr-dr__it'), b=e.target.closest('button'); if(!row||!b){ return; }
@@ -135,18 +141,18 @@
   },true);
   paint({packs:0,price:0,old:0,gifts:0,total:0});
   if(Number(root.dataset.count)){ refresh(); }
-  // „Поръчай сега“: количката става точно избраната оферта и формата на middleware.bg излиза веднага, без плъзгащата количка
+  // „Преминаване към плащане“ отваря формата на middleware.bg
   function shown(){ var b=document.querySelector('#mw-modal .mw-complete-button'); return !!b&&b.getClientRects().length>0; }
-  // преди да изтегли настройките си (co.php), middleware.bg праща към плащането на Shopify; чакаме ги
-  function ready(){ return performance.getEntriesByType('resource').some(function(e){ return e.name.indexOf('/shopify/co/co.php')>0&&e.responseEnd>0&&performance.now()-e.responseEnd>150; }); }
+  // middleware.bg тегли настройките си с две заявки (co.php); преди това праща към плащането на Shopify, затова чакаме и двете
+  function ready(){ var n=performance.now(), r=performance.getEntriesByType('resource').filter(function(e){ return e.name.indexOf('/shopify/co/co.php')>0&&e.responseEnd>0; }).map(function(e){ return e.responseEnd; });
+    return r.length>0&&n-Math.max.apply(null,r)>(r.length>1?400:2500); }
   // натиска скрития линк към плащането; ако middleware.bg още не слуша, спира линка и пробва пак
-  function press(){ var a=$('.zr-dr__go'), missed=false, g=function(e){ e.preventDefault(); missed=true; }; a.addEventListener('click',g); a.click(); a.removeEventListener('click',g); return !missed; }
+  function press(){ var a=$('.zr-dr__go'), missed=false, g=function(e){ e.preventDefault(); missed=true; }; a.addEventListener('click',g); pressing=true; a.click(); pressing=false; a.removeEventListener('click',g); return !missed; }
   function form(ms){ return new Promise(function(ok){ var t=Date.now(), last=0; (function w(){ if(shown()){ ok(true); return; } if(Date.now()-t>ms){ ok(false); return; } if(ready()&&Date.now()-last>3000&&press()){ last=Date.now(); } setTimeout(w,120); })(); }); }
+  // „Поръчай сега“: количката става точно избраната оферта и се отваря
   function order(id){
-    var t=BY[id];
+    var t=BY[id]; open(); set(t.packs);
     if(window.zrPixel){ window.zrPixel('AddToCart',{content_type:'product_group',content_ids:[D.id],content_name:D.name,value:t.price/100,currency:'EUR',num_items:t.packs}); }
-    if(!document.querySelector('script[src*="co.middleware.bg"]')){ open(); set(t.packs); return Promise.resolve(); }
-    return set(t.packs).then(function(){ return packs===t.packs&&!$('[data-err]').textContent?form(10000):false; }).then(function(ok){ if(!ok){ open(); } });
   }
   window.zrCart={open:open,order:order,close:close,has:function(id){ return !!BY[id]; }};
   if(/[?&#]kolichka/.test(location.href)){ open(); }

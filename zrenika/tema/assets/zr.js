@@ -35,7 +35,7 @@
       e.preventDefault();
       var btn=form.querySelector('[type=submit]'); if(btn.getAttribute('aria-disabled')==='true'){ return; }
       var id=new FormData(form).get('id'), drawer=document.querySelector('cart-drawer');
-      if(window.zrCart&&window.zrCart.has(id)){ msg.textContent=''; btn.setAttribute('aria-disabled','true'); btn.classList.add('zr-wait'); window.zrCart.order(id).then(function(){ btn.removeAttribute('aria-disabled'); btn.classList.remove('zr-wait'); }); return; }
+      if(window.zrCart&&window.zrCart.has(id)){ msg.textContent=''; window.zrCart.order(id); return; }
       btn.setAttribute('aria-disabled','true'); msg.textContent='';
       fetch(form.dataset.add,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({items:[{id:Number(id),quantity:1}],sections:drawer?'cart-drawer,cart-icon-bubble':undefined,sections_url:location.pathname})})
       .then(function(r){ return r.json().then(function(d){ if(!r.ok){ throw new Error(d.description||d.message||''); } return d; }); })
