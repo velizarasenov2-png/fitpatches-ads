@@ -702,7 +702,7 @@ sed -i "s#/tmp/claude-0/s/214608072725/scratchpad#$W#g" $W/*.py $W/gen/*.py
 - `assemble.py` (`S=…/pixar/`) чете `v4/result_fixed.json`, `v6/bible_fixed.json`, `v6/prompts_fixed.json`, `v5/final_shots.json` и `$P/ref/refs.json`. Провери и променливата `B` в него.
   - Чете и относителни пътища: `loc_tmpl.txt` и `LOCSHEET='loc/urls.json'`. В `tools/gen/` файлът е `urls.json`, без папка `loc/`. Затова, ако правиш листове на места: `mkdir -p $W/gen/loc && cp $W/gen/urls.json $W/gen/loc/urls.json`.
 - `run_*.py` се пускат от папката `gen/` (`import kie` от `.`) и пишат в `./shots/`. Избраното копирай в `$P/shots/`.
-- `tools/v6/build.py` строи текстовете за табовете на документа. Иска `v5/bible_new.json`, който го няма в репото (към 27.12 беше в стария scratchpad, `pixar/v5/bible_new.json`). Не е нужен за текущата работа.
+- `tools/v6/build.py` строи текстовете за табовете на документа. Иска `v5/bible_new.json` (вече е в `tools/v5/`). Не е нужен за текущата работа.
 
 ### 9.4. Команди
 ```bash
