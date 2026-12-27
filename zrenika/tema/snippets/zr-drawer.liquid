@@ -11,6 +11,7 @@
     <div class="zr-dr__body" data-items></div>
     <div class="zr-dr__foot">
       <p class="zr-dr__row zr-dr__row--save" data-saverow hidden><span>Отстъпка</span><b data-save></b></p>
+      <p class="zr-dr__row zr-dr__row--ship" data-shiprow hidden><span>Доставка</span><b>Безплатна</b></p>
       <p class="zr-dr__row"><span>Общо</span><b data-total></b></p>
       <p class="zr-msg" data-err role="status"></p>
       <a class="zr-dr__go" href="/checkout">{{ s.cart_button | default: 'Преминаване към плащане' }}</a>
@@ -19,7 +20,7 @@
   </aside>
 </div>
 <script type="application/json" id="zrDrawerData">
-{"id":{{ product.id }},"name":{{ product.title | json }},"book":{"title":{{ s.book_title | default: "" | json }},"min":{{ s.book_min | default: 3 }},"img":"{% if s.book_image != blank %}{{ s.book_image | image_url: width: 160 }}{% endif %}"},"tiers":[
+{"id":{{ product.id }},"name":{{ product.title | json }},"ship":{{ s.ship_min | default: 0 }},"book":{"title":{{ s.book_title | default: "" | json }},"min":{{ s.book_min | default: 3 }},"img":"{% if s.book_image != blank %}{{ s.book_image | image_url: width: 160 }}{% endif %}"},"tiers":[
 {%- for v in product.variants -%}
   {%- assign n = v.title | split: ' ' | first | plus: 0 -%}
   {%- assign gift = 0 -%}{%- if n == 3 -%}{%- assign gift = s.gift_3 -%}{%- elsif n == 5 -%}{%- assign gift = s.gift_5 -%}{%- endif -%}

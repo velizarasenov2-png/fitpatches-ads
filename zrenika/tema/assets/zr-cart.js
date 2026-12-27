@@ -72,6 +72,7 @@
     });
     items.innerHTML=html||'<p class="zr-dr__empty">Количката е празна.</p>';
     if(focus){ var f=items.querySelector('['+focus+']:not([disabled])')||items.querySelector('[data-inc]'); if(f){ f.focus(); } }
+    $('[data-shiprow]').hidden=!(D.ship>0&&packs>=D.ship);
     $('[data-total]').textContent=m(v.total); $('[data-saverow]').hidden=!(save>0); $('[data-save]').textContent='−'+m(save);
     root.classList.toggle('empty',!count); bubble(count); bar(); lastPacks=packs;
   }
