@@ -19,7 +19,7 @@
   </aside>
 </div>
 <script type="application/json" id="zrDrawerData">
-{"name":{{ product.title | json }},"book":{"title":{{ s.book_title | default: "" | json }},"min":{{ s.book_min | default: 3 }},"img":"{% if s.book_image != blank %}{{ s.book_image | image_url: width: 160 }}{% endif %}"},"tiers":[
+{"id":{{ product.id }},"name":{{ product.title | json }},"book":{"title":{{ s.book_title | default: "" | json }},"min":{{ s.book_min | default: 3 }},"img":"{% if s.book_image != blank %}{{ s.book_image | image_url: width: 160 }}{% endif %}"},"tiers":[
 {%- for v in product.variants -%}
   {%- assign n = v.title | split: ' ' | first | plus: 0 -%}
   {%- assign gift = 0 -%}{%- if n == 3 -%}{%- assign gift = s.gift_3 -%}{%- elsif n == 5 -%}{%- assign gift = s.gift_5 -%}{%- endif -%}

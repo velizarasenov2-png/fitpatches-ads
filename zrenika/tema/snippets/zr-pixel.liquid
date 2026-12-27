@@ -1,0 +1,26 @@
+{%- comment -%}
+  Meta Pixel: PageView, ViewContent, AddToCart. InitiateCheckout и Purchase ги праща middleware.bg, затова тук ги няма.
+  Тръгва само ако посетителят не е отказал маркетингови бисквитки (Shopify Customer Privacy). id, product
+{%- endcomment -%}
+{%- assign px = id | strip -%}
+{%- if px != blank -%}
+<script>
+(function(){
+  if(window.Shopify&&Shopify.designMode){ return; }
+  var on=false, late=[];
+  function start(){
+    if(on){ return; } on=true;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init',{{ px | json }}); fbq('track','PageView');
+    late.forEach(function(a){ fbq('track',a[0],a[1]); }); late=[];
+  }
+  window.zrPixel=function(n,o){ if(on){ fbq('track',n,o); } else { late.push([n,o]); } };
+  {%- if product != blank -%}
+  zrPixel('ViewContent',{content_type:'product_group',content_ids:[{{ product.id }}],content_name:{{ product.title | json }},value:{{ product.selected_or_first_available_variant.price | divided_by: 100.0 }},currency:{{ cart.currency.iso_code | json }}});
+  {%- endif -%}
+  document.addEventListener('visitorConsentCollected',function(e){ if(e.detail&&e.detail.marketingAllowed){ start(); } });
+  function ask(){ window.Shopify.loadFeatures([{name:'consent-tracking-api',version:'0.1'}],function(err){ var p=Shopify.customerPrivacy; if(!err&&p&&p.marketingAllowed()){ start(); } }); }
+  if(window.Shopify&&Shopify.loadFeatures){ ask(); } else { window.addEventListener('load',function(){ if(window.Shopify&&Shopify.loadFeatures){ ask(); } }); }
+})();
+</script>
+{%- endif -%}

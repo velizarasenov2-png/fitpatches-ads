@@ -135,6 +135,6 @@
   },true);
   paint({packs:0,price:0,old:0,gifts:0,total:0});
   if(Number(root.dataset.count)){ refresh(); }
-  window.zrCart={open:open,close:close,has:function(id){ return !!BY[id]; },add:function(id){ open(); set(BY[id].packs); }};
+  window.zrCart={open:open,close:close,has:function(id){ return !!BY[id]; },add:function(id){ var t=BY[id]; open(); set(t.packs); if(window.zrPixel){ window.zrPixel('AddToCart',{content_type:'product_group',content_ids:[D.id],content_name:D.name,value:t.price/100,currency:'EUR',num_items:t.packs}); } }};
   if(/[?&#]kolichka/.test(location.href)){ open(); }
 })();

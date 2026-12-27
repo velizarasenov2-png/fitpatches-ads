@@ -5,6 +5,7 @@
 {%- endcomment -%}
 {%- if url contains 'co.middleware.bg/' -%}
   {%- assign mw = url | split: 'co.middleware.bg' | last | split: '"' | first | split: "'" | first | split: '>' | first | strip -%}
+  <script>if(window.Shopify){ Shopify.locale='bg'; } // езикът на магазина е английски, а формата на middleware.bg го следва</script>
   <script src="https://co.middleware.bg{{ mw | escape }}" defer></script>
   <script>
   // след поръчка middleware.bg праща към страницата на Shopify с номера; сменяме я с /pages/thank-you
