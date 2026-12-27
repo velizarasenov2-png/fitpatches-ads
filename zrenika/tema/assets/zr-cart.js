@@ -64,6 +64,9 @@
         +(v.gifts?'<p class="zr-dr__gift">'+GIFT+sh(v.gifts)+' подарък</p>':'')+'</div><button type="button" class="zr-dr__rm" data-rm aria-label="Премахни">'+TRASH+'</button></div>'
         +'<div class="zr-dr__line">'+qty(packs,1)+'<p class="zr-dr__price">'+(ls?'<s>'+m(v.old)+'</s> ':'')+'<b>'+m(v.price)+'</b></p></div>'+(ls?'<p class="zr-dr__save">Спестяваш '+m(ls)+'</p>':'')+'</div></div>';
     }
+    if(D.book&&D.book.title&&packs>=D.book.min){
+      html+='<div class="zr-dr__book">'+(D.book.img?'<img src="'+esc(D.book.img)+'" width="44" height="66" alt="">':'')+'<div><h3>'+esc(D.book.title)+'</h3><p class="zr-dr__gift">'+GIFT+'Подарък</p></div></div>';
+    }
     others.forEach(function(it){
       html+='<div class="zr-dr__it" data-key="'+esc(it.key)+'" data-q="'+it.quantity+'">'+(it.image?'<img src="'+esc(it.image)+'" width="86" height="86" alt="">':'')+'<div class="zr-dr__mid"><div class="zr-dr__top"><h3>'+esc(it.product_title)+'</h3><button type="button" class="zr-dr__rm" data-rm aria-label="Премахни">'+TRASH+'</button></div><div class="zr-dr__line">'+qty(it.quantity,1)+'<p class="zr-dr__price"><b>'+m(it.final_line_price)+'</b></p></div></div></div>';
     });
@@ -102,6 +105,11 @@
     syncing=(loading||Promise.resolve()).then(loop).then(function(c){ syncing=null; render(c); var b=waiting; waiting=null; if(b){ b.click(); } },function(e){ syncing=null; waiting=null; return refresh().then(function(){ $('[data-err]').textContent=(e&&e.message)||'Нещо се обърка. Опитай пак.'; }); });
     return syncing;
   }
+  // страницата „Благодаря“ показва е-книгата според броя шишета в поръчката
+  window.addEventListener('click',function(e){
+    if(!(e.target instanceof Element)||!e.target.closest('#zrDrawer .zr-dr__go, #zrDrawer .mw-btn-modal')){ return; }
+    try{ localStorage.setItem('zrPacks',packs); }catch(x){}
+  },true);
   // поръчката изчаква обновяването: middleware.bg чете количката точно при натискането
   window.addEventListener('click',function(e){
     if(!syncing||!(e.target instanceof Element)){ return; } var b=e.target.closest('#zrDrawer .zr-dr__go, #zrDrawer .mw-btn-modal'); if(!b){ return; }

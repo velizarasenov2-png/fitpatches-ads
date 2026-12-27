@@ -12,6 +12,9 @@
         "image_5": "shopify://shop_images/zrenika-pack-5.png",
         "gift_3": 1,
         "gift_5": 2,
+        "book_title": "Е-книга „7 дни грижа за очите“",
+        "book_image": "shopify://shop_images/zrenika-e-kniga.jpg",
+        "book_min": 3,
         "cart_button": "Преминаване към плащане"
       }
     }

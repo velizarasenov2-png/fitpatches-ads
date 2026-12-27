@@ -2,9 +2,16 @@
   <span class="zr-ty__ok">{%- render 'zr-icon', name: 'check', size: 38, stroke: 2.6 -%}</span>
   <h1>{{ section.settings.heading }}</h1>
   <p class="zr-ty__txt">{{ section.settings.text }}</p>
+  {%- if section.settings.book_url != blank -%}
+    <div class="zr-ty__book" data-book data-min="{{ section.settings.book_min }}"{% unless request.design_mode %} hidden{% endunless %}>
+      {%- if section.settings.book_image -%}<img src="{{ section.settings.book_image | image_url: width: 240 }}" width="92" height="138" alt="">{%- endif -%}
+      <div><h3>{{ section.settings.book_title }}</h3><p>{{ section.settings.book_text }}</p><a class="zr-btn zr-btn--auto" href="{{ section.settings.book_url | escape }}" target="_blank" rel="noopener">{{ section.settings.book_button }}</a></div>
+    </div>
+    <script>(function(){ var b=document.querySelector('[data-book]'), n=0; try{ n=Number(localStorage.getItem('zrPacks')); }catch(e){} if(b&&n>=Number(b.dataset.min)){ b.hidden=false; } })();</script>
+  {%- endif -%}
   {%- if section.blocks.size > 0 -%}<ul role="list">{%- for b in section.blocks -%}<li {{ b.shopify_attributes }}>{%- render 'zr-icon', name: b.settings.icon, size: 26 -%}<p><b>{{ b.settings.title }}</b>{{ b.settings.text }}</p></li>{%- endfor -%}</ul>{%- endif -%}
   {%- if section.settings.button != blank -%}<a class="zr-btn zr-btn--auto" href="{{ routes.root_url }}">{{ section.settings.button }}</a>{%- endif -%}
 </div></section>
 {% schema %}
-{"name":"Zrenika: благодарим","class":"section","settings":[{"type":"inline_richtext","id":"heading","label":"Заглавие","default":"Благодарим ти за поръчката!"},{"type":"inline_richtext","id":"text","label":"Текст"},{"type":"text","id":"button","label":"Бутон"}],"blocks":[{"type":"step","name":"Ред","settings":[{"type":"select","id":"icon","label":"Икона","default":"clock","options":[{"value":"clock","label":"Час"},{"value":"bag","label":"Пакет"},{"value":"pill","label":"Капсула"},{"value":"shield","label":"Щит"},{"value":"check","label":"Отметка"}]},{"type":"text","id":"title","label":"Удебелено"},{"type":"text","id":"text","label":"Текст"}]}],"presets":[{"name":"Zrenika: благодарим"}]}
+{"name":"Zrenika: благодарим","class":"section","settings":[{"type":"inline_richtext","id":"heading","label":"Заглавие","default":"Благодарим ти за поръчката!"},{"type":"inline_richtext","id":"text","label":"Текст"},{"type":"text","id":"button","label":"Бутон"},{"type":"header","content":"Е-книга подарък"},{"type":"text","id":"book_url","label":"Линк към PDF","info":"Празно = скрито"},{"type":"image_picker","id":"book_image","label":"Корица"},{"type":"text","id":"book_title","label":"Име"},{"type":"text","id":"book_text","label":"Текст"},{"type":"text","id":"book_button","label":"Бутон","default":"Отвори книгата"},{"type":"range","id":"book_min","label":"От колко шишета","min":1,"max":10,"step":1,"default":3}],"blocks":[{"type":"step","name":"Ред","settings":[{"type":"select","id":"icon","label":"Икона","default":"clock","options":[{"value":"clock","label":"Час"},{"value":"bag","label":"Пакет"},{"value":"pill","label":"Капсула"},{"value":"shield","label":"Щит"},{"value":"check","label":"Отметка"}]},{"type":"text","id":"title","label":"Удебелено"},{"type":"text","id":"text","label":"Текст"}]}],"presets":[{"name":"Zrenika: благодарим"}]}
 {% endschema %}

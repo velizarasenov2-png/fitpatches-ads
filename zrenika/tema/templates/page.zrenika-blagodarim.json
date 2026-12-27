@@ -36,7 +36,13 @@
       "settings": {
         "heading": "Благодарим ти <em>за поръчката!</em>",
         "text": "Приехме я и вече я приготвяме. Твоята Zrenika пристига за 1–3 работни дни.",
-        "button": "Към началото"
+        "button": "Към началото",
+        "book_url": "https://cdn.shopify.com/s/files/1/1115/0101/7425/files/zrenika-7-dni-grizha-za-ochite.pdf",
+        "book_image": "shopify://shop_images/zrenika-e-kniga.jpg",
+        "book_title": "Твоят подарък: „7 дни грижа за очите“",
+        "book_text": "Е-книга със съвети и упражнения за всеки ден. Отвори я и я запази на телефона си.",
+        "book_button": "Отвори книгата",
+        "book_min": 3
       }
     }
   },

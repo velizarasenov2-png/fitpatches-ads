@@ -50,7 +50,10 @@
             "note": "За 3 месеца",
             "badge": "Взимаш 3, плащаш 2",
             "image": "shopify://shop_images/zrenika-pack-3.png",
-            "selected": false
+            "selected": false,
+            "gift_image": "shopify://shop_images/zrenika-e-kniga.jpg",
+            "gift_title": "Е-книга „7 дни грижа за очите“",
+            "gift_text": "Съвети и упражнения"
           }
         },
         "b7": {
@@ -61,7 +64,10 @@
             "note": "За 5 месеца",
             "badge": "Най-изгоден",
             "image": "shopify://shop_images/zrenika-pack-5.png",
-            "selected": true
+            "selected": true,
+            "gift_image": "shopify://shop_images/zrenika-e-kniga.jpg",
+            "gift_title": "Е-книга „7 дни грижа за очите“",
+            "gift_text": "Съвети и упражнения"
           }
         },
         "b8": {
