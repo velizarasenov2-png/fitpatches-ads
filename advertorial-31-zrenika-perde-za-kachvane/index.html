@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Здраве Днес™ — Нямате перде, а фаровете ви заслепяват?</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Open Sans',Arial,sans-serif;color:#1a1a1a;background:#f5f5f5;line-height:1.7;font-size:17px}
+a{color:#1565c0;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+
+.zr-topbar{background:#1a237e;color:#fff;padding:8px 16px;font-size:13px}
+.zr-topbar-inner{max-width:720px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.zr-logo{font-size:15px;font-weight:700;white-space:nowrap;letter-spacing:.3px}
+.zr-trending{font-size:12px;opacity:.85;display:flex;align-items:center;gap:6px}
+.zr-flag{width:20px;height:14px;border-radius:2px;vertical-align:middle}
+
+.zr-page{max-width:720px;margin:0 auto;background:#fff;padding:0 0 40px}
+.zr-breadcrumb{padding:10px 20px;font-size:12px;color:#666;border-bottom:1px solid #eee}
+.zr-breadcrumb a{color:#888;font-size:12px}
+
+.zr-article{padding:20px 20px 0}
+.zr-article h1{font-size:26px;line-height:1.3;margin-bottom:12px;color:#1a1a1a}
+.zr-article h1 span{font-weight:400}
+.zr-subhead{font-size:16px;line-height:1.5;color:#333;margin-bottom:14px;border-left:3px solid #e53935;padding-left:12px}
+.zr-ratings{display:flex;align-items:center;gap:8px;margin-bottom:16px;font-size:14px;color:#666}
+.zr-stars{color:#f5a623;font-size:18px;letter-spacing:1px}
+
+.zr-img-wrap{margin:20px 0;border-radius:6px;overflow:hidden}
+.zr-img-wrap img{width:100%;height:auto;display:block}
+
+.zr-byline{display:flex;align-items:center;gap:12px;margin:18px 0;padding:14px;background:#f8f9fa;border-radius:8px}
+.zr-byline-avatar{width:52px;height:52px;border-radius:50%;overflow:hidden;flex-shrink:0}
+.zr-byline-avatar img{width:100%;height:100%;object-fit:cover}
+.zr-byline-name{font-weight:700;font-size:15px}
+.zr-byline-name .zr-tick{display:inline-block;width:16px;height:16px;background:#1565c0;border-radius:50%;color:#fff;font-size:10px;text-align:center;line-height:16px;margin-left:4px}
+.zr-byline-date{font-size:13px;color:#666}
+
+.zr-article p{margin-bottom:14px}
+.zr-dear{font-size:18px;font-weight:600;margin:20px 0 16px;color:#1a1a1a}
+
+.zr-pull{background:#f0f4ff;border-left:4px solid #1565c0;padding:14px 18px;margin:18px 0;font-style:italic;font-size:16px;border-radius:0 6px 6px 0;line-height:1.6}
+
+.zr-article h2{font-size:22px;margin:30px 0 16px;color:#1a1a1a;text-transform:uppercase;letter-spacing:.5px}
+
+.zr-stats{margin:20px 0;padding:16px;background:#fff5f5;border-radius:8px}
+.zr-stat-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px}
+.zr-stat-row:last-child{margin-bottom:0}
+.zr-stat-arrow{color:#e53935;font-size:18px;flex-shrink:0;margin-top:2px}
+.zr-stat-arrow::before{content:"⚠"}
+.zr-stat-text{font-size:15px;line-height:1.5}
+
+.zr-benefits{margin:20px 0;padding:0}
+.zr-benefit{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px;padding:10px 14px;background:#f0fff4;border-radius:6px}
+.zr-benefit-check{color:#2e7d32;font-size:18px;flex-shrink:0;font-weight:700}
+.zr-benefit-text{font-size:15px;line-height:1.5}
+
+.zr-tcard{background:#fff;border:1px solid #e0e0e0;border-radius:10px;padding:16px;margin-bottom:14px}
+.zr-thead{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.zr-tavatar{width:38px;height:38px;border-radius:50%;overflow:hidden;flex-shrink:0}
+.zr-tavatar img{width:100%;height:100%;object-fit:cover}
+.zr-tname{font-weight:600;font-size:14px}
+.zr-tbadge{color:#2e7d32;font-size:11px;font-weight:600;margin-left:6px}
+.zr-tstars{color:#f5a623;font-size:14px;letter-spacing:1px}
+.zr-tbody{font-size:15px;line-height:1.6;color:#333}
+
+.zr-cta{text-align:center;margin:28px 0}
+.zr-link{display:inline-block;background:#2e7d32;color:#fff;font-size:17px;font-weight:700;padding:16px 36px;border-radius:8px;text-decoration:none;letter-spacing:.3px;transition:background .2s}
+.zr-link:hover{background:#1b5e20}
+
+.zr-pricing{margin:24px 0;text-align:center}
+.zr-price-card{display:inline-block;background:#f8f9fa;border:2px solid #2e7d32;border-radius:12px;padding:20px 28px;text-align:center;margin:8px}
+.zr-price-old{font-size:14px;color:#999;text-decoration:line-through}
+.zr-price-new{font-size:28px;font-weight:700;color:#2e7d32}
+.zr-price-save{font-size:13px;color:#e53935;font-weight:600;margin-top:4px}
+.zr-price-per{font-size:12px;color:#666;margin-top:2px}
+
+.zr-guarantee{text-align:center;margin:24px 0;padding:20px;background:#fffde7;border-radius:10px;border:1px solid #fdd835}
+.zr-guarantee img{width:80px;margin:0 auto 10px}
+
+.zr-trust{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin:20px 0;padding:16px 0;border-top:1px solid #eee}
+.zr-badge-item{text-align:center;width:80px}
+.zr-badge-icon{font-size:28px;margin-bottom:4px}
+.zr-badge-label{font-size:11px;color:#666;line-height:1.3}
+
+.zr-update{margin:24px 0;border:2px solid #e53935;border-radius:10px;padding:16px;background:#fff5f5;text-align:center}
+.zr-update p{font-size:14px;margin-bottom:8px}
+
+.zr-comments{margin-top:30px;padding-top:20px;border-top:2px solid #eee}
+.zr-comments h3{font-size:16px;margin-bottom:14px;color:#333}
+.zr-comment{display:flex;gap:10px;margin-bottom:14px}
+.zr-cavatar{width:40px;height:40px;border-radius:50%;overflow:hidden;flex-shrink:0;background:#e0e0e0}
+.zr-cavatar img{width:100%;height:100%;object-fit:cover}
+.zr-comment-wrap{flex:1}
+.zr-cbubble{background:#f0f2f5;border-radius:12px;padding:10px 14px}
+.zr-cname{font-weight:700;font-size:13px;display:block;margin-bottom:2px}
+.zr-ctext{font-size:14px;line-height:1.5;color:#333}
+.zr-cmeta{font-size:12px;color:#999;margin-top:4px;display:flex;gap:6px;align-items:center}
+.zr-cmeta a{color:#666;font-weight:600;cursor:pointer}
+
+.zr-medication{margin:20px 0;padding:12px 16px;background:#fff3e0;border-radius:8px;font-size:13px;color:#666;line-height:1.5}
+
+.zr-footer{text-align:center;padding:20px;font-size:12px;color:#999;border-top:1px solid #eee;margin-top:30px}
+
+@media(max-width:600px){
+  .zr-article h1{font-size:21px}
+  .zr-article h2{font-size:18px}
+  .zr-article{padding:14px 14px 0}
+  .zr-byline{padding:10px}
+  .zr-link{font-size:15px;padding:14px 24px;display:block;margin:0 10px}
+  .zr-price-card{display:block;margin:8px 0}
+  .zr-trust{gap:12px}
+}
+</style>
+</head>
+<body>
+
+<div class="zr-topbar">
+  <div class="zr-topbar-inner">
+    <div class="zr-logo">Здраве Днес™</div>
+    <div class="zr-trending">
+      <img class="zr-flag" src="https://flagcdn.com/w40/bg.jpg" alt="BG">
+      <span>Актуално в България</span>
+    </div>
+  </div>
+</div>
+
+<div class="zr-page">
+  <div class="zr-breadcrumb"><a href="#">Начало</a> › <a href="#">Здраве</a> › Зрение</div>
+
+  <div class="zr-article">
+
+    <h1><span>Оптометрист:</span> „Нямате перде. А фаровете пак ви заслепяват. Ето какво може да е"</h1>
+
+    <div class="zr-subhead">Елена беше сигурна, че има перде. Прегледът показа друго: <strong>тънък жълт пигмент в центъра на окото.</strong> Вижте какво е това и <strong>какво направи тя.</strong></div>
+
+    <div class="zr-img-wrap"><img src="img/hero.jpg" alt="Око с луч светлина"></div>
+
+    <div class="zr-byline">
+      <div class="zr-byline-avatar"><img src="img/expert.jpg" alt="Мария Георгиева"></div>
+      <div>
+        <div class="zr-byline-name">Мария Георгиева, оптометрист</div>
+        <div class="zr-byline-date">Рекламна статия. Мария и Елена са измислени герои.</div>
+      </div>
+    </div>
+
+    <p class="zr-dear">Скъпи приятелю, който се притеснява за зрението си,</p>
+
+    <p>Ако вече сте били на преглед и са ви казали, че нямате перде…</p>
+
+    <p>А фаровете на колите все така ви заслепяват вечер…</p>
+
+    <p>И се питате <em>„Тогава какво ми е?"</em>…</p>
+
+    <p>Тогава прочетете следващите редове. В тях е нещо, <strong>за което на преглед рядко остава време.</strong></p>
+
+    <p>А ако още не сте били на преглед, започнете оттам. Замъгленото зрение винаги се проверява първо от очен лекар.</p>
+
+    <p><strong>Казвам се Мария Георгиева.</strong> Аз съм оптометрист.</p>
+
+    <p>Дълго време казвах на хората с чиста леща едно и също:</p>
+
+    <div class="zr-pull">„Нямате перде. Всичко е наред."</div>
+
+    <p>Тогава една пациентка дойде в кабинета ми и <strong>промени всичко.</strong></p>
+
+    <p>Ето какво стана.</p>
+
+    <!-- SECTION: THE PATIENT WHO CHANGED EVERYTHING -->
+    <h2>Пациентката, която промени всичко</h2>
+
+    <div class="zr-img-wrap"><img src="img/patient.jpg" alt="Жена в чакалня на очен лекар"></div>
+
+    <p>Казваше се Елена. 58 години. Дойде при мен, защото <strong>беше сигурна, че има перде (катаракта).</strong></p>
+
+    <p>Елена седна, погледна ме и каза:</p>
+
+    <div class="zr-pull">„Мария, фаровете ме заслепяват толкова, че спрях да карам вечер. Мъжът ми ме вози като инвалид. Перде ли е?"</div>
+
+    <p>Не беше ядосана. Беше… уплашена. Мислеше, че животът ѝ без шофиране е свършил.</p>
+
+    <p>Прегледах я цялата. Измерих и пигмента в центъра на окото, което рядко се прави. Резултатът ме изненада.</p>
+
+    <p><strong>Нямаше перде.</strong></p>
+
+    <p>Лещата беше чиста. Роговицата — наред. Очното дъно — без видими промени.</p>
+
+    <p>Но макулният пигмент — златистият щит в центъра на ретината — <strong style="color:#e53935;">беше тънък.</strong></p>
+
+    <div class="zr-pull">„Елена, нямате перде. Но жълтият пигмент, който пази центъра на окото ви, е тънък. А за него може да се направи нещо."</div>
+
+    <p>Елена ме погледна с облекчение, смесено с объркване.</p>
+
+    <p>И тогава си помислих колко ли хора чуват „всичко е наред" и пак не смеят да карат вечер.</p>
+
+    <!-- SECTION: THE REAL ROOT CAUSE -->
+    <h2>Защо фаровете заслепяват, когато няма перде</h2>
+
+    <div class="zr-img-wrap"><img src="img/rootcause.jpg" alt="Напречен разрез на окото"></div>
+
+    <p>След Елена седнах и прочетох каквото има по темата. Ето го накратко.</p>
+
+    <p>В центъра на ретината ви има малка зона, наречена <strong>макула</strong>. Тя отговаря за детайлното зрение — четенето, разпознаването на лица, шофирането.</p>
+
+    <p>Макулата е покрита с тънък слой жълт пигмент, изграден от два каротеноида: <strong>лутеин</strong> и <strong>зеаксантин</strong>.</p>
+
+    <p>Когато този пигмент е гъст и здрав, той работи като слънчеви очила отвътре: филтрира агресивната синя светлина и предпазва клетките на ретината от окислителен стрес.</p>
+
+    <div class="zr-img-wrap"><img src="img/pigment.jpg" alt="Как макулният пигмент защитава ретината"></div>
+
+    <p>Но тялото не може да си го направи само. Ако лутеинът в храната е малко, <strong>пигментът остава тънък.</strong></p>
+
+    <p>И когато е тънък:</p>
+
+    <div class="zr-stats">
+      <div class="zr-stat-row"><span class="zr-stat-arrow"></span><div class="zr-stat-text"><strong>Фаровете ви заслепяват</strong> — до ретината стига повече синя светлина</div></div>
+      <div class="zr-stat-row"><span class="zr-stat-arrow"></span><div class="zr-stat-text"><strong>Контрастът е по-слаб</strong> — по-трудно се различават близки цветове</div></div>
+      <div class="zr-stat-row"><span class="zr-stat-arrow"></span><div class="zr-stat-text"><strong>Очите се уморяват по-лесно</strong> — най-вече пред екран</div></div>
+      <div class="zr-stat-row"><span class="zr-stat-arrow"></span><div class="zr-stat-text"><strong>Възстановяването от ярка светлина отнема повече време</strong></div></div>
+    </div>
+
+    <p><strong>И ето ключовото:</strong> тънкият макулен пигмент не е перде. Не се вижда на стандартен преглед. Лекарят гледа лещата, тя е чиста, и ви казва истината: нямате перде.</p>
+
+    <p>Просто за пигмента <strong>никой не е отварял дума.</strong></p>
+
+    <!-- SECTION: THE NUTRIENT THAT REBUILDS THE SHIELD -->
+    <h2>Хранителните вещества, които възстановяват щита</h2>
+
+    <div class="zr-img-wrap"><img src="img/lutein.jpg" alt="Невен — естествен източник на лутеин"></div>
+
+    <p>Пигментът се прави от две вещества.</p>
+
+    <p><strong>Лутеин и зеаксантин — двата каротеноида, от които е изграден макулният пигмент.</strong></p>
+
+    <p>Те не се произвеждат от тялото. Единственият начин да ги получите е чрез храната или добавка.</p>
+
+    <p>И ето какво показват изследванията:</p>
+
+    <div class="zr-stats" style="background:#f0f8ff">
+      <div class="zr-stat-row"><span style="flex-shrink:0;font-size:17px">📊</span><div class="zr-stat-text"><strong>Университетът в Джорджия, 2014 г.</strong> (проф. Хамънд, 115 участници): след една година с лутеин и зеаксантин очите <strong>се възстановяват по-бързо след силна светлина</strong> и различават по-добре цветовете.</div></div>
+      <div class="zr-stat-row"><span style="flex-shrink:0;font-size:17px">📊</span><div class="zr-stat-text"><strong>Stringham, 2017 г.</strong> (списание Foods): при хора, работещи на екран, с лутеин и зеаксантин <strong>умората на очите е с около 30% по-малка</strong> след 6 месеца. Дозата е била по-висока.</div></div>
+      <div class="zr-stat-row"><span style="flex-shrink:0;font-size:17px">📊</span><div class="zr-stat-text"><strong>Berendschot, 2000 г.:</strong> нивата на лутеин в кръвта се повишават <strong>около 5 пъти</strong> още през първия месец на прием.</div></div>
+    </div>
+
+    <p>С други думи: макулният пигмент може да се изгради отново. Не за дни. Но за <strong>седмици и месеци</strong> — с достатъчно лутеин и зеаксантин.</p>
+
+    <!-- SECTION: WHAT I FOUND -->
+    <h2>Какво намери Елена</h2>
+
+    <p>Елена си потърси добавка сама. Следващия път ми донесе шишенцето да видя етикета. Казваше се <strong>Zrenika</strong>. На него пишеше:</p>
+
+    <div class="zr-benefits">
+      <div class="zr-benefit"><span class="zr-benefit-check">✓</span><div class="zr-benefit-text"><strong>Лутеин 10 mg</strong> (от невен) — основният каротеноид на макулата</div></div>
+      <div class="zr-benefit"><span class="zr-benefit-check">✓</span><div class="zr-benefit-text"><strong>Зеаксантин 2 mg</strong> — вторият каротеноид, концентриран в самия център на макулата</div></div>
+      <div class="zr-benefit"><span class="zr-benefit-check">✓</span><div class="zr-benefit-text"><strong>Боровинков екстракт 150 mg</strong> (25% антоцианини)</div></div>
+      <div class="zr-benefit"><span class="zr-benefit-check">✓</span><div class="zr-benefit-text"><strong>Цинк 6 mg</strong> — допринася за поддържане на нормално зрение*</div></div>
+      <div class="zr-benefit"><span class="zr-benefit-check">✓</span><div class="zr-benefit-text"><strong>Витамин C 100 mg + Витамин E 30 mg</strong> — допринасят за защита на клетките от окислителен стрес*</div></div>
+    </div>
+
+    <p>Формулата е в капсули. Една на ден. С чаша вода, и денят продължава.</p>
+
+    <div class="zr-img-wrap"><img src="img/product.jpg" alt="Zrenika, 30 капсули"></div>
+
+    <p>Елена реши да я пие 90 дни и да си води дневник: какво вижда и кога фаровете я заслепяват.</p>
+
+    <p><strong>Ето какво се случи:</strong></p>
+
+    <p><strong>Месец 1:</strong> Елена не забелязва голяма промяна. „Може би очите малко по-малко се уморяват от телефона вечер." Нищо драматично.</p>
+
+    <p><strong>Месец 2:</strong> „Мария, вчера шофирах до Пловдив привечер и за пръв път от година не помолих мъжа ми да поеме." Контрастът се подобрява. Цветовете са по-ярки.</p>
+
+    <p><strong>Месец 3:</strong> „Снощи се прибирах от Стара Загора по магистралата. <strong>Срещу мен идваше кола след кола, а аз просто си карах.</strong>"</p>
+
+    <!-- SECTION: THIS FORMULA HAS HELPED HUNDREDS -->
+    <h2>Една капсула на ден</h2>
+
+    <div class="zr-img-wrap"><img src="img/benefit.jpg" alt="Ясно зрение"></div>
+
+    <p>Формулата е лесна за прием: <strong>1 капсула на ден</strong>, с чаша вода. Не е лекарство. Не замества прегледа при очен лекар. Дава ви двете вещества, от които е направен пигментът.</p>
+
+    <p>Пигментът се трупа бавно. Затова мислете в месеци, не в дни.</p>
+
+    <!-- SECTION: HOW TO GET IT -->
+    <h2>Как да си я вземете</h2>
+
+    <p>Формулата <strong>не се продава в аптеки.</strong> Не я търсете на рафтовете между витамините — няма я там.</p>
+
+    <p>Единственият начин да я поръчате е <strong>онлайн, от официалния сайт.</strong></p>
+
+    <p>В момента има три варианта:</p>
+
+    <div class="zr-pricing">
+      <div class="zr-price-card">
+        <div style="font-weight:600;margin-bottom:4px">1 опаковка</div>
+        <div class="zr-price-new">18,90 €</div>
+        <div class="zr-price-per">0,63 € на ден</div>
+      </div>
+      <div class="zr-price-card" style="border-color:#f5a623;position:relative">
+        <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#f5a623;color:#1a1a1a;font-size:11px;font-weight:700;padding:2px 10px;border-radius:10px;white-space:nowrap">ЗА 3 МЕСЕЦА</div>
+        <div style="font-weight:600;margin-bottom:4px">3 опаковки</div>
+        <div class="zr-price-old">56,70 €</div>
+        <div class="zr-price-new">37,80 €</div>
+        <div class="zr-price-save">Спестявате 18,90 €</div>
+        <div class="zr-price-per">0,42 € на ден</div>
+      </div>
+      <div class="zr-price-card" style="border-color:#e53935;position:relative">
+        <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#e53935;color:#fff;font-size:11px;font-weight:700;padding:2px 10px;border-radius:10px;white-space:nowrap">НАЙ-ИЗГОДЕН</div>
+        <div style="font-weight:600;margin-bottom:4px">5 опаковки</div>
+        <div class="zr-price-old">94,50 €</div>
+        <div class="zr-price-new">56,70 €</div>
+        <div class="zr-price-save">Спестявате 37,80 €</div>
+        <div class="zr-price-per">0,38 € на ден — колкото едно кафе</div>
+      </div>
+    </div>
+
+    <p style="text-align:center"><strong>Най-изгодни са 5 опаковки:</strong> плащате колкото за 3, а имате за 5 месеца без прекъсване.</p>
+
+    <div class="zr-cta">
+      <a href="https://zrenika.com/products/zrenika" class="zr-link">ПОРЪЧАЙТЕ СЕГА →</a>
+    </div>
+
+    <!-- SECTION: WHAT TO DO NEXT -->
+    <h2>Какво да направите сега</h2>
+
+    <p>Натиснете зеления бутон по-горе. Ще ви отведе директно до официалния сайт.</p>
+
+    <p>Там избирате колко опаковки искате и попълвате данните си.</p>
+
+    <p>Защо 3 или 5 опаковки, а не една?</p>
+
+    <p>Първо, защото пигментът се трупа с месеци. <strong>Три опаковки са за 90 дни.</strong></p>
+
+    <p>Второ, защото с повече опаковки <strong>цената на ден пада до 0,38 €</strong> — по-малко от едно кафе.</p>
+
+    <p>И трето, защото ако познавате някого с подобен проблем — съпруг, родител, приятелка — може да споделите с тях.</p>
+
+    <div class="zr-cta">
+      <a href="https://zrenika.com/products/zrenika" class="zr-link">ПОРЪЧАЙТЕ СЕГА →</a>
+    </div>
+
+    <!-- SECTION: REMEMBER -->
+    <h2>Помислете за следващото вечерно пътуване</h2>
+
+    <p>Навън вече е тъмно. Някой трябва да закара внучката, да вземе дъщерята от гарата, да се прибере от гости.</p>
+
+    <p>Елена отново сяда зад волана сама. <strong>Мъжът ѝ вече се вози отдясно.</strong></p>
+
+    <div class="zr-cta">
+      <a href="https://zrenika.com/products/zrenika" class="zr-link">ПОРЪЧАЙТЕ СЕГА →</a>
+    </div>
+
+    <!-- UPDATE BOX -->
+    <div class="zr-update">
+      
+      <p><strong>ЗАБЕЛЕЖКА:</strong> Формулата НЕ се продава в аптеки. Само от официалния сайт.</p>
+      <a href="https://zrenika.com/products/zrenika" class="zr-link" style="font-size:14px;padding:12px 20px;margin-top:10px">ПОРЪЧАЙТЕ СЕГА →</a>
+    </div>
+
+    <!-- MEDICATION LINE -->
+    <div class="zr-medication">
+      * Одобрени здравни претенции: Цинкът допринася за поддържане на нормално зрение. Витамин C, витамин E и цинк допринасят за защита на клетките от окислителен стрес. Хранителна добавка. Не е лекарство. Не замества разнообразното и балансирано хранене и здравословния начин на живот. Ако пиете лекарства или имате заболяване на очите, първо питайте лекаря си. При замъглено зрение отидете на преглед.
+    </div>
+
+    <div class="zr-footer">
+      © 2026 Здраве Днес™ · Рекламна статия
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
