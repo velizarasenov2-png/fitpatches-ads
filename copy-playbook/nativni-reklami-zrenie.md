@@ -74,3 +74,24 @@
 Visiovance и Neurobella (главните им страници) пускат почти само видео и водят направо към продукта. ZeaForce също е главно видео.
 
 Само снимките на страница: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=image&view_all_page_id=<page id>
+
+## Бранд с други ъгли: Clarea Vision (Испания), 28.12.2026
+
+Страница „Dr. Javier Soler“ (1419486394588596), 18 активни реклами, 15 различни куки. Капсули в масло с омега-3: 12 съставки (маки, астаксантин, лутеин, зеаксантин, DHA 250 mg, цинк, витамини A и B2). Всички реклами водят направо към продукта (clareavision.com/products/clarea-cuida-tu-vista). Дългите нейтив снимки (1 300–4 850 думи) са самият адверториал. 60 дни гаранция.
+
+Ъгли и куки:
+- **Сухо око в менопаузата** (главният): „El ojo seco en la menopausia no se arregla con más gotas. Se nutre desde dentro.“ / „Se llama evaporación silenciosa…“ / „Arenilla al despertar, ojos rojos, escozor a las seis de la tarde…“ (ID 1158497583833323, 1186732360630496, 1165361849537579)
+- **Медицинска сестра от очното с 22 години стаж** се оказва пациентка: „Me importa una mierda si esto te ofende… Estás literalmente evaporando cada euro que gastas en colirios.“ (1545750725284620, 3 681 думи)
+- **Екран 8 часа, очилата със син филтър са хвърлени пари** (същият шаблон, разказва оптометрист): „…ningún trabajador que pasa 8 horas delante de una pantalla quiere escuchar. Estás literalmente tirando tu dinero en gafas con filtro azul.“ (1160243753647258, 3 961 думи)
+- **Екран след 5 следобед:** „Ojos pesados y ardientes a partir de las 5, visión borrosa unos segundos al apartar la vista del ordenador…“ (4667007863581140)
+- **Унижение от снахата:** „Escuché cómo mi nuera le susurraba a mi hijo en el pasillo de mi propia casa que no me dejara recoger a los niños en coche por la tarde…“ (1659098069304906, 3 308 думи)
+- **Бунт срещу офталмолога:** „Mandé a tomar por cul* a mi oftalmólogo en su propia consulta… hice en 12 semanas lo que él no fue capaz de hacer en 3 años.“ (1138917232305733, 4 850 думи)
+- **Обратна психология:** „Por favor, no compres estas cápsulas.“ (1899137447941431)
+- **Седмица по седмица за 90 дни:** „Esto es lo que puede pasar en tus ojos en 90 días si tomas una cápsula de CLAREA tras el desayuno“ (1737677484620437)
+- Офертата: „El 92% de clientes notaron menos fatiga visual frente a las pantallas…“, „Quedan pocas unidades“, 60 дни гаранция.
+
+Какво става за Zrenika:
+- **Екранът и уморените очи – да.** Има изследване: Stringham и кол., Foods 2017, PMID 28661438 (Университет на Джорджия): 6 месеца лутеин и зеаксантин при хора с много екранно време; пигментът се е сгъстил, напрежението и умората на очите и главоболието са намалели с около 30%. Дозата там е по-висока от 10 + 2 mg и изследването е платено от производителя на суровината (OmniActive), затова се казва като „при изследване с лутеин и зеаксантин“, а не като резултат на Zrenika.
+- **Сухо око в менопаузата – не.** В Zrenika няма омега-3, а лутеинът не е за сълзите. Би било невярно.
+- **Снахата, която шепне на сина, и сестрата от очното, която става пациентка – да, като структура** (публично унижение, експерт отвътре).
+- „92% от клиентите“ и „остават малко бройки“ не се взимат без истински данни.
