@@ -61,3 +61,16 @@
 - Медицински работник отказва: „I'm a surgical tech and I've been assisting on eye injections for 28 years, but last month I said no to my own…“
 - Историята на майката: „My mother was on eye injections for 8 years.“
 - Оферти: Black Friday до 75%, „You have 24 hours left.“, „back in stock, for now“.
+
+## Кой пуска главно нейтив снимки към адверториал (28.12.2026)
+
+| Бранд | Страница (page id) | Активни реклами със снимка | Накъде водят | Куки |
+|---|---|---|---|---|
+| **ClearVision** (стъкло, не добавка) | SafeRoad Magazine USA (872408529281576) | **253** от 1 142 | почти всички към адверториали: /pages/adv-accdnt-1, /pages/winter-n-adv-a-1, /pages/adv-fog-n-a-1 | „My mother killed a 28-year-old father on his way home to his children.“ / „My dad killed a 31-year-old mother of two on Route 9 because he couldn't see her…“ / „"Let me drive, Bob."“ / „I handed my car keys to my daughter…“ / „Don't buy ClearVision until you know what happens at week twelve.“ |
+| **Bienovia** (Oculen и още 5–6 добавки) | Dario Pierce (1383043971567043) | **84**, всички са снимки | всички към адверториали на fr.bienovia.com (очи, черва, ХОББ, запек, рамо) | Очи: „Si vous souffrez de baisse de vue depuis des mois ou des années, lisez ceci.“ / „Si les lignes se tordent quand vous regardez la grille d'Amsler, et que chaque ophtalmo vous dit que c'est « l'âge »…“ / „Mon ophtalmo m'a dit que si je refusais les piqûres…“ |
+| Visiovance | Sarah Mitchell (139891552534000) | 3 (останалите са видео) | try.visiovance.com/visiovance/adv | „I'm a surgical tech and I've been assisting on eye injections for 28 years, but last month I said no to my own.“ |
+| Augenwunder | Gesundheitskompass (412896718570568) | 4 реклами за очи, снимки (в Meta не излизат при филтър „снимка“, вероятно са динамични) | листикъл ratgeber.gesundheits-kompass.net/sehkraft-liste-15/ | „10 mg Lutein, 2 mg Zeaxanthin…“ |
+
+Visiovance и Neurobella (главните им страници) пускат почти само видео и водят направо към продукта. ZeaForce също е главно видео.
+
+Само снимките на страница: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=image&view_all_page_id=<page id>
