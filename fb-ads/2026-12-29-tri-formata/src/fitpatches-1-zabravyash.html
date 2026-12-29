@@ -1,0 +1,57 @@
+<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>@font-face{font-family:'Sofia XC';font-weight:500;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia XC';font-weight:500;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-latin-500-normal.woff2);}
+@font-face{font-family:'Sofia XC';font-weight:800;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-cyrillic-800-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia XC';font-weight:800;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-latin-800-normal.woff2);}
+@font-face{font-family:'SSerif';font-weight:400;font-style:normal;src:url(fonts/source-serif-4-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'SSerif';font-weight:400;font-style:normal;src:url(fonts/source-serif-4-latin-400-normal.woff2);}
+@font-face{font-family:'SSerif';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-cyrillic-600-italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'SSerif';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-latin-600-italic.woff2);}
+@font-face{font-family:'Playfair';font-weight:500;font-style:normal;src:url(fonts/playfair-display-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Playfair';font-weight:500;font-style:normal;src:url(fonts/playfair-display-latin-500-normal.woff2);}
+@font-face{font-family:'Playfair';font-weight:600;font-style:italic;src:url(fonts/playfair-display-cyrillic-600-italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Playfair';font-weight:600;font-style:italic;src:url(fonts/playfair-display-latin-600-italic.woff2);}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;src:url(fonts/manrope-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;src:url(fonts/manrope-latin-500-normal.woff2);}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;src:url(fonts/manrope-cyrillic-700-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;src:url(fonts/manrope-latin-700-normal.woff2);}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;src:url(fonts/manrope-cyrillic-800-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;src:url(fonts/manrope-latin-800-normal.woff2);}
+@font-face{font-family:'Sofia';font-weight:400;font-style:normal;src:url(fonts/sofia-sans-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia';font-weight:400;font-style:normal;src:url(fonts/sofia-sans-latin-400-normal.woff2);}
+@font-face{font-family:'Sofia';font-weight:700;font-style:normal;src:url(fonts/sofia-sans-cyrillic-700-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia';font-weight:700;font-style:normal;src:url(fonts/sofia-sans-latin-700-normal.woff2);}
+@font-face{font-family:'InterD';font-weight:800;font-style:normal;src:url(fonts/InterDisplay-ExtraBold.otf)}
+@font-face{font-family:'InterD';font-weight:800;font-style:italic;src:url(fonts/InterDisplay-ExtraBoldItalic.otf)}
+@font-face{font-family:'InterD';font-weight:500;font-style:normal;src:url(fonts/InterDisplay-Medium.otf)}
+@font-face{font-family:'InterD';font-weight:500;font-style:italic;src:url(fonts/InterDisplay-MediumItalic.otf)}
+@font-face{font-family:'InterD';font-weight:600;font-style:normal;src:url(fonts/InterDisplay-SemiBold.otf)}
+@font-face{font-family:'InterD';font-weight:600;font-style:italic;src:url(fonts/InterDisplay-SemiBoldItalic.otf)}
+
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+.ad{position:relative;width:1080px;height:1350px;overflow:hidden}.abs{position:absolute}.c{left:0;right:0;text-align:center}
+
+body{font-family:InterD;color:#fff}.h{font-weight:800;text-transform:uppercase;line-height:1.02;letter-spacing:-.5px}
+.fade{font-style:italic;font-weight:800;text-transform:uppercase;line-height:1}
+.sub{font-weight:500;font-size:38px;opacity:.93}
+.l{font-style:italic;font-weight:600;font-size:40px;line-height:1.2}
+.big{font-weight:600;font-size:38px}
+.btn{left:240px;width:600px;height:92px;border:2.5px solid rgba(255,255,255,.75);border-radius:50px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:33px;letter-spacing:.3px}
+.body{font-weight:500;font-size:32px;line-height:1.3;opacity:.92}
+.ad{background:#A51D54}</style></head><body><div class="ad">
+<svg width="0" height="0" style="position:absolute"><filter id="er" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".075" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="13"/></filter></svg>
+<img class="abs" src="img/fp-logo.png" style="left:474px;top:26px;width:132px;filter:brightness(0) invert(1)">
+<div class="abs c h" style="top:178px;font-size:66px">Лепенката, с която</div>
+<div class="abs c fade" style="top:248px;font-size:134px;color:#D0799B;filter:url(#er)">Забравяш</div>
+<div class="abs c h" style="top:386px;font-size:66px">за хладилника</div>
+<div class="abs c sub" style="top:472px">И точно така я замислихме…</div>
+<div class="abs" style="left:262px;top:584px;width:290px;height:290px;border-radius:50%;background:#fff"></div>
+<div class="abs" style="left:704px;top:690px;width:140px;height:140px;border-radius:50%;background:#fff"></div>
+<div class="abs" style="left:300px;top:876px;width:160px;height:160px;border-radius:50%;background:#fff"></div>
+<img class="abs" src="img/pouch-camo.png" style="left:366px;top:540px;width:350px;height:500px">
+<div class="abs l" style="left:366px;width:350px;text-align:center;top:660px;font-size:37px">Лепиш я сутрин.</div>
+<div class="abs l" style="left:366px;width:350px;text-align:center;top:756px;font-size:37px">Обличаш се.</div>
+<div class="abs l" style="left:366px;width:350px;text-align:center;top:852px;font-size:37px">И в 21:00 хладилникът<br>си стои затворен.</div>
+<div class="abs c big" style="top:1062px">Това е цялата работа.</div>
+<div class="abs btn" style="top:1126px">ИСКАМ ДА ЗАБРАВЯ</div>
+<div class="abs c body" style="top:1240px">Кой не е стоял прав пред отворения хладилник,<br>с лъжица в ръка и „само една хапка“?</div>
+</div></body></html>

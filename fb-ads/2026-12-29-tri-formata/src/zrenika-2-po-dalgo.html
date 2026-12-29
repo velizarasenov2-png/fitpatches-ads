@@ -1,0 +1,49 @@
+<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>@font-face{font-family:'Sofia XC';font-weight:500;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia XC';font-weight:500;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-latin-500-normal.woff2);}
+@font-face{font-family:'Sofia XC';font-weight:800;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-cyrillic-800-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia XC';font-weight:800;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-latin-800-normal.woff2);}
+@font-face{font-family:'SSerif';font-weight:400;font-style:normal;src:url(fonts/source-serif-4-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'SSerif';font-weight:400;font-style:normal;src:url(fonts/source-serif-4-latin-400-normal.woff2);}
+@font-face{font-family:'SSerif';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-cyrillic-600-italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'SSerif';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-latin-600-italic.woff2);}
+@font-face{font-family:'Playfair';font-weight:500;font-style:normal;src:url(fonts/playfair-display-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Playfair';font-weight:500;font-style:normal;src:url(fonts/playfair-display-latin-500-normal.woff2);}
+@font-face{font-family:'Playfair';font-weight:600;font-style:italic;src:url(fonts/playfair-display-cyrillic-600-italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Playfair';font-weight:600;font-style:italic;src:url(fonts/playfair-display-latin-600-italic.woff2);}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;src:url(fonts/manrope-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;src:url(fonts/manrope-latin-500-normal.woff2);}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;src:url(fonts/manrope-cyrillic-700-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;src:url(fonts/manrope-latin-700-normal.woff2);}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;src:url(fonts/manrope-cyrillic-800-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;src:url(fonts/manrope-latin-800-normal.woff2);}
+@font-face{font-family:'Sofia';font-weight:400;font-style:normal;src:url(fonts/sofia-sans-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia';font-weight:400;font-style:normal;src:url(fonts/sofia-sans-latin-400-normal.woff2);}
+@font-face{font-family:'Sofia';font-weight:700;font-style:normal;src:url(fonts/sofia-sans-cyrillic-700-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia';font-weight:700;font-style:normal;src:url(fonts/sofia-sans-latin-700-normal.woff2);}
+@font-face{font-family:'InterD';font-weight:800;font-style:normal;src:url(fonts/InterDisplay-ExtraBold.otf)}
+@font-face{font-family:'InterD';font-weight:800;font-style:italic;src:url(fonts/InterDisplay-ExtraBoldItalic.otf)}
+@font-face{font-family:'InterD';font-weight:500;font-style:normal;src:url(fonts/InterDisplay-Medium.otf)}
+@font-face{font-family:'InterD';font-weight:500;font-style:italic;src:url(fonts/InterDisplay-MediumItalic.otf)}
+@font-face{font-family:'InterD';font-weight:600;font-style:normal;src:url(fonts/InterDisplay-SemiBold.otf)}
+@font-face{font-family:'InterD';font-weight:600;font-style:italic;src:url(fonts/InterDisplay-SemiBoldItalic.otf)}
+
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+.ad{position:relative;width:1080px;height:1350px;overflow:hidden}.abs{position:absolute}.c{left:0;right:0;text-align:center}
+
+.h2{font-size:78px;line-height:1.06;letter-spacing:-.5px}.s2{font-size:33px;line-height:1.32}
+.pill{left:290px;width:500px;height:94px;border-radius:50px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:31px;letter-spacing:.4px}
+.card{width:420px;border-radius:26px 26px 0 0;overflow:hidden;text-align:center}.tab{height:78px;display:flex;align-items:center;justify-content:center;font-size:33px}
+.card h3{font-weight:500;font-size:46px;margin-top:20px;line-height:1.1}.card p{font-size:28px;line-height:1.3;margin:14px 24px 0}
+.ph{position:absolute;left:102px;width:216px;height:216px;border-radius:50%;background-size:cover;background-position:center}
+body{font-family:Manrope;font-weight:500;color:#F3F8FF}.ad{background:linear-gradient(100deg,#1C4680 0%,#12294F 50%,#0A1833 100%)}
+.h2,.card h3{font-family:SSerif;font-weight:400}.h2{font-size:74px}.s2{font-size:30px}.tab{font-family:SSerif;font-style:italic;font-weight:600;background:#FFB224;color:#12294F}.card{background:rgba(169,203,234,.16);height:560px}.card p{font-size:26px}.card h3{font-size:42px}.pill{background:#fff;color:#12294F;font-size:29px}
+.list{left:0;right:0;bottom:0;height:84px;background:#0A1833;display:flex;align-items:center;justify-content:center;font-size:25px;letter-spacing:0;color:#DDEAF7}.list b{color:#FFB224;margin-right:10px;font-weight:700}</style></head><body><div class="ad">
+<img class="abs" src="img/neven.png" style="left:-170px;top:-60px;width:380px;transform:rotate(-18deg);filter:drop-shadow(0 20px 36px rgba(0,0,0,.4))">
+<img class="abs" src="img/zrenika-logo-white.png" style="left:402px;top:46px;width:276px">
+<div class="abs c h2" style="top:132px">Това заглавие е по-дълго<br>от списъка с активните<br>съставки в Zrenika</div>
+<div class="abs c s2" style="top:388px">За да знаеш какво пиеш, не ти трябва<br>диплома по химия. Гърбът на кутията<br>в шкафа може да не е съгласен…</div>
+<div class="abs pill" style="top:532px">ВИЖ КАКВО Е ВЪТРЕ</div>
+<div class="abs card" style="left:104px;top:660px;height:700px"><div class="tab">Слънчевият</div><h3>Лутеин</h3><p>10 mg от цвят на невен. На<br>този жълт цвят е кръстено<br>жълтото петно в окото.</p><p>Тялото не може да си го направи само.</p><div class="ph" style="top:372px;background-image:url(img/zrenika-neven.jpg);background-size:135%"></div></div>
+<div class="abs card" style="left:556px;top:660px;height:700px"><div class="tab">Тъмната</div><h3>Черна боровинка</h3><p>150 mg екстракт<br>с 25% антоцианини.</p><p>Същото мастилено синьо,<br>което не излиза<br>от бялата тениска.</p><div class="ph" style="top:372px;background-image:url(img/zrenika-cherna-borovinka.jpg);background-size:165%;background-position:50% 58%"></div></div>
+<div class="abs list"><span><b>Ето го списъка:</b>лутеин, зеаксантин, боровинка, цинк, витамин C, витамин E</span></div>
+</div></body></html>

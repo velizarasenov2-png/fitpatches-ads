@@ -1,0 +1,49 @@
+<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>@font-face{font-family:'Sofia XC';font-weight:500;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia XC';font-weight:500;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-latin-500-normal.woff2);}
+@font-face{font-family:'Sofia XC';font-weight:800;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-cyrillic-800-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia XC';font-weight:800;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-latin-800-normal.woff2);}
+@font-face{font-family:'SSerif';font-weight:400;font-style:normal;src:url(fonts/source-serif-4-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'SSerif';font-weight:400;font-style:normal;src:url(fonts/source-serif-4-latin-400-normal.woff2);}
+@font-face{font-family:'SSerif';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-cyrillic-600-italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'SSerif';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-latin-600-italic.woff2);}
+@font-face{font-family:'Playfair';font-weight:500;font-style:normal;src:url(fonts/playfair-display-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Playfair';font-weight:500;font-style:normal;src:url(fonts/playfair-display-latin-500-normal.woff2);}
+@font-face{font-family:'Playfair';font-weight:600;font-style:italic;src:url(fonts/playfair-display-cyrillic-600-italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Playfair';font-weight:600;font-style:italic;src:url(fonts/playfair-display-latin-600-italic.woff2);}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;src:url(fonts/manrope-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;src:url(fonts/manrope-latin-500-normal.woff2);}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;src:url(fonts/manrope-cyrillic-700-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;src:url(fonts/manrope-latin-700-normal.woff2);}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;src:url(fonts/manrope-cyrillic-800-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;src:url(fonts/manrope-latin-800-normal.woff2);}
+@font-face{font-family:'Sofia';font-weight:400;font-style:normal;src:url(fonts/sofia-sans-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia';font-weight:400;font-style:normal;src:url(fonts/sofia-sans-latin-400-normal.woff2);}
+@font-face{font-family:'Sofia';font-weight:700;font-style:normal;src:url(fonts/sofia-sans-cyrillic-700-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia';font-weight:700;font-style:normal;src:url(fonts/sofia-sans-latin-700-normal.woff2);}
+@font-face{font-family:'InterD';font-weight:800;font-style:normal;src:url(fonts/InterDisplay-ExtraBold.otf)}
+@font-face{font-family:'InterD';font-weight:800;font-style:italic;src:url(fonts/InterDisplay-ExtraBoldItalic.otf)}
+@font-face{font-family:'InterD';font-weight:500;font-style:normal;src:url(fonts/InterDisplay-Medium.otf)}
+@font-face{font-family:'InterD';font-weight:500;font-style:italic;src:url(fonts/InterDisplay-MediumItalic.otf)}
+@font-face{font-family:'InterD';font-weight:600;font-style:normal;src:url(fonts/InterDisplay-SemiBold.otf)}
+@font-face{font-family:'InterD';font-weight:600;font-style:italic;src:url(fonts/InterDisplay-SemiBoldItalic.otf)}
+
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+.ad{position:relative;width:1080px;height:1350px;overflow:hidden}.abs{position:absolute}.c{left:0;right:0;text-align:center}
+
+.h2{font-size:78px;line-height:1.06;letter-spacing:-.5px}.s2{font-size:33px;line-height:1.32}
+.pill{left:290px;width:500px;height:94px;border-radius:50px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:31px;letter-spacing:.4px}
+.card{width:420px;border-radius:26px 26px 0 0;overflow:hidden;text-align:center}.tab{height:78px;display:flex;align-items:center;justify-content:center;font-size:33px}
+.card h3{font-weight:500;font-size:46px;margin-top:20px;line-height:1.1}.card p{font-size:28px;line-height:1.3;margin:14px 24px 0}
+.ph{position:absolute;left:102px;width:216px;height:216px;border-radius:50%;background-size:cover;background-position:center}
+body{font-family:Sofia;color:#FFF3EC}.ad{background:linear-gradient(100deg,#7A1741 0%,#4A0D28 55%,#2C0617 100%)}
+.h2,.card h3{font-family:Playfair;font-weight:500}.tab{font-family:Playfair;font-style:italic;font-weight:600;background:#E98BAF;color:#3A0A20}.card{background:rgba(255,205,222,.15);height:560px}.pill{background:#FFF3EC;color:#3A0A20}</style></head><body><div class="ad">
+<img class="abs" src="img/pouch.png" style="left:-215px;top:-70px;width:330px;transform:rotate(24deg);filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))">
+<img class="abs" src="img/patch.png" style="left:36px;top:432px;width:120px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))">
+<img class="abs" src="img/patch.png" style="left:-52px;top:536px;width:120px;transform:rotate(40deg);filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))">
+<img class="abs" src="img/fp-logo.png" style="left:478px;top:22px;width:124px;filter:brightness(0) invert(1)">
+<div class="abs c h2" style="top:166px">Това заглавие<br>е по-дълго от цялата<br>инструкция за FitPatches</div>
+<div class="abs c s2" style="top:438px">Диетата не трябва да е втора работа.<br>Листът с режима на хладилника<br>може да не е съгласен…</div>
+<div class="abs pill" style="top:592px">ОТЛЕПИ ПЪРВАТА</div>
+<div class="abs card" style="left:104px;top:728px;height:640px"><div class="tab">Стъпка едно</div><h3>Отлепи</h3><p>Без кантар за храна.<br>Без кутии с пилешко<br>за цялата седмица.</p><p>Розово кръгче,<br>колкото монета.</p><div class="ph" style="top:386px;background-image:url(img/patch-closeup.jpg);background-size:112%;background-position:50% 45%"></div></div>
+<div class="abs card" style="left:556px;top:728px;height:640px"><div class="tab">Стъпка две</div><h3>Залепи</h3><p>Сутрин, на рамото,<br>върху чиста и суха кожа.</p><p>Стъпка три няма.<br>Вече закъсняваш за работа.</p><div class="ph" style="top:386px;background-image:url(img/patch-arm.jpg);background-size:135%;background-position:62% 62%"></div></div>
+</div></body></html>

@@ -1,0 +1,46 @@
+<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>@font-face{font-family:'Sofia XC';font-weight:500;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia XC';font-weight:500;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-latin-500-normal.woff2);}
+@font-face{font-family:'Sofia XC';font-weight:800;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-cyrillic-800-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia XC';font-weight:800;font-style:normal;src:url(fonts/sofia-sans-extra-condensed-latin-800-normal.woff2);}
+@font-face{font-family:'SSerif';font-weight:400;font-style:normal;src:url(fonts/source-serif-4-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'SSerif';font-weight:400;font-style:normal;src:url(fonts/source-serif-4-latin-400-normal.woff2);}
+@font-face{font-family:'SSerif';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-cyrillic-600-italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'SSerif';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-latin-600-italic.woff2);}
+@font-face{font-family:'Playfair';font-weight:500;font-style:normal;src:url(fonts/playfair-display-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Playfair';font-weight:500;font-style:normal;src:url(fonts/playfair-display-latin-500-normal.woff2);}
+@font-face{font-family:'Playfair';font-weight:600;font-style:italic;src:url(fonts/playfair-display-cyrillic-600-italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Playfair';font-weight:600;font-style:italic;src:url(fonts/playfair-display-latin-600-italic.woff2);}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;src:url(fonts/manrope-cyrillic-500-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;src:url(fonts/manrope-latin-500-normal.woff2);}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;src:url(fonts/manrope-cyrillic-700-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;src:url(fonts/manrope-latin-700-normal.woff2);}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;src:url(fonts/manrope-cyrillic-800-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;src:url(fonts/manrope-latin-800-normal.woff2);}
+@font-face{font-family:'Sofia';font-weight:400;font-style:normal;src:url(fonts/sofia-sans-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia';font-weight:400;font-style:normal;src:url(fonts/sofia-sans-latin-400-normal.woff2);}
+@font-face{font-family:'Sofia';font-weight:700;font-style:normal;src:url(fonts/sofia-sans-cyrillic-700-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
+@font-face{font-family:'Sofia';font-weight:700;font-style:normal;src:url(fonts/sofia-sans-latin-700-normal.woff2);}
+@font-face{font-family:'InterD';font-weight:800;font-style:normal;src:url(fonts/InterDisplay-ExtraBold.otf)}
+@font-face{font-family:'InterD';font-weight:800;font-style:italic;src:url(fonts/InterDisplay-ExtraBoldItalic.otf)}
+@font-face{font-family:'InterD';font-weight:500;font-style:normal;src:url(fonts/InterDisplay-Medium.otf)}
+@font-face{font-family:'InterD';font-weight:500;font-style:italic;src:url(fonts/InterDisplay-MediumItalic.otf)}
+@font-face{font-family:'InterD';font-weight:600;font-style:normal;src:url(fonts/InterDisplay-SemiBold.otf)}
+@font-face{font-family:'InterD';font-weight:600;font-style:italic;src:url(fonts/InterDisplay-SemiBoldItalic.otf)}
+
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+.ad{position:relative;width:1080px;height:1350px;overflow:hidden}.abs{position:absolute}.c{left:0;right:0;text-align:center}
+
+.wall{top:150px;height:860px;overflow:hidden;font-family:Sofia XC;font-weight:500;font-size:32px;line-height:1.2;color:#B9B9BE}
+.h3{font-family:Sofia XC;font-weight:800;text-transform:uppercase;font-size:184px;line-height:.88;letter-spacing:-1px;left:52px;top:236px;color:#262629}
+.b3{left:80px;right:80px;text-align:center;font-family:Sofia XC;font-weight:500;font-size:46px;line-height:1.2;color:#1c1c1f}.b3 b{font-weight:800}
+.ad{background:linear-gradient(180deg,#fff 0%,#FBF1F4 100%)}</style></head><body><div class="ad">
+<div class="abs wall" style="left:52px;width:440px">Микрокристална целулоза (E460), магнезиев стеарат (E470b), силициев диоксид (E551), хидроксипропил-метилцелулоза (E464), кроскармелоза натрий (E468), стеаринова киселина (E570), талк (E553b), малтодекстрин, дикалциев фосфат (E341), поливинилпиролидон (E1201), полиетиленгликол (E1521), шеллак (E904), карнаубски восък (E903), желатин, глицерин (E422), сорбитол (E420), железни оксиди (E172), полисорбат 80 (E433), триацетин (E1518), калциев карбонат (E170). Микрокристална целулоза (E460), магнезиев стеарат (E470b), силициев диоксид (E551), хидроксипропил-метилцелулоза (E464), кроскармелоза натрий (E468), стеаринова киселина (E570), талк (E553b), малтодекстрин, дикалциев фосфат (E341), поливинилпиролидон (E1201), полиетиленгликол (E1521), шеллак (E904), карнаубски восък (E903), желатин, глицерин (E422), сорбитол (E420), железни оксиди (E172), полисорбат 80 (E433), триацетин (E1518), калциев карбонат (E170). </div><div class="abs" style="left:518px;top:150px;width:2px;height:860px;background:#D6D6DA"></div><div class="abs wall" style="left:544px;width:440px">Поливинилполипиролидон (E1202), хидроксипропил-целулоза (E463), магнезиев силикат (E553a), трикалциев фосфат (E341), нишесте, желатин, магнезиеви соли на мастните киселини (E470b), манитол (E421), изомалт (E953), микрокристална целулоза (E460), талк (E553b), силициев диоксид (E551), етилцелулоза (E462), пчелен восък (E901), полисорбат 80 (E433), стеаринова киселина (E570). Поливинилполипиролидон (E1202), хидроксипропил-целулоза (E463), магнезиев силикат (E553a), трикалциев фосфат (E341), нишесте, желатин, магнезиеви соли на мастните киселини (E470b), манитол (E421), изомалт (E953), микрокристална целулоза (E460), талк (E553b), силициев диоксид (E551), етилцелулоза (E462), пчелен восък (E901), полисорбат 80 (E433), стеаринова киселина (E570). Поливинилполипиролидон (E1202), хидроксипропил-целулоза (E463), магнезиев силикат (E553a), трикалциев фосфат (E341), нишесте, желатин, магнезиеви соли на мастните киселини (E470b), манитол (E421), изомалт (E953), микрокристална целулоза (E460), талк (E553b), силициев диоксид (E551), етилцелулоза (E462), пчелен восък (E901), полисорбат 80 (E433), стеаринова киселина (E570). </div>
+<div class="abs" style="left:0;right:0;top:850px;height:170px;background:linear-gradient(180deg,rgba(253,246,248,0),#FDF6F8 90%)"></div>
+<div class="abs h3">Какво се<br>крие в<br>твоя<br><span style="color:#D81B60">берберин?</span></div>
+<img class="abs" src="img/pouch.png" style="left:872px;top:92px;width:330px;transform:rotate(7deg);filter:drop-shadow(0 22px 34px rgba(60,10,30,.28))">
+<img class="abs" src="img/pouch.png" style="left:762px;top:424px;width:400px;transform:rotate(-4deg);filter:drop-shadow(0 26px 40px rgba(60,10,30,.34))">
+<img class="abs" src="img/patch.png" style="left:672px;top:878px;width:170px;transform:rotate(-12deg);filter:drop-shadow(0 16px 20px rgba(60,10,30,.38))">
+<img class="abs" src="img/fp-logo.png" style="left:52px;top:18px;width:124px">
+<div class="abs b3" style="top:1056px">Обърни шишенцето. Отзад има <b>думи, които не се произнасят<br>от първия път</b>. А от самия берберин в капсулата <b>под 1% стига<br>до кръвта</b>. Другото минава транзит.<br><b style="color:#D81B60">FitPatches е лепенка. Нищо за гълтане.</b></div>
+<div class="abs c" style="top:1302px;font-family:Sofia;font-size:21px;color:#85858c">На фона: помощни вещества, които се ползват в капсули и таблетки.</div>
+</div></body></html>
